@@ -1,3 +1,3 @@
 [submodule "mcie-wp-plugin"]
 	path = mcie-wp-plugin
-	url = https://github.com/mcie-project/mcie-wp-plugin
+	url = https://github.com/app-wordpress/mcie-wp-plugin
