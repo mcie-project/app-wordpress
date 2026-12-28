@@ -1,272 +1,2922 @@
 [
  {
   "jour": 1,
-  "fichier": "jour-01-presentation.mp4",
+  "date_prevue": "2026-12-28",
   "serie": "INFRAMCIE",
   "titre": "Tout ton BTS SIO au même endroit",
   "legende": "Du BTS SIO au Master 2 : 19 espaces de cours, TP, devoirs et quiz sur une seule plateforme. Tu es en SISR ou en SLAM ? #BTSSIO #informatique #etudiantinformatique #SISR #SLAM",
-  "statut": "a_publier",
-  "date_publication": null
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@a1b565021a3e58d4996e87c53a96b67afb9e3964/jour-01-presentation.mp4"
  },
  {
   "jour": 2,
-  "fichier": "jour-02-apipa.mp4",
+  "date_prevue": "2026-12-29",
   "serie": "Quiz éclair",
   "titre": "Quiz : l'adresse 169.254",
   "legende": "169.254.x.x, tu l'as déjà vue ? Dis en commentaire si tu avais la bonne réponse avant la fin. #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
-  "statut": "a_publier",
-  "date_publication": null
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@a1b565021a3e58d4996e87c53a96b67afb9e3964/jour-02-apipa.mp4"
  },
  {
   "jour": 3,
-  "fichier": "jour-03-ss.mp4",
+  "date_prevue": "2026-12-30",
   "serie": "La commande du jour",
   "titre": "Quels ports sont ouverts ?",
   "legende": "Une commande à connaître avant toute épreuve pratique. Tu utilises encore netstat ? #BTSSIO #informatique #etudiantinformatique #linux #sysadmin",
-  "statut": "a_publier",
-  "date_publication": null
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@a1b565021a3e58d4996e87c53a96b67afb9e3964/jour-03-ss.mp4"
  },
  {
   "jour": 4,
-  "fichier": "jour-04-dns-ad.mp4",
+  "date_prevue": "2026-12-31",
   "serie": "Le piège",
   "titre": "Le DNS qui casse Active Directory",
   "legende": "L'erreur classique quand un poste refuse de joindre le domaine. Elle t'est déjà arrivée ? #BTSSIO #informatique #etudiantinformatique #activedirectory #windowsserver",
-  "statut": "a_publier",
-  "date_publication": null
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@a1b565021a3e58d4996e87c53a96b67afb9e3964/jour-04-dns-ad.mp4"
  },
  {
   "jour": 5,
-  "fichier": "jour-05-sisr-slam.mp4",
+  "date_prevue": "2027-01-01",
   "serie": "Le duel",
   "titre": "SISR ou SLAM ?",
   "legende": "Team SISR ou team SLAM ? Réponds en un mot en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR #SLAM #orientation",
-  "statut": "a_publier",
-  "date_publication": null
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@a1b565021a3e58d4996e87c53a96b67afb9e3964/jour-05-sisr-slam.mp4"
  },
  {
   "jour": 6,
-  "fichier": "jour-06-sous-reseau.mp4",
+  "date_prevue": "2027-01-02",
   "serie": "Quiz éclair",
   "titre": "Quiz : combien d'hôtes dans un /26 ?",
   "legende": "Tu l'as fait de tête ? Écris ton temps en commentaire. #BTSSIO #informatique #etudiantinformatique #reseau #CCNA",
-  "statut": "a_publier",
-  "date_publication": null
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@a1b565021a3e58d4996e87c53a96b67afb9e3964/jour-06-sous-reseau.mp4"
  },
  {
   "jour": 7,
-  "fichier": "jour-07-journalctl.mp4",
+  "date_prevue": "2027-01-03",
   "serie": "La commande du jour",
   "titre": "Lire les erreurs d'un service",
   "legende": "Avant de redémarrer au hasard, on lit les journaux. Quel est ton premier réflexe quand un service plante ? #BTSSIO #informatique #etudiantinformatique #linux #debian #sysadmin",
-  "statut": "a_publier",
-  "date_publication": null
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@a1b565021a3e58d4996e87c53a96b67afb9e3964/jour-07-journalctl.mp4"
  },
  {
   "jour": 8,
-  "fichier": "jour-08-projets.mp4",
+  "date_prevue": "2027-01-04",
   "serie": "INFRAMCIE",
   "titre": "95 projets pour t'entraîner",
   "legende": "95 projets avec leur cahier des charges, comme en entreprise. Quel type de projet te manque pour ton portfolio ? #BTSSIO #informatique #etudiantinformatique #projetinformatique #portfolio",
-  "statut": "a_publier",
-  "date_publication": null
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@a1b565021a3e58d4996e87c53a96b67afb9e3964/jour-08-projets.mp4"
  },
  {
   "jour": 9,
-  "fichier": "jour-09-snapshot.mp4",
+  "date_prevue": "2027-01-05",
   "serie": "Le piège",
   "titre": "Un snapshot n'est pas une sauvegarde",
   "legende": "Snapshot avant une mise à jour : oui. Comme seule sauvegarde : non. Et toi, tu testes tes restaurations ? #BTSSIO #informatique #etudiantinformatique #proxmox #sauvegarde",
-  "statut": "a_publier",
-  "date_publication": null
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@a1b565021a3e58d4996e87c53a96b67afb9e3964/jour-09-snapshot.mp4"
  },
  {
   "jour": 10,
-  "fichier": "jour-10-ldaps.mp4",
+  "date_prevue": "2027-01-06",
   "serie": "Quiz éclair",
   "titre": "Quiz : le port de LDAPS",
   "legende": "Combien de ports tu connais par cœur ? Lance un numéro en commentaire, les autres répondent. #BTSSIO #informatique #etudiantinformatique #reseau #ldap",
-  "statut": "a_publier",
-  "date_publication": null
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@a1b565021a3e58d4996e87c53a96b67afb9e3964/jour-10-ldaps.mp4"
  },
  {
   "jour": 11,
-  "fichier": "jour-11-tcp-udp.mp4",
+  "date_prevue": "2027-01-07",
   "serie": "Le duel",
   "titre": "TCP ou UDP ?",
   "legende": "Le DNS utilise surtout UDP, mais aussi TCP. Tu le savais ? #BTSSIO #informatique #etudiantinformatique #reseau #cours",
-  "statut": "a_publier",
-  "date_publication": null
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@a1b565021a3e58d4996e87c53a96b67afb9e3964/jour-11-tcp-udp.mp4"
  },
  {
   "jour": 12,
-  "fichier": "jour-12-test-port.mp4",
+  "date_prevue": "2027-01-08",
   "serie": "La commande du jour",
   "titre": "Tester un port avec PowerShell",
   "legende": "Un ping qui répond ne prouve pas que le service marche. Tu testes comment, toi ? #BTSSIO #informatique #etudiantinformatique #powershell #windows",
-  "statut": "a_publier",
-  "date_publication": null
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@a1b565021a3e58d4996e87c53a96b67afb9e3964/jour-12-test-port.mp4"
  },
  {
   "jour": 13,
-  "fichier": "jour-13-chmod777.mp4",
+  "date_prevue": "2027-01-09",
   "serie": "Le piège",
   "titre": "Arrête avec chmod 777",
   "legende": "chmod 777, tout le monde peut écrire, même un attaquant. Avoue en commentaire si tu l'as déjà fait. #BTSSIO #informatique #etudiantinformatique #linux #cybersecurite",
-  "statut": "a_publier",
-  "date_publication": null
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@a1b565021a3e58d4996e87c53a96b67afb9e3964/jour-13-chmod777.mp4"
  },
  {
   "jour": 14,
-  "fichier": "jour-14-gui-cli.mp4",
+  "date_prevue": "2027-01-10",
   "serie": "INFRAMCIE",
   "titre": "Souris ou terminal ?",
   "legende": "Chaque sujet a deux guides PDF : interface graphique ou ligne de commande. Tu es plutôt souris ou terminal ? #BTSSIO #informatique #etudiantinformatique #sysadmin #tuto",
-  "statut": "a_publier",
-  "date_publication": null
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@a1b565021a3e58d4996e87c53a96b67afb9e3964/jour-14-gui-cli.mp4"
  },
  {
   "jour": 15,
-  "fichier": "jour-15-raid5.mp4",
+  "date_prevue": "2027-01-11",
   "serie": "Quiz éclair",
   "titre": "Quiz : la capacité d'un RAID 5",
   "legende": "RAID 5, RAID 6 ou RAID 10 chez toi ? Dis pourquoi en commentaire. #BTSSIO #informatique #etudiantinformatique #stockage #SISR",
-  "statut": "a_publier",
-  "date_publication": null
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@a1b565021a3e58d4996e87c53a96b67afb9e3964/jour-15-raid5.mp4"
  },
  {
   "jour": 16,
-  "fichier": "jour-16-git-restore.mp4",
+  "date_prevue": "2027-01-12",
   "serie": "La commande du jour",
   "titre": "Annuler un git add",
   "legende": "Ça sauve des vies avant un commit. Quelle commande Git te fait encore peur ? #BTSSIO #informatique #etudiantinformatique #git #SLAM #developpeur",
-  "statut": "a_publier",
-  "date_publication": null
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@a1b565021a3e58d4996e87c53a96b67afb9e3964/jour-16-git-restore.mp4"
  },
  {
   "jour": 17,
-  "fichier": "jour-17-injection-sql.mp4",
+  "date_prevue": "2027-01-13",
   "serie": "Le piège",
   "titre": "La faille qui vide ta base",
   "legende": "Injection SQL : la base de l'épreuve de cybersécurité en SLAM. Tu prépares toujours tes requêtes ? #BTSSIO #informatique #etudiantinformatique #SLAM #cybersecurite #php",
-  "statut": "a_publier",
-  "date_publication": null
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@a1b565021a3e58d4996e87c53a96b67afb9e3964/jour-17-injection-sql.mp4"
  },
  {
   "jour": 18,
-  "fichier": "jour-18-auth.mp4",
+  "date_prevue": "2027-01-14",
   "serie": "Le duel",
   "titre": "Authentification ou autorisation ?",
   "legende": "L'erreur de vocabulaire qui fait perdre des points à l'oral. Tu la faisais ? #BTSSIO #informatique #etudiantinformatique #cybersecurite #cours",
-  "statut": "a_publier",
-  "date_publication": null
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@a1b565021a3e58d4996e87c53a96b67afb9e3964/jour-18-auth.mp4"
  },
  {
   "jour": 19,
-  "fichier": "jour-19-vlan.mp4",
+  "date_prevue": "2027-01-15",
   "serie": "Quiz éclair",
   "titre": "Quiz : communiquer entre deux VLAN",
   "legende": "Routeur ou switch de niveau 3 dans ton lab ? Raconte en commentaire. #BTSSIO #informatique #etudiantinformatique #cisco #reseau",
-  "statut": "a_publier",
-  "date_publication": null
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@a1b565021a3e58d4996e87c53a96b67afb9e3964/jour-19-vlan.mp4"
  },
  {
   "jour": 20,
-  "fichier": "jour-20-essai.mp4",
+  "date_prevue": "2027-01-16",
   "serie": "INFRAMCIE",
   "titre": "Comment marche l'essai gratuit",
   "legende": "L'essai dure 15 jours, sans carte bancaire. Tu consultes tout le site ; les PDF se téléchargent une fois l'offre validée. #BTSSIO #informatique #etudiantinformatique #revision",
-  "statut": "a_publier",
-  "date_publication": null
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@a1b565021a3e58d4996e87c53a96b67afb9e3964/jour-20-essai.mp4"
  },
  {
   "jour": 21,
-  "fichier": "jour-21-flushdns.mp4",
+  "date_prevue": "2027-01-17",
   "serie": "La commande du jour",
   "titre": "Vider le cache DNS",
   "legende": "Le réflexe quand un nom pointe encore vers l'ancienne adresse. Tu connaissais ? #BTSSIO #informatique #etudiantinformatique #windows #dns",
-  "statut": "a_publier",
-  "date_publication": null
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@a1b565021a3e58d4996e87c53a96b67afb9e3964/jour-21-flushdns.mp4"
  },
  {
   "jour": 22,
-  "fichier": "jour-22-mdp-git.mp4",
+  "date_prevue": "2027-01-18",
   "serie": "Le piège",
   "titre": "Ton mot de passe est sur GitHub",
   "legende": "Un secret publié est un secret perdu : on le change d'abord. Ça t'est déjà arrivé ? #BTSSIO #informatique #etudiantinformatique #git #cybersecurite",
-  "statut": "a_publier",
-  "date_publication": null
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@a1b565021a3e58d4996e87c53a96b67afb9e3964/jour-22-mdp-git.mp4"
  },
  {
   "jour": 23,
-  "fichier": "jour-23-http403.mp4",
+  "date_prevue": "2027-01-19",
   "serie": "Quiz éclair",
   "titre": "Quiz : l'erreur 403",
   "legende": "Quel code HTTP tu vois le plus souvent ? Le 500 compte double. #BTSSIO #informatique #etudiantinformatique #web #SLAM",
-  "statut": "a_publier",
-  "date_publication": null
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@a1b565021a3e58d4996e87c53a96b67afb9e3964/jour-23-http403.mp4"
  },
  {
   "jour": 24,
-  "fichier": "jour-24-hyperviseur.mp4",
+  "date_prevue": "2027-01-20",
   "serie": "Le duel",
   "titre": "Hyperviseur de type 1 ou 2 ?",
   "legende": "Ton lab tourne sur quoi : Proxmox, VirtualBox, VMware ou Hyper-V ? #BTSSIO #informatique #etudiantinformatique #proxmox #virtualisation",
-  "statut": "a_publier",
-  "date_publication": null
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@a1b565021a3e58d4996e87c53a96b67afb9e3964/jour-24-hyperviseur.mp4"
  },
  {
   "jour": 25,
-  "fichier": "jour-25-chmod640.mp4",
+  "date_prevue": "2027-01-21",
   "serie": "La commande du jour",
   "titre": "Comprendre chmod 640",
   "legende": "4 pour lire, 2 pour écrire, 1 pour exécuter. On additionne et c'est tout. Que veut dire 755 ? Réponds en commentaire. #BTSSIO #informatique #etudiantinformatique #linux #cours",
-  "statut": "a_publier",
-  "date_publication": null
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@a1b565021a3e58d4996e87c53a96b67afb9e3964/jour-25-chmod640.mp4"
  },
  {
   "jour": 26,
-  "fichier": "jour-26-kanban.mp4",
+  "date_prevue": "2027-01-22",
   "serie": "INFRAMCIE",
   "titre": "Organise tes projets de BTS",
   "legende": "À faire, en cours, terminé : la méthode Kanban intégrée à ton espace. Tu t'organises comment pour tes projets ? #BTSSIO #informatique #etudiantinformatique #kanban #organisation",
-  "statut": "a_publier",
-  "date_publication": null
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@a1b565021a3e58d4996e87c53a96b67afb9e3964/jour-26-kanban.mp4"
  },
  {
   "jour": 27,
-  "fichier": "jour-27-rdp.mp4",
+  "date_prevue": "2027-01-23",
   "serie": "Le piège",
   "titre": "Ne laisse pas RDP ouvert",
   "legende": "Le bureau à distance, oui, mais jamais nu sur Internet. VPN ou passerelle chez toi ? #BTSSIO #informatique #etudiantinformatique #cybersecurite #windows",
-  "statut": "a_publier",
-  "date_publication": null
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@a1b565021a3e58d4996e87c53a96b67afb9e3964/jour-27-rdp.mp4"
  },
  {
   "jour": 28,
-  "fichier": "jour-28-having.mp4",
+  "date_prevue": "2027-01-24",
   "serie": "Quiz éclair",
   "titre": "Quiz SQL : WHERE ou HAVING ?",
   "legende": "Tu avais trouvé ? Donne un exemple de HAVING en commentaire. #BTSSIO #informatique #etudiantinformatique #SQL #SLAM",
-  "statut": "a_publier",
-  "date_publication": null
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@a1b565021a3e58d4996e87c53a96b67afb9e3964/jour-28-having.mp4"
  },
  {
   "jour": 29,
-  "fichier": "jour-29-hachage.mp4",
+  "date_prevue": "2027-01-25",
   "serie": "Le duel",
   "titre": "Chiffrer ou hacher ?",
   "legende": "MD5 pour des mots de passe aujourd'hui : non. Tu utilises quoi dans tes projets ? #BTSSIO #informatique #etudiantinformatique #cybersecurite #SLAM",
-  "statut": "a_publier",
-  "date_publication": null
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@a1b565021a3e58d4996e87c53a96b67afb9e3964/jour-29-hachage.mp4"
  },
  {
   "jour": 30,
-  "fichier": "jour-30-disque-plein.mp4",
+  "date_prevue": "2027-01-26",
   "serie": "La commande du jour",
   "titre": "Qui remplit ton disque ?",
   "legende": "Deux commandes pour trouver ce qui remplit un serveur. Chez toi, c'était quoi la dernière fois ? #BTSSIO #informatique #etudiantinformatique #linux #sysadmin",
-  "statut": "a_publier",
-  "date_publication": null
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@a1b565021a3e58d4996e87c53a96b67afb9e3964/jour-30-disque-plein.mp4"
+ },
+ {
+  "jour": 31,
+  "date_prevue": "2027-01-27",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : RAID 1",
+  "legende": "Combien de disques peut perdre un RAID 1 à deux disques ? Combien de secondes pour trouver ? Note ton temps en commentaire. #BTSSIO #informatique #etudiantinformatique #stockage #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-31-raid-1.mp4"
+ },
+ {
+  "jour": 32,
+  "date_prevue": "2027-01-28",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : port SMTP",
+  "legende": "Quel port utilise SMTP par défaut ? Envoie ce quiz à quelqu'un de ta classe et comparez vos réponses. #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-32-portsmtp.mp4"
+ },
+ {
+  "jour": 33,
+  "date_prevue": "2027-01-29",
+  "serie": "La commande du jour",
+  "titre": "L'état de tes ports Cisco",
+  "legende": "L'état de tes ports Cisco. Quelle commande veux-tu voir demain ? Demande en commentaire. #BTSSIO #informatique #etudiantinformatique #cisco #reseau",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-33-l-etat-de-tes-ports-cisco.mp4"
+ },
+ {
+  "jour": 34,
+  "date_prevue": "2027-01-30",
+  "serie": "Le duel",
+  "titre": "Bash ou PowerShell ?",
+  "legende": "Bash ou PowerShell ? Quel duel veux-tu voir ensuite ? Propose-le en commentaire. #BTSSIO #informatique #etudiantinformatique #powershell #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-34-bash-ou-powershell.mp4"
+ },
+ {
+  "jour": 35,
+  "date_prevue": "2027-01-31",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : 802.1X",
+  "legende": "À quoi sert la norme 802.1X ? Écris ta réponse en commentaire avant de voir la solution. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-35-802-1x.mp4"
+ },
+ {
+  "jour": 36,
+  "date_prevue": "2027-02-01",
+  "serie": "Le piège",
+  "titre": "Le code copié sans comprendre",
+  "legende": "Tu copies le code d'une IA sans le lire ? Envoie la vidéo à quelqu'un qui en a besoin. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-36-le-code-copie-sans-comprendre.mp4"
+ },
+ {
+  "jour": 37,
+  "date_prevue": "2027-02-02",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : root",
+  "legende": "Quel est l'identifiant numérique de root ? Combien de secondes pour trouver ? Note ton temps en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-37-root.mp4"
+ },
+ {
+  "jour": 38,
+  "date_prevue": "2027-02-03",
+  "serie": "La commande du jour",
+  "titre": "Quels services sont arrêtés ?",
+  "legende": "Quels services sont arrêtés ? Quelle commande veux-tu voir demain ? Demande en commentaire. #BTSSIO #informatique #etudiantinformatique #windows #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-38-quels-services-sont-arretes.mp4"
+ },
+ {
+  "jour": 39,
+  "date_prevue": "2027-02-04",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : JSON",
+  "legende": "Laquelle est du JSON valide ? Facile ou difficile ? Donne une note sur 10 en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-39-json.mp4"
+ },
+ {
+  "jour": 40,
+  "date_prevue": "2027-02-05",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : SQL, suppression",
+  "legende": "Que fait DELETE FROM client; sans WHERE ? Tu avais la bonne réponse avant la fin ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #SQL #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-40-sql-suppression.mp4"
+ },
+ {
+  "jour": 41,
+  "date_prevue": "2027-02-06",
+  "serie": "Le duel",
+  "titre": "Domaine ou Workgroup ?",
+  "legende": "Domaine ou Workgroup ? Tu utilises lequel en ce moment ? Réponds en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-41-domaine-ou-workgroup.mp4"
+ },
+ {
+  "jour": 42,
+  "date_prevue": "2027-02-07",
+  "serie": "La commande du jour",
+  "titre": "Tes contrôleurs se parlent-ils ?",
+  "legende": "Tes contrôleurs se parlent-ils ? Quelle option ajouterais-tu ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #windows #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-42-tes-controleurs-se-parlent-ils.mp4"
+ },
+ {
+  "jour": 43,
+  "date_prevue": "2027-02-08",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : adresse de diffusion",
+  "legende": "192.168.2.200/28 : quelle est l'adresse de diffusion ? Facile ou difficile ? Donne une note sur 10 en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-43-diff28119.mp4"
+ },
+ {
+  "jour": 44,
+  "date_prevue": "2027-02-09",
+  "serie": "Le piège",
+  "titre": "Réviser la veille",
+  "legende": "Tout réviser la veille de l'examen ? Mauvais plan. Ça t'est déjà arrivé ? Raconte en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-44-reviser-la-veille.mp4"
+ },
+ {
+  "jour": 45,
+  "date_prevue": "2027-02-10",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : CSRF",
+  "legende": "Quelle protection vise l'attaque CSRF ? Tu avais la bonne réponse avant la fin ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-45-csrf.mp4"
+ },
+ {
+  "jour": 46,
+  "date_prevue": "2027-02-11",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : sous-réseau",
+  "legende": "Combien d'hôtes utilisables dans un /22 ? Combien de secondes pour trouver ? Note ton temps en commentaire. #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-46-hotes22.mp4"
+ },
+ {
+  "jour": 47,
+  "date_prevue": "2027-02-12",
+  "serie": "La commande du jour",
+  "titre": "Par où sort ton trafic ?",
+  "legende": "Par où sort ton trafic ? Enregistre la vidéo, tu en auras besoin en TP. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-47-par-ou-sort-ton-trafic.mp4"
+ },
+ {
+  "jour": 48,
+  "date_prevue": "2027-02-13",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : SQL, tri",
+  "legende": "Quel mot-clé SQL trie les résultats ? Facile ou difficile ? Donne une note sur 10 en commentaire. #BTSSIO #informatique #etudiantinformatique #SQL #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-48-sql-tri.mp4"
+ },
+ {
+  "jour": 49,
+  "date_prevue": "2027-02-14",
+  "serie": "Le duel",
+  "titre": "Incident ou Problème ?",
+  "legende": "Incident ou Problème ? Enregistre pour réviser avant l'oral. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-49-incident-ou-probleme.mp4"
+ },
+ {
+  "jour": 50,
+  "date_prevue": "2027-02-15",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : HTML",
+  "legende": "Quel attribut décrit une image aux lecteurs d'écran ? Écris ta réponse en commentaire avant de voir la solution. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-50-html.mp4"
+ },
+ {
+  "jour": 51,
+  "date_prevue": "2027-02-16",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : RGPD, données",
+  "legende": "Laquelle est une donnée personnelle ? Facile ou difficile ? Donne une note sur 10 en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-51-rgpd-donnees.mp4"
+ },
+ {
+  "jour": 52,
+  "date_prevue": "2027-02-17",
+  "serie": "La commande du jour",
+  "titre": "Vois les partages d'un serveur",
+  "legende": "Vois les partages d'un serveur. Enregistre la vidéo, tu en auras besoin en TP. #BTSSIO #informatique #etudiantinformatique #windows #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-52-vois-les-partages-d-un-serveur.mp4"
+ },
+ {
+  "jour": 53,
+  "date_prevue": "2027-02-18",
+  "serie": "Le piège",
+  "titre": "Pas de documentation",
+  "legende": "Tu pars en vacances, et personne ne sait relancer le serveur. Tu ajouterais quel conseil ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-53-pas-de-documentation.mp4"
+ },
+ {
+  "jour": 54,
+  "date_prevue": "2027-02-19",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : Active Directory",
+  "legende": "Quel service AD authentifie les utilisateurs du domaine par défaut ? Tu avais la bonne réponse avant la fin ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #activedirectory #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-54-active-directory.mp4"
+ },
+ {
+  "jour": 55,
+  "date_prevue": "2027-02-20",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : sous-réseau",
+  "legende": "Combien d'hôtes utilisables dans un /29 ? Envoie ce quiz à quelqu'un de ta classe et comparez vos réponses. #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-55-hotes29.mp4"
+ },
+ {
+  "jour": 56,
+  "date_prevue": "2027-02-21",
+  "serie": "Le duel",
+  "titre": "SMTP ou IMAP ?",
+  "legende": "SMTP ou IMAP ? Tu utilises lequel en ce moment ? Réponds en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-56-smtp-ou-imap.mp4"
+ },
+ {
+  "jour": 57,
+  "date_prevue": "2027-02-22",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : double authentification",
+  "legende": "Laquelle est une vraie double authentification ? Écris ta réponse en commentaire avant de voir la solution. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-57-double-authentification.mp4"
+ },
+ {
+  "jour": 58,
+  "date_prevue": "2027-02-23",
+  "serie": "La commande du jour",
+  "titre": "Annule ton dernier commit",
+  "legende": "Annule ton dernier commit. Quelle option ajouterais-tu ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #git #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-58-annule-ton-dernier-commit.mp4"
+ },
+ {
+  "jour": 59,
+  "date_prevue": "2027-02-24",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : adresse de diffusion",
+  "legende": "192.168.1.70/26 : quelle est l'adresse de diffusion ? Tu avais la bonne réponse avant la fin ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-59-diff26115.mp4"
+ },
+ {
+  "jour": 60,
+  "date_prevue": "2027-02-25",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : surapprentissage",
+  "legende": "Un modèle est parfait à l'entraînement et mauvais en test. Pourquoi ? Facile ou difficile ? Donne une note sur 10 en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-60-surapprentissage.mp4"
+ },
+ {
+  "jour": 61,
+  "date_prevue": "2027-02-26",
+  "serie": "La commande du jour",
+  "titre": "Sauvegarde ta base MariaDB",
+  "legende": "Sauvegarde ta base MariaDB. Tu connaissais cette commande ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #SQL #sauvegarde",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-61-sauvegarde-ta-base-mariadb.mp4"
+ },
+ {
+  "jour": 62,
+  "date_prevue": "2027-02-27",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : droits Linux",
+  "legende": "Que donne chmod 700 ? Tu avais la bonne réponse avant la fin ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-62-chmod700.mp4"
+ },
+ {
+  "jour": 63,
+  "date_prevue": "2027-02-28",
+  "serie": "Le piège",
+  "titre": "Arrête d'utiliser le compte admin",
+  "legende": "Arrête d'utiliser le compte administrateur pour tout. Tu ajouterais quel conseil ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-63-arrete-d-utiliser-le-compte-admin.mp4"
+ },
+ {
+  "jour": 64,
+  "date_prevue": "2027-03-01",
+  "serie": "Le duel",
+  "titre": "Symétrique ou Asymétrique ?",
+  "legende": "Symétrique ou Asymétrique ? Quel duel veux-tu voir ensuite ? Propose-le en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-64-symetrique-ou-asymetrique.mp4"
+ },
+ {
+  "jour": 65,
+  "date_prevue": "2027-03-02",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : capacité RAID 6",
+  "legende": "RAID 6 avec 6 disques de 2 To : quelle capacité utile ? Combien de secondes pour trouver ? Note ton temps en commentaire. #BTSSIO #informatique #etudiantinformatique #stockage #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-65-raid6-6-2.mp4"
+ },
+ {
+  "jour": 66,
+  "date_prevue": "2027-03-03",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : droits NTFS",
+  "legende": "Un refus et une autorisation explicites se contredisent. Qui gagne ? Tu avais la bonne réponse avant la fin ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-66-droits-ntfs.mp4"
+ },
+ {
+  "jour": 67,
+  "date_prevue": "2027-03-04",
+  "serie": "La commande du jour",
+  "titre": "Applique une GPO tout de suite",
+  "legende": "Applique une GPO tout de suite. Enregistre la vidéo, tu en auras besoin en TP. #BTSSIO #informatique #etudiantinformatique #windows #activedirectory",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-67-applique-une-gpo-tout-de-suite.mp4"
+ },
+ {
+  "jour": 68,
+  "date_prevue": "2027-03-05",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : binaire",
+  "legende": "Que vaut 10101010 en décimal ? Facile ou difficile ? Donne une note sur 10 en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-68-bin170.mp4"
+ },
+ {
+  "jour": 69,
+  "date_prevue": "2027-03-06",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : droits Linux",
+  "legende": "Que donne chmod 644 ? Envoie ce quiz à quelqu'un de ta classe et comparez vos réponses. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-69-chmod644.mp4"
+ },
+ {
+  "jour": 70,
+  "date_prevue": "2027-03-07",
+  "serie": "La commande du jour",
+  "titre": "Cherche un mot dans tous tes fichiers",
+  "legende": "Cherche un mot dans tous tes fichiers. Quelle option ajouterais-tu ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-70-cherche-un-mot-dans-tous-tes-fichi.mp4"
+ },
+ {
+  "jour": 71,
+  "date_prevue": "2027-03-08",
+  "serie": "Le duel",
+  "titre": "SMB ou NFS ?",
+  "legende": "SMB ou NFS ? Enregistre pour réviser avant l'oral. #BTSSIO #informatique #etudiantinformatique #windows #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-71-smb-ou-nfs.mp4"
+ },
+ {
+  "jour": 72,
+  "date_prevue": "2027-03-09",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : Linux, journaux",
+  "legende": "Dans quel dossier trouve-t-on les journaux sous Linux ? Tu avais la bonne réponse avant la fin ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-72-linux-journaux.mp4"
+ },
+ {
+  "jour": 73,
+  "date_prevue": "2027-03-10",
+  "serie": "Le piège",
+  "titre": "Le même mot de passe partout ?",
+  "legende": "Tu utilises le même mot de passe partout ? Envoie la vidéo à quelqu'un qui en a besoin. #BTSSIO #informatique #etudiantinformatique #cybersecurite #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-73-le-meme-mot-de-passe-partout.mp4"
+ },
+ {
+  "jour": 74,
+  "date_prevue": "2027-03-11",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : transaction",
+  "legende": "Quelle commande SQL annule une transaction en cours ? Écris ta réponse en commentaire avant de voir la solution. #BTSSIO #informatique #etudiantinformatique #SQL #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-74-transaction.mp4"
+ },
+ {
+  "jour": 75,
+  "date_prevue": "2027-03-12",
+  "serie": "La commande du jour",
+  "titre": "Capture le trafic réseau",
+  "legende": "Capture le trafic réseau. Enregistre la vidéo, tu en auras besoin en TP. #BTSSIO #informatique #etudiantinformatique #linux #reseau",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-75-capture-le-trafic-reseau.mp4"
+ },
+ {
+  "jour": 76,
+  "date_prevue": "2027-03-13",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : port SSH",
+  "legende": "Quel port utilise SSH par défaut ? Combien de secondes pour trouver ? Note ton temps en commentaire. #BTSSIO #informatique #etudiantinformatique #linux #reseau",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-76-portssh.mp4"
+ },
+ {
+  "jour": 77,
+  "date_prevue": "2027-03-14",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : base AD",
+  "legende": "Comment s'appelle le fichier de la base Active Directory ? Facile ou difficile ? Donne une note sur 10 en commentaire. #BTSSIO #informatique #etudiantinformatique #activedirectory #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-77-base-ad.mp4"
+ },
+ {
+  "jour": 78,
+  "date_prevue": "2027-03-15",
+  "serie": "Le duel",
+  "titre": "PCA ou PRA ?",
+  "legende": "PCA ou PRA ? Enregistre pour réviser avant l'oral. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-78-pca-ou-pra.mp4"
+ },
+ {
+  "jour": 79,
+  "date_prevue": "2027-03-16",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : fstab",
+  "legende": "À quoi sert le fichier /etc/fstab ? Tu avais la bonne réponse avant la fin ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-79-fstab.mp4"
+ },
+ {
+  "jour": 80,
+  "date_prevue": "2027-03-17",
+  "serie": "Le piège",
+  "titre": "Un labo trop ambitieux",
+  "legende": "Tu veux dix serveurs pour ton premier labo ? Avoue en commentaire : tu l'as déjà fait ? #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-80-un-labo-trop-ambitieux.mp4"
+ },
+ {
+  "jour": 81,
+  "date_prevue": "2027-03-18",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : code HTTP 503",
+  "legende": "Que signifie le code HTTP 503 ? Écris ta réponse en commentaire avant de voir la solution. #BTSSIO #informatique #etudiantinformatique #web #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-81-http503.mp4"
+ },
+ {
+  "jour": 82,
+  "date_prevue": "2027-03-19",
+  "serie": "La commande du jour",
+  "titre": "Fini les mots de passe en SSH",
+  "legende": "Fini les mots de passe en SSH. Quelle commande veux-tu voir demain ? Demande en commentaire. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-82-fini-les-mots-de-passe-en-ssh.mp4"
+ },
+ {
+  "jour": 83,
+  "date_prevue": "2027-03-20",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : masque réseau",
+  "legende": "Quel masque correspond à /29 ? Facile ou difficile ? Donne une note sur 10 en commentaire. #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-83-masque29.mp4"
+ },
+ {
+  "jour": 84,
+  "date_prevue": "2027-03-21",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : sous-réseau",
+  "legende": "Combien d'hôtes utilisables dans un /27 ? Écris ta réponse en commentaire avant de voir la solution. #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-84-hotes27.mp4"
+ },
+ {
+  "jour": 85,
+  "date_prevue": "2027-03-22",
+  "serie": "La commande du jour",
+  "titre": "Quels disques sont branchés ?",
+  "legende": "Quels disques sont branchés ? Quelle option ajouterais-tu ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-85-quels-disques-sont-branches.mp4"
+ },
+ {
+  "jour": 86,
+  "date_prevue": "2027-03-23",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : capacité RAID 1",
+  "legende": "RAID 1 avec 2 disques de 4 To : quelle capacité utile ? Combien de secondes pour trouver ? Note ton temps en commentaire. #BTSSIO #informatique #etudiantinformatique #stockage #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-86-raid1-2-4.mp4"
+ },
+ {
+  "jour": 87,
+  "date_prevue": "2027-03-24",
+  "serie": "Le duel",
+  "titre": "GET ou POST ?",
+  "legende": "GET ou POST ? Enregistre pour réviser avant l'oral. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-87-get-ou-post.mp4"
+ },
+ {
+  "jour": 88,
+  "date_prevue": "2027-03-25",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : alias DNS",
+  "legende": "Quel enregistrement crée un alias vers un autre nom ? Envoie ce quiz à quelqu'un de ta classe et comparez vos réponses. #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-88-alias-dns.mp4"
+ },
+ {
+  "jour": 89,
+  "date_prevue": "2027-03-26",
+  "serie": "Le piège",
+  "titre": "UPDATE sans WHERE",
+  "legende": "UPDATE sans WHERE : tout le monde s'appelle Marie. Tu ajouterais quel conseil ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-89-update-sans-where.mp4"
+ },
+ {
+  "jour": 90,
+  "date_prevue": "2027-03-27",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : RGPD",
+  "legende": "Sous combien de temps notifier une violation de données à la CNIL ? Envoie ce quiz à quelqu'un de ta classe et comparez vos réponses. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-90-rgpd.mp4"
+ },
+ {
+  "jour": 91,
+  "date_prevue": "2027-03-28",
+  "serie": "La commande du jour",
+  "titre": "Le top des adresses IP",
+  "legende": "Le top des adresses IP. Quelle commande veux-tu voir demain ? Demande en commentaire. #BTSSIO #informatique #etudiantinformatique #linux #reseau",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-91-le-top-des-adresses-ip.mp4"
+ },
+ {
+  "jour": 92,
+  "date_prevue": "2027-03-29",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : conteneur",
+  "legende": "Que partage un conteneur avec son hôte ? Facile ou difficile ? Donne une note sur 10 en commentaire. #BTSSIO #informatique #etudiantinformatique #docker #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-92-conteneur.mp4"
+ },
+ {
+  "jour": 93,
+  "date_prevue": "2027-03-30",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : port LDAP",
+  "legende": "Quel port utilise LDAP par défaut ? Tu avais la bonne réponse avant la fin ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-93-portldap.mp4"
+ },
+ {
+  "jour": 94,
+  "date_prevue": "2027-03-31",
+  "serie": "Le duel",
+  "titre": "Telnet ou SSH ?",
+  "legende": "Telnet ou SSH ? Quel duel veux-tu voir ensuite ? Propose-le en commentaire. #BTSSIO #informatique #etudiantinformatique #linux #reseau",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-94-telnet-ou-ssh.mp4"
+ },
+ {
+  "jour": 95,
+  "date_prevue": "2027-04-01",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : adresse de diffusion",
+  "legende": "10.1.1.9/29 : quelle est l'adresse de diffusion ? Tu avais la bonne réponse avant la fin ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-95-diff29120.mp4"
+ },
+ {
+  "jour": 96,
+  "date_prevue": "2027-04-02",
+  "serie": "La commande du jour",
+  "titre": "Sauvegarde la config de ton switch",
+  "legende": "Sauvegarde la config de ton switch. Quelle option ajouterais-tu ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #cisco #sauvegarde",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-96-sauvegarde-la-config-de-ton-switch.mp4"
+ },
+ {
+  "jour": 97,
+  "date_prevue": "2027-04-03",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : port FTP",
+  "legende": "Quel port utilise FTP par défaut ? Écris ta réponse en commentaire avant de voir la solution. #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b086cd8be7326144b135fd75fe69a57ea6fa3712/jour-97-portftp.mp4"
+ },
+ {
+  "jour": 98,
+  "date_prevue": "2027-04-04",
+  "serie": "Le piège",
+  "titre": "Le câble dans deux prises",
+  "legende": "Un câble branché aux deux bouts sur le même switch. Et tout tombe. Envoie la vidéo à quelqu'un qui en a besoin. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-98-le-cable-dans-deux-prises.mp4"
+ },
+ {
+  "jour": 99,
+  "date_prevue": "2027-04-05",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : sous-réseau",
+  "legende": "Combien d'hôtes utilisables dans un /20 ? Tu avais la bonne réponse avant la fin ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-99-hotes20.mp4"
+ },
+ {
+  "jour": 100,
+  "date_prevue": "2027-04-06",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : intégrité",
+  "legende": "Un fichier a été modifié sans droit. Quel critère est touché ? Écris ta réponse en commentaire avant de voir la solution. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-100-integrite.mp4"
+ },
+ {
+  "jour": 101,
+  "date_prevue": "2027-04-07",
+  "serie": "La commande du jour",
+  "titre": "Ton disque va-t-il lâcher ?",
+  "legende": "Ton disque va-t-il lâcher ? Quelle commande veux-tu voir demain ? Demande en commentaire. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-101-ton-disque-va-t-il-lacher.mp4"
+ },
+ {
+  "jour": 102,
+  "date_prevue": "2027-04-08",
+  "serie": "Le duel",
+  "titre": "IMAP ou POP3 ?",
+  "legende": "IMAP ou POP3 ? Enregistre pour réviser avant l'oral. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-102-imap-ou-pop3.mp4"
+ },
+ {
+  "jour": 103,
+  "date_prevue": "2027-04-09",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : Linux, fichiers",
+  "legende": "Où sont les empreintes des mots de passe sous Linux ? Facile ou difficile ? Donne une note sur 10 en commentaire. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-103-linux-fichiers.mp4"
+ },
+ {
+  "jour": 104,
+  "date_prevue": "2027-04-10",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : droits Linux",
+  "legende": "Que donne chmod 750 ? Écris ta réponse en commentaire avant de voir la solution. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-104-chmod750.mp4"
+ },
+ {
+  "jour": 105,
+  "date_prevue": "2027-04-11",
+  "serie": "La commande du jour",
+  "titre": "Teste ta config avant de recharger",
+  "legende": "Teste ta config avant de recharger. Enregistre la vidéo, tu en auras besoin en TP. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-105-teste-ta-config-avant-de-recharger.mp4"
+ },
+ {
+  "jour": 106,
+  "date_prevue": "2027-04-12",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : binaire",
+  "legende": "Que vaut 00101010 en décimal ? Tu avais la bonne réponse avant la fin ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-106-bin42.mp4"
+ },
+ {
+  "jour": 107,
+  "date_prevue": "2027-04-13",
+  "serie": "Le piège",
+  "titre": "DROP TABLE en production",
+  "legende": "Tu te trompes de fenêtre, et tu supprimes la table en production. Ça t'est déjà arrivé ? Raconte en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-107-drop-table-en-production.mp4"
+ },
+ {
+  "jour": 108,
+  "date_prevue": "2027-04-14",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : SLA",
+  "legende": "Que fixe un SLA ? Envoie ce quiz à quelqu'un de ta classe et comparez vos réponses. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-108-sla.mp4"
+ },
+ {
+  "jour": 109,
+  "date_prevue": "2027-04-15",
+  "serie": "Le duel",
+  "titre": "Incident ou Demande ?",
+  "legende": "Incident ou Demande ? Tu utilises lequel en ce moment ? Réponds en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-109-incident-ou-demande.mp4"
+ },
+ {
+  "jour": 110,
+  "date_prevue": "2027-04-16",
+  "serie": "La commande du jour",
+  "titre": "Copie robuste sous Windows",
+  "legende": "Copie robuste sous Windows. Quelle commande veux-tu voir demain ? Demande en commentaire. #BTSSIO #informatique #etudiantinformatique #windows #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-110-copie-robuste-sous-windows.mp4"
+ },
+ {
+  "jour": 111,
+  "date_prevue": "2027-04-17",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : port DNS",
+  "legende": "Quel port utilise DNS par défaut ? Envoie ce quiz à quelqu'un de ta classe et comparez vos réponses. #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-111-portdns.mp4"
+ },
+ {
+  "jour": 112,
+  "date_prevue": "2027-04-18",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : masque réseau",
+  "legende": "Quel masque correspond à /28 ? Envoie ce quiz à quelqu'un de ta classe et comparez vos réponses. #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-112-masque28.mp4"
+ },
+ {
+  "jour": 113,
+  "date_prevue": "2027-04-19",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : chiffrement symétrique",
+  "legende": "Quel algorithme utilise la même clé des deux côtés ? Envoie ce quiz à quelqu'un de ta classe et comparez vos réponses. #BTSSIO #informatique #etudiantinformatique #cybersecurite #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-113-chiffrement-symetrique.mp4"
+ },
+ {
+  "jour": 114,
+  "date_prevue": "2027-04-20",
+  "serie": "La commande du jour",
+  "titre": "Où se perd ton paquet ?",
+  "legende": "Où se perd ton paquet ? Tu connaissais cette commande ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-114-ou-se-perd-ton-paquet.mp4"
+ },
+ {
+  "jour": 115,
+  "date_prevue": "2027-04-21",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : OSPF",
+  "legende": "Quel est le type du protocole OSPF ? Tu avais la bonne réponse avant la fin ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-115-ospf.mp4"
+ },
+ {
+  "jour": 116,
+  "date_prevue": "2027-04-22",
+  "serie": "Le piège",
+  "titre": "L'alerte que personne ne lit",
+  "legende": "Deux cents alertes par jour. Tu lis encore celle qui compte ? Envoie la vidéo à quelqu'un qui en a besoin. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-116-l-alerte-que-personne-ne-lit.mp4"
+ },
+ {
+  "jour": 117,
+  "date_prevue": "2027-04-23",
+  "serie": "Le duel",
+  "titre": "WPA2 ou WPA3 ?",
+  "legende": "WPA2 ou WPA3 ? Tu utilises lequel en ce moment ? Réponds en commentaire. #BTSSIO #informatique #etudiantinformatique #cybersecurite #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-117-wpa2-ou-wpa3.mp4"
+ },
+ {
+  "jour": 118,
+  "date_prevue": "2027-04-24",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : port PostgreSQL",
+  "legende": "Quel port utilise PostgreSQL par défaut ? Envoie ce quiz à quelqu'un de ta classe et comparez vos réponses. #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-118-portpostgresql.mp4"
+ },
+ {
+  "jour": 119,
+  "date_prevue": "2027-04-25",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : port Kerberos",
+  "legende": "Quel port utilise Kerberos par défaut ? Combien de secondes pour trouver ? Note ton temps en commentaire. #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-119-portkerberos.mp4"
+ },
+ {
+  "jour": 120,
+  "date_prevue": "2027-04-26",
+  "serie": "La commande du jour",
+  "titre": "Suis un journal en direct",
+  "legende": "Suis un journal en direct. Quelle commande veux-tu voir demain ? Demande en commentaire. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-120-suis-un-journal-en-direct.mp4"
+ },
+ {
+  "jour": 121,
+  "date_prevue": "2027-04-27",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : masque réseau",
+  "legende": "Quel masque correspond à /25 ? Écris ta réponse en commentaire avant de voir la solution. #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-121-masque25.mp4"
+ },
+ {
+  "jour": 122,
+  "date_prevue": "2027-04-28",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : hexadécimal",
+  "legende": "Comment s'écrit 160 en hexadécimal ? Combien de secondes pour trouver ? Note ton temps en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-122-hex160.mp4"
+ },
+ {
+  "jour": 123,
+  "date_prevue": "2027-04-29",
+  "serie": "La commande du jour",
+  "titre": "Qui a écrit cette ligne ?",
+  "legende": "Qui a écrit cette ligne ? Tu connaissais cette commande ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #git #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-123-qui-a-ecrit-cette-ligne.mp4"
+ },
+ {
+  "jour": 124,
+  "date_prevue": "2027-04-30",
+  "serie": "Le duel",
+  "titre": "GPO ou Script ?",
+  "legende": "GPO ou Script ? Tu confondais les deux ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #activedirectory #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-124-gpo-ou-script.mp4"
+ },
+ {
+  "jour": 125,
+  "date_prevue": "2027-05-01",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : binaire",
+  "legende": "Que vaut 11001000 en décimal ? Tu avais la bonne réponse avant la fin ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-125-bin200.mp4"
+ },
+ {
+  "jour": 126,
+  "date_prevue": "2027-05-02",
+  "serie": "Le piège",
+  "titre": "Le CV trop vague",
+  "legende": "Notions de Linux. Ça ne dit rien à un recruteur. Envoie la vidéo à quelqu'un qui en a besoin. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-126-le-cv-trop-vague.mp4"
+ },
+ {
+  "jour": 127,
+  "date_prevue": "2027-05-03",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : RAID 6",
+  "legende": "Combien de pannes de disque supporte un RAID 6 ? Envoie ce quiz à quelqu'un de ta classe et comparez vos réponses. #BTSSIO #informatique #etudiantinformatique #stockage #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-127-raid-6.mp4"
+ },
+ {
+  "jour": 128,
+  "date_prevue": "2027-05-04",
+  "serie": "La commande du jour",
+  "titre": "D'où vient ce fichier ?",
+  "legende": "D'où vient ce fichier ? Enregistre la vidéo, tu en auras besoin en TP. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-128-d-ou-vient-ce-fichier.mp4"
+ },
+ {
+  "jour": 129,
+  "date_prevue": "2027-05-05",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : modèle OSI, transport",
+  "legende": "À quelle couche OSI se trouvent TCP et UDP ? Écris ta réponse en commentaire avant de voir la solution. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-129-modele-osi-transport.mp4"
+ },
+ {
+  "jour": 130,
+  "date_prevue": "2027-05-06",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : adresses privées",
+  "legende": "Laquelle est une adresse privée ? Tu avais la bonne réponse avant la fin ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-130-adresses-privees.mp4"
+ },
+ {
+  "jour": 131,
+  "date_prevue": "2027-05-07",
+  "serie": "Le duel",
+  "titre": "Cloud public ou Cloud privé ?",
+  "legende": "Cloud public ou Cloud privé ? Tu confondais les deux ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-131-cloud-public-ou-cloud-prive.mp4"
+ },
+ {
+  "jour": 132,
+  "date_prevue": "2027-05-08",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : binaire",
+  "legende": "Que vaut 11011011 en décimal ? Écris ta réponse en commentaire avant de voir la solution. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-132-bin219.mp4"
+ },
+ {
+  "jour": 133,
+  "date_prevue": "2027-05-09",
+  "serie": "La commande du jour",
+  "titre": "Quels droits sudo as-tu ?",
+  "legende": "Quels droits sudo as-tu ? Quelle commande veux-tu voir demain ? Demande en commentaire. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-133-quels-droits-sudo-as-tu.mp4"
+ },
+ {
+  "jour": 134,
+  "date_prevue": "2027-05-10",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : trunk",
+  "legende": "Quelle norme étiquette les VLAN sur un lien trunk ? Tu avais la bonne réponse avant la fin ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #cisco #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-134-trunk.mp4"
+ },
+ {
+  "jour": 135,
+  "date_prevue": "2027-05-11",
+  "serie": "Le piège",
+  "titre": "Une boucle de requêtes",
+  "legende": "Cent clients, cent une requêtes. Ta page rame. Avoue en commentaire : tu l'as déjà fait ? #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-135-une-boucle-de-requetes.mp4"
+ },
+ {
+  "jour": 136,
+  "date_prevue": "2027-05-12",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : DHCP",
+  "legende": "Quel est l'ordre des messages DHCP ? Envoie ce quiz à quelqu'un de ta classe et comparez vos réponses. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-136-dhcp.mp4"
+ },
+ {
+  "jour": 137,
+  "date_prevue": "2027-05-13",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : capacité RAID 10",
+  "legende": "RAID 10 avec 4 disques de 2 To : quelle capacité utile ? Tu avais la bonne réponse avant la fin ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #stockage #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-137-raid10-4-2.mp4"
+ },
+ {
+  "jour": 138,
+  "date_prevue": "2027-05-14",
+  "serie": "La commande du jour",
+  "titre": "Tout savoir sur ta carte réseau",
+  "legende": "Tout savoir sur ta carte réseau. Tu connaissais cette commande ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #windows #reseau",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-138-tout-savoir-sur-ta-carte-reseau.mp4"
+ },
+ {
+  "jour": 139,
+  "date_prevue": "2027-05-15",
+  "serie": "Le duel",
+  "titre": "DELETE ou TRUNCATE ?",
+  "legende": "DELETE ou TRUNCATE ? Tu confondais les deux ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-139-delete-ou-truncate.mp4"
+ },
+ {
+  "jour": 140,
+  "date_prevue": "2027-05-16",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : hexadécimal",
+  "legende": "Comment s'écrit 255 en hexadécimal ? Écris ta réponse en commentaire avant de voir la solution. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-140-hex255.mp4"
+ },
+ {
+  "jour": 141,
+  "date_prevue": "2027-05-17",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : Git",
+  "legende": "Quelle commande crée une branche et s'y place ? Tu avais la bonne réponse avant la fin ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #git #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-141-git.mp4"
+ },
+ {
+  "jour": 142,
+  "date_prevue": "2027-05-18",
+  "serie": "La commande du jour",
+  "titre": "Remplace un mot dans un fichier",
+  "legende": "Remplace un mot dans un fichier. Tu connaissais cette commande ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-142-remplace-un-mot-dans-un-fichier.mp4"
+ },
+ {
+  "jour": 143,
+  "date_prevue": "2027-05-19",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : sous-réseau",
+  "legende": "Combien d'hôtes utilisables dans un /28 ? Combien de secondes pour trouver ? Note ton temps en commentaire. #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-143-hotes28.mp4"
+ },
+ {
+  "jour": 144,
+  "date_prevue": "2027-05-20",
+  "serie": "Le piège",
+  "titre": "Ne branche jamais cette clé",
+  "legende": "Tu trouves une clé USB sur le parking. Ne la branche jamais. Avoue en commentaire : tu l'as déjà fait ? #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-144-ne-branche-jamais-cette-cle.mp4"
+ },
+ {
+  "jour": 145,
+  "date_prevue": "2027-05-21",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : passerelle",
+  "legende": "Ton PC joint ses voisins mais pas Internet. Que vérifier d'abord ? Facile ou difficile ? Donne une note sur 10 en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-145-passerelle.mp4"
+ },
+ {
+  "jour": 146,
+  "date_prevue": "2027-05-22",
+  "serie": "Le duel",
+  "titre": "PUT ou PATCH ?",
+  "legende": "PUT ou PATCH ? Tu utilises lequel en ce moment ? Réponds en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-146-put-ou-patch.mp4"
+ },
+ {
+  "jour": 147,
+  "date_prevue": "2027-05-23",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : latence",
+  "legende": "Quelle mesure donne le temps d'aller-retour d'un paquet ? Facile ou difficile ? Donne une note sur 10 en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-147-latence.mp4"
+ },
+ {
+  "jour": 148,
+  "date_prevue": "2027-05-24",
+  "serie": "La commande du jour",
+  "titre": "Quels sont les plus gros fichiers ?",
+  "legende": "Quels sont les plus gros fichiers ? Tu connaissais cette commande ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-148-quels-sont-les-plus-gros-fichiers.mp4"
+ },
+ {
+  "jour": 149,
+  "date_prevue": "2027-05-25",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : localhost",
+  "legende": "Quelle adresse désigne ta propre machine ? Envoie ce quiz à quelqu'un de ta classe et comparez vos réponses. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-149-localhost.mp4"
+ },
+ {
+  "jour": 150,
+  "date_prevue": "2027-05-26",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : droits Linux",
+  "legende": "Que donne chmod 711 ? Tu avais la bonne réponse avant la fin ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-150-chmod711.mp4"
+ },
+ {
+  "jour": 151,
+  "date_prevue": "2027-05-27",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : messagerie",
+  "legende": "Quel enregistrement DNS désigne le serveur de messagerie d'un domaine ? Écris ta réponse en commentaire avant de voir la solution. #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-151-messagerie.mp4"
+ },
+ {
+  "jour": 152,
+  "date_prevue": "2027-05-28",
+  "serie": "La commande du jour",
+  "titre": "Lance une page web en une ligne",
+  "legende": "Lance une page web en une ligne. Enregistre la vidéo, tu en auras besoin en TP. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-152-lance-une-page-web-en-une-ligne.mp4"
+ },
+ {
+  "jour": 153,
+  "date_prevue": "2027-05-29",
+  "serie": "Le piège",
+  "titre": "Changer dix réglages d'un coup",
+  "legende": "Tu changes dix réglages, et ça remarche. Lequel était le bon ? Ça t'est déjà arrivé ? Raconte en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-153-changer-dix-reglages-d-un-coup.mp4"
+ },
+ {
+  "jour": 154,
+  "date_prevue": "2027-05-30",
+  "serie": "Le duel",
+  "titre": "SQL ou NoSQL ?",
+  "legende": "SQL ou NoSQL ? Quel duel veux-tu voir ensuite ? Propose-le en commentaire. #BTSSIO #informatique #etudiantinformatique #SQL #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-154-sql-ou-nosql.mp4"
+ },
+ {
+  "jour": 155,
+  "date_prevue": "2027-05-31",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : API REST",
+  "legende": "Quelle méthode HTTP sert à créer une ressource ? Envoie ce quiz à quelqu'un de ta classe et comparez vos réponses. #BTSSIO #informatique #etudiantinformatique #web #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-155-api-rest.mp4"
+ },
+ {
+  "jour": 156,
+  "date_prevue": "2027-06-01",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : binaire",
+  "legende": "Que vaut 00001101 en décimal ? Combien de secondes pour trouver ? Note ton temps en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-156-bin13.mp4"
+ },
+ {
+  "jour": 157,
+  "date_prevue": "2027-06-02",
+  "serie": "La commande du jour",
+  "titre": "Ton serveur rame ?",
+  "legende": "Ton serveur rame ? Tu connaissais cette commande ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-157-ton-serveur-rame.mp4"
+ },
+ {
+  "jour": 158,
+  "date_prevue": "2027-06-03",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : sous-réseau",
+  "legende": "Combien d'hôtes utilisables dans un /21 ? Écris ta réponse en commentaire avant de voir la solution. #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-158-hotes21.mp4"
+ },
+ {
+  "jour": 159,
+  "date_prevue": "2027-06-04",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : Kerberos",
+  "legende": "Quel écart d'horloge Kerberos tolère-t-il par défaut dans AD ? Écris ta réponse en commentaire avant de voir la solution. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-159-kerberos.mp4"
+ },
+ {
+  "jour": 160,
+  "date_prevue": "2027-06-05",
+  "serie": "Le duel",
+  "titre": "Statique ou DHCP ?",
+  "legende": "Statique ou DHCP ? Enregistre pour réviser avant l'oral. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-160-statique-ou-dhcp.mp4"
+ },
+ {
+  "jour": 161,
+  "date_prevue": "2027-06-06",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : hexadécimal",
+  "legende": "Comment s'écrit 47 en hexadécimal ? Envoie ce quiz à quelqu'un de ta classe et comparez vos réponses. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-161-hex47.mp4"
+ },
+ {
+  "jour": 162,
+  "date_prevue": "2027-06-07",
+  "serie": "La commande du jour",
+  "titre": "Crée un compte AD en PowerShell",
+  "legende": "Crée un compte AD en PowerShell. Quelle option ajouterais-tu ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #windows #powershell",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-162-cree-un-compte-ad-en-powershell.mp4"
+ },
+ {
+  "jour": 163,
+  "date_prevue": "2027-06-08",
+  "serie": "Le piège",
+  "titre": "Fermer un ticket trop vite",
+  "legende": "Ticket fermé, utilisateur toujours bloqué. Envoie la vidéo à quelqu'un qui en a besoin. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-163-fermer-un-ticket-trop-vite.mp4"
+ },
+ {
+  "jour": 164,
+  "date_prevue": "2027-06-09",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : adresse MAC",
+  "legende": "Combien de bits compte une adresse MAC ? Envoie ce quiz à quelqu'un de ta classe et comparez vos réponses. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@b4b4901a3dedfa1c137719eb641c53b9cb5ee507/jour-164-adresse-mac.mp4"
+ },
+ {
+  "jour": 165,
+  "date_prevue": "2027-06-10",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : clé étrangère",
+  "legende": "À quoi sert une clé étrangère ? Facile ou difficile ? Donne une note sur 10 en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-165-cle-etrangere.mp4"
+ },
+ {
+  "jour": 166,
+  "date_prevue": "2027-06-11",
+  "serie": "La commande du jour",
+  "titre": "Garde ta session ouverte",
+  "legende": "Garde ta session ouverte. Quelle commande veux-tu voir demain ? Demande en commentaire. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-166-garde-ta-session-ouverte.mp4"
+ },
+ {
+  "jour": 167,
+  "date_prevue": "2027-06-12",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : cron",
+  "legende": "Que veut dire « 0 3   1 » dans cron ? Envoie ce quiz à quelqu'un de ta classe et comparez vos réponses. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-167-cron.mp4"
+ },
+ {
+  "jour": 168,
+  "date_prevue": "2027-06-13",
+  "serie": "Le duel",
+  "titre": "Merge ou Rebase ?",
+  "legende": "Merge ou Rebase ? Enregistre pour réviser avant l'oral. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-168-merge-ou-rebase.mp4"
+ },
+ {
+  "jour": 169,
+  "date_prevue": "2027-06-14",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : adresse de diffusion",
+  "legende": "192.168.10.130/25 : quelle est l'adresse de diffusion ? Écris ta réponse en commentaire avant de voir la solution. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-169-diff25116.mp4"
+ },
+ {
+  "jour": 170,
+  "date_prevue": "2027-06-15",
+  "serie": "Le piège",
+  "titre": "Le compte de l'ancien collègue",
+  "legende": "Il est parti il y a six mois. Son compte marche encore. Avoue en commentaire : tu l'as déjà fait ? #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-170-le-compte-de-l-ancien-collegue.mp4"
+ },
+ {
+  "jour": 171,
+  "date_prevue": "2027-06-16",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : masque réseau",
+  "legende": "Quel masque correspond à /19 ? Écris ta réponse en commentaire avant de voir la solution. #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-171-masque19.mp4"
+ },
+ {
+  "jour": 172,
+  "date_prevue": "2027-06-17",
+  "serie": "La commande du jour",
+  "titre": "Copie sans tout recommencer",
+  "legende": "Copie sans tout recommencer. Quelle option ajouterais-tu ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-172-copie-sans-tout-recommencer.mp4"
+ },
+ {
+  "jour": 173,
+  "date_prevue": "2027-06-18",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : Python",
+  "legende": "Quel est l'indice du premier élément d'une liste Python ? Combien de secondes pour trouver ? Note ton temps en commentaire. #BTSSIO #informatique #etudiantinformatique #Python #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-173-python.mp4"
+ },
+ {
+  "jour": 174,
+  "date_prevue": "2027-06-19",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : code HTTP 500",
+  "legende": "Que signifie le code HTTP 500 ? Tu avais la bonne réponse avant la fin ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #web #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-174-http500.mp4"
+ },
+ {
+  "jour": 175,
+  "date_prevue": "2027-06-20",
+  "serie": "Le duel",
+  "titre": "HDD ou SSD ?",
+  "legende": "HDD ou SSD ? Tu confondais les deux ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-175-hdd-ou-ssd.mp4"
+ },
+ {
+  "jour": 176,
+  "date_prevue": "2027-06-21",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : POO",
+  "legende": "Comment s'appelle un objet créé à partir d'une classe ? Combien de secondes pour trouver ? Note ton temps en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-176-poo.mp4"
+ },
+ {
+  "jour": 177,
+  "date_prevue": "2027-06-22",
+  "serie": "La commande du jour",
+  "titre": "Mets ton travail de côté",
+  "legende": "Mets ton travail de côté. Quelle commande veux-tu voir demain ? Demande en commentaire. #BTSSIO #informatique #etudiantinformatique #git #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-177-mets-ton-travail-de-cote.mp4"
+ },
+ {
+  "jour": 178,
+  "date_prevue": "2027-06-23",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : droits Linux",
+  "legende": "Que donne chmod 660 ? Écris ta réponse en commentaire avant de voir la solution. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-178-chmod660.mp4"
+ },
+ {
+  "jour": 179,
+  "date_prevue": "2027-06-24",
+  "serie": "Le piège",
+  "titre": "Un fichier envoyé sans contrôle",
+  "legende": "Ton site accepte n'importe quel fichier ? Ça t'est déjà arrivé ? Raconte en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-179-un-fichier-envoye-sans-controle.mp4"
+ },
+ {
+  "jour": 180,
+  "date_prevue": "2027-06-25",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : binaire",
+  "legende": "Que vaut 00100101 en décimal ? Facile ou difficile ? Donne une note sur 10 en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-180-bin37.mp4"
+ },
+ {
+  "jour": 181,
+  "date_prevue": "2027-06-26",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : masque réseau",
+  "legende": "Quel masque correspond à /20 ? Combien de secondes pour trouver ? Note ton temps en commentaire. #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-181-masque20.mp4"
+ },
+ {
+  "jour": 182,
+  "date_prevue": "2027-06-27",
+  "serie": "La commande du jour",
+  "titre": "Mets ton Debian à jour",
+  "legende": "Mets ton Debian à jour. Tu connaissais cette commande ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-182-mets-ton-debian-a-jour.mp4"
+ },
+ {
+  "jour": 183,
+  "date_prevue": "2027-06-28",
+  "serie": "Le duel",
+  "titre": "Virus ou Ver ?",
+  "legende": "Virus ou Ver ? Tu confondais les deux ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-183-virus-ou-ver.mp4"
+ },
+ {
+  "jour": 184,
+  "date_prevue": "2027-06-29",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : phishing",
+  "legende": "Un mail urgent demande ton mot de passe. Que faire ? Envoie ce quiz à quelqu'un de ta classe et comparez vos réponses. #BTSSIO #informatique #etudiantinformatique #cybersecurite #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-184-phishing.mp4"
+ },
+ {
+  "jour": 185,
+  "date_prevue": "2027-06-30",
+  "serie": "La commande du jour",
+  "titre": "Crée un compte administrateur",
+  "legende": "Crée un compte administrateur. Quelle option ajouterais-tu ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-185-cree-un-compte-administrateur.mp4"
+ },
+ {
+  "jour": 186,
+  "date_prevue": "2027-07-01",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : sous-réseau",
+  "legende": "Combien d'hôtes utilisables dans un /30 ? Facile ou difficile ? Donne une note sur 10 en commentaire. #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-186-hotes30.mp4"
+ },
+ {
+  "jour": 187,
+  "date_prevue": "2027-07-02",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : code HTTP 429",
+  "legende": "Que signifie le code HTTP 429 ? Facile ou difficile ? Donne une note sur 10 en commentaire. #BTSSIO #informatique #etudiantinformatique #web #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-187-http429.mp4"
+ },
+ {
+  "jour": 188,
+  "date_prevue": "2027-07-03",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : ARP",
+  "legende": "À quoi sert ARP ? Combien de secondes pour trouver ? Note ton temps en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-188-arp.mp4"
+ },
+ {
+  "jour": 189,
+  "date_prevue": "2027-07-04",
+  "serie": "Le piège",
+  "titre": "Pas de mise à jour depuis un an",
+  "legende": "Ton serveur n'a pas redémarré depuis un an. Ce n'est pas une médaille. Tu ajouterais quel conseil ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-189-pas-de-mise-a-jour-depuis-un-an.mp4"
+ },
+ {
+  "jour": 190,
+  "date_prevue": "2027-07-05",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : ransomware",
+  "legende": "Un poste est chiffré par un rançongiciel. Premier geste ? Facile ou difficile ? Donne une note sur 10 en commentaire. #BTSSIO #informatique #etudiantinformatique #cybersecurite #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-190-ransomware.mp4"
+ },
+ {
+  "jour": 191,
+  "date_prevue": "2027-07-06",
+  "serie": "La commande du jour",
+  "titre": "Un script qui s'arrête à la première erreur",
+  "legende": "Un script qui s'arrête à la première erreur. Quelle option ajouterais-tu ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-191-un-script-qui-s-arrete-a-la-premie.mp4"
+ },
+ {
+  "jour": 192,
+  "date_prevue": "2027-07-07",
+  "serie": "Le duel",
+  "titre": "RAID ou Sauvegarde ?",
+  "legende": "RAID ou Sauvegarde ? Quel duel veux-tu voir ensuite ? Propose-le en commentaire. #BTSSIO #informatique #etudiantinformatique #stockage #sauvegarde",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-192-raid-ou-sauvegarde.mp4"
+ },
+ {
+  "jour": 193,
+  "date_prevue": "2027-07-08",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : hexadécimal",
+  "legende": "Comment s'écrit 26 en hexadécimal ? Combien de secondes pour trouver ? Note ton temps en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-193-hex26.mp4"
+ },
+ {
+  "jour": 194,
+  "date_prevue": "2027-07-09",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : groupes AD",
+  "legende": "Que veut dire AGDLP ? Envoie ce quiz à quelqu'un de ta classe et comparez vos réponses. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-194-groupes-ad.mp4"
+ },
+ {
+  "jour": 195,
+  "date_prevue": "2027-07-10",
+  "serie": "La commande du jour",
+  "titre": "Crée un VLAN sur Cisco",
+  "legende": "Crée un VLAN sur Cisco. Tu connaissais cette commande ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #cisco #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-195-cree-un-vlan-sur-cisco.mp4"
+ },
+ {
+  "jour": 196,
+  "date_prevue": "2027-07-11",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : signal Linux",
+  "legende": "Que fait la commande kill -9 ? Combien de secondes pour trouver ? Note ton temps en commentaire. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-196-signal-linux.mp4"
+ },
+ {
+  "jour": 197,
+  "date_prevue": "2027-07-12",
+  "serie": "Le duel",
+  "titre": "IA ou Machine learning ?",
+  "legende": "IA ou Machine learning ? Tu confondais les deux ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-197-ia-ou-machine-learning.mp4"
+ },
+ {
+  "jour": 198,
+  "date_prevue": "2027-07-13",
+  "serie": "Le piège",
+  "titre": "Les erreurs affichées au public",
+  "legende": "Ton site affiche ses erreurs PHP à tout le monde ? Envoie la vidéo à quelqu'un qui en a besoin. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-198-les-erreurs-affichees-au-public.mp4"
+ },
+ {
+  "jour": 199,
+  "date_prevue": "2027-07-14",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : cron, minutes",
+  "legende": "Que veut dire « /15     » dans cron ? Facile ou difficile ? Donne une note sur 10 en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-199-cron-minutes.mp4"
+ },
+ {
+  "jour": 200,
+  "date_prevue": "2027-07-15",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : port HTTP",
+  "legende": "Quel port utilise HTTP par défaut ? Tu avais la bonne réponse avant la fin ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #reseau #web",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-200-porthttp.mp4"
+ },
+ {
+  "jour": 201,
+  "date_prevue": "2027-07-16",
+  "serie": "La commande du jour",
+  "titre": "Redémarre la carte réseau Windows",
+  "legende": "Redémarre la carte réseau Windows. Quelle option ajouterais-tu ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #windows #reseau",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-201-redemarre-la-carte-reseau-windows.mp4"
+ },
+ {
+  "jour": 202,
+  "date_prevue": "2027-07-17",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : binaire",
+  "legende": "Que vaut 01100100 en décimal ? Combien de secondes pour trouver ? Note ton temps en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-202-bin100.mp4"
+ },
+ {
+  "jour": 203,
+  "date_prevue": "2027-07-18",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : SQL, NULL",
+  "legende": "Comment tester une valeur NULL en SQL ? Écris ta réponse en commentaire avant de voir la solution. #BTSSIO #informatique #etudiantinformatique #SQL #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-203-sql-null.mp4"
+ },
+ {
+  "jour": 204,
+  "date_prevue": "2027-07-19",
+  "serie": "La commande du jour",
+  "titre": "Ton site répond-il vraiment ?",
+  "legende": "Ton site répond-il vraiment ? Quelle option ajouterais-tu ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-204-ton-site-repond-il-vraiment.mp4"
+ },
+ {
+  "jour": 205,
+  "date_prevue": "2027-07-20",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : SQL, jointure",
+  "legende": "Quelle jointure garde toutes les lignes de la table de gauche ? Tu avais la bonne réponse avant la fin ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #SQL #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-205-sql-jointure.mp4"
+ },
+ {
+  "jour": 206,
+  "date_prevue": "2027-07-21",
+  "serie": "Le duel",
+  "titre": "NAS ou SAN ?",
+  "legende": "NAS ou SAN ? Quel duel veux-tu voir ensuite ? Propose-le en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-206-nas-ou-san.mp4"
+ },
+ {
+  "jour": 207,
+  "date_prevue": "2027-07-22",
+  "serie": "Le piège",
+  "titre": "Redémarrer sans chercher",
+  "legende": "Tu redémarres, ça remarche. Et demain ? Avoue en commentaire : tu l'as déjà fait ? #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-207-redemarrer-sans-chercher.mp4"
+ },
+ {
+  "jour": 208,
+  "date_prevue": "2027-07-23",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : code HTTP 404",
+  "legende": "Que signifie le code HTTP 404 ? Envoie ce quiz à quelqu'un de ta classe et comparez vos réponses. #BTSSIO #informatique #etudiantinformatique #web #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-208-http404.mp4"
+ },
+ {
+  "jour": 209,
+  "date_prevue": "2027-07-24",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : masque réseau",
+  "legende": "Quel masque correspond à /27 ? Combien de secondes pour trouver ? Note ton temps en commentaire. #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-209-masque27.mp4"
+ },
+ {
+  "jour": 210,
+  "date_prevue": "2027-07-25",
+  "serie": "La commande du jour",
+  "titre": "Compte les erreurs d'un journal",
+  "legende": "Compte les erreurs d'un journal. Quelle option ajouterais-tu ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-210-compte-les-erreurs-d-un-journal.mp4"
+ },
+ {
+  "jour": 211,
+  "date_prevue": "2027-07-26",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : boucle réseau",
+  "legende": "Quel protocole évite les boucles entre switchs ? Facile ou difficile ? Donne une note sur 10 en commentaire. #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-211-boucle-reseau.mp4"
+ },
+ {
+  "jour": 212,
+  "date_prevue": "2027-07-27",
+  "serie": "Le duel",
+  "titre": "Compilé ou Interprété ?",
+  "legende": "Compilé ou Interprété ? Enregistre pour réviser avant l'oral. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-212-compile-ou-interprete.mp4"
+ },
+ {
+  "jour": 213,
+  "date_prevue": "2027-07-28",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : capacité RAID 6",
+  "legende": "RAID 6 avec 4 disques de 4 To : quelle capacité utile ? Facile ou difficile ? Donne une note sur 10 en commentaire. #BTSSIO #informatique #etudiantinformatique #stockage #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-213-raid6-4-4.mp4"
+ },
+ {
+  "jour": 214,
+  "date_prevue": "2027-07-29",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : CNIL",
+  "legende": "Quel est le rôle de la CNIL ? Tu avais la bonne réponse avant la fin ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-214-cnil.mp4"
+ },
+ {
+  "jour": 215,
+  "date_prevue": "2027-07-30",
+  "serie": "La commande du jour",
+  "titre": "Débloque un utilisateur",
+  "legende": "Débloque un utilisateur. Tu connaissais cette commande ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #windows #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-215-debloque-un-utilisateur.mp4"
+ },
+ {
+  "jour": 216,
+  "date_prevue": "2027-07-31",
+  "serie": "Le piège",
+  "titre": "Valider seulement en JavaScript",
+  "legende": "Ton formulaire est vérifié en JavaScript ? Ce n'est pas assez. Avoue en commentaire : tu l'as déjà fait ? #BTSSIO #informatique #etudiantinformatique #javascript #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-216-valider-seulement-en-javascript.mp4"
+ },
+ {
+  "jour": 217,
+  "date_prevue": "2027-08-01",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : capacité RAID 5",
+  "legende": "RAID 5 avec 5 disques de 8 To : quelle capacité utile ? Écris ta réponse en commentaire avant de voir la solution. #BTSSIO #informatique #etudiantinformatique #stockage #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-217-raid5-5-8.mp4"
+ },
+ {
+  "jour": 218,
+  "date_prevue": "2027-08-02",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : sous-réseau",
+  "legende": "Combien d'hôtes utilisables dans un /23 ? Envoie ce quiz à quelqu'un de ta classe et comparez vos réponses. #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-218-hotes23.mp4"
+ },
+ {
+  "jour": 219,
+  "date_prevue": "2027-08-03",
+  "serie": "La commande du jour",
+  "titre": "Qui est connecté au serveur ?",
+  "legende": "Qui est connecté au serveur ? Quelle commande veux-tu voir demain ? Demande en commentaire. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-219-qui-est-connecte-au-serveur.mp4"
+ },
+ {
+  "jour": 220,
+  "date_prevue": "2027-08-04",
+  "serie": "Le duel",
+  "titre": "Git ou GitHub ?",
+  "legende": "Git ou GitHub ? Quel duel veux-tu voir ensuite ? Propose-le en commentaire. #BTSSIO #informatique #etudiantinformatique #git #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-220-git-ou-github.mp4"
+ },
+ {
+  "jour": 221,
+  "date_prevue": "2027-08-05",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : NAT",
+  "legende": "Que fait le NAT sur ta box ? Combien de secondes pour trouver ? Note ton temps en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-221-nat.mp4"
+ },
+ {
+  "jour": 222,
+  "date_prevue": "2027-08-06",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : Git, fusion",
+  "legende": "Quand Git signale-t-il un conflit ? Écris ta réponse en commentaire avant de voir la solution. #BTSSIO #informatique #etudiantinformatique #git #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-222-git-fusion.mp4"
+ },
+ {
+  "jour": 223,
+  "date_prevue": "2027-08-07",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : SYSVOL",
+  "legende": "Que contient le dossier SYSVOL d'un contrôleur de domaine ? Envoie ce quiz à quelqu'un de ta classe et comparez vos réponses. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-223-sysvol.mp4"
+ },
+ {
+  "jour": 224,
+  "date_prevue": "2027-08-08",
+  "serie": "La commande du jour",
+  "titre": "Interroge le DNS comme un pro",
+  "legende": "Interroge le DNS comme un pro. Quelle commande veux-tu voir demain ? Demande en commentaire. #BTSSIO #informatique #etudiantinformatique #linux #reseau",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-224-interroge-le-dns-comme-un-pro.mp4"
+ },
+ {
+  "jour": 225,
+  "date_prevue": "2027-08-09",
+  "serie": "Le piège",
+  "titre": "Une sauvegarde jamais testée",
+  "legende": "Une sauvegarde jamais testée n'en est pas une. Ça t'est déjà arrivé ? Raconte en commentaire. #BTSSIO #informatique #etudiantinformatique #sauvegarde #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-225-une-sauvegarde-jamais-testee.mp4"
+ },
+ {
+  "jour": 226,
+  "date_prevue": "2027-08-10",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : CIA",
+  "legende": "Que veut dire DIC en sécurité ? Tu avais la bonne réponse avant la fin ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #cybersecurite #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-226-cia.mp4"
+ },
+ {
+  "jour": 227,
+  "date_prevue": "2027-08-11",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : droits Linux",
+  "legende": "Que donne chmod 664 ? Combien de secondes pour trouver ? Note ton temps en commentaire. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-227-chmod664.mp4"
+ },
+ {
+  "jour": 228,
+  "date_prevue": "2027-08-12",
+  "serie": "Le duel",
+  "titre": "Test unitaire ou Test d'intégration ?",
+  "legende": "Test unitaire ou Test d'intégration ? Tu utilises lequel en ce moment ? Réponds en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-228-test-unitaire-ou-test-d-integratio.mp4"
+ },
+ {
+  "jour": 229,
+  "date_prevue": "2027-08-13",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : encapsulation",
+  "legende": "Quel mot-clé réserve un attribut à sa classe ? Envoie ce quiz à quelqu'un de ta classe et comparez vos réponses. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-229-encapsulation.mp4"
+ },
+ {
+  "jour": 230,
+  "date_prevue": "2027-08-14",
+  "serie": "La commande du jour",
+  "titre": "Relance avec sudo",
+  "legende": "Relance avec sudo. Tu connaissais cette commande ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-230-relance-avec-sudo.mp4"
+ },
+ {
+  "jour": 231,
+  "date_prevue": "2027-08-15",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : hexadécimal",
+  "legende": "Comment s'écrit 240 en hexadécimal ? Tu avais la bonne réponse avant la fin ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@1fdb066a29746f3b9950cbd6c83ad225b9bf70d7/jour-231-hex240.mp4"
+ },
+ {
+  "jour": 232,
+  "date_prevue": "2027-08-16",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : sauvegarde",
+  "legende": "Quelle sauvegarde copie tout depuis la dernière complète ? Tu avais la bonne réponse avant la fin ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #sauvegarde #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-232-sauvegarde.mp4"
+ },
+ {
+  "jour": 233,
+  "date_prevue": "2027-08-17",
+  "serie": "Le piège",
+  "titre": "Le Wi-Fi invité mal isolé",
+  "legende": "Ton Wi-Fi invité voit tes serveurs ? Envoie la vidéo à quelqu'un qui en a besoin. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-233-le-wi-fi-invite-mal-isole.mp4"
+ },
+ {
+  "jour": 234,
+  "date_prevue": "2027-08-18",
+  "serie": "La commande du jour",
+  "titre": "Mets un PC dans le domaine",
+  "legende": "Mets un PC dans le domaine. Enregistre la vidéo, tu en auras besoin en TP. #BTSSIO #informatique #etudiantinformatique #windows #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-234-mets-un-pc-dans-le-domaine.mp4"
+ },
+ {
+  "jour": 235,
+  "date_prevue": "2027-08-19",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : port NTP",
+  "legende": "Quel port utilise NTP par défaut ? Tu avais la bonne réponse avant la fin ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-235-portntp.mp4"
+ },
+ {
+  "jour": 236,
+  "date_prevue": "2027-08-20",
+  "serie": "Le duel",
+  "titre": "VM ou Conteneur ?",
+  "legende": "VM ou Conteneur ? Quel duel veux-tu voir ensuite ? Propose-le en commentaire. #BTSSIO #informatique #etudiantinformatique #docker #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-236-vm-ou-conteneur.mp4"
+ },
+ {
+  "jour": 237,
+  "date_prevue": "2027-08-21",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : droits Linux",
+  "legende": "Que donne chmod 775 ? Envoie ce quiz à quelqu'un de ta classe et comparez vos réponses. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-237-chmod775.mp4"
+ },
+ {
+  "jour": 238,
+  "date_prevue": "2027-08-22",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : modèle OSI",
+  "legende": "À quelle couche OSI travaille un routeur ? Facile ou difficile ? Donne une note sur 10 en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-238-modele-osi.mp4"
+ },
+ {
+  "jour": 239,
+  "date_prevue": "2027-08-23",
+  "serie": "La commande du jour",
+  "titre": "Ton service démarre-t-il tout seul ?",
+  "legende": "Ton service démarre-t-il tout seul ? Enregistre la vidéo, tu en auras besoin en TP. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-239-ton-service-demarre-t-il-tout-seul.mp4"
+ },
+ {
+  "jour": 240,
+  "date_prevue": "2027-08-24",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : hexadécimal",
+  "legende": "Comment s'écrit 127 en hexadécimal ? Écris ta réponse en commentaire avant de voir la solution. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-240-hex127.mp4"
+ },
+ {
+  "jour": 241,
+  "date_prevue": "2027-08-25",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : code HTTP 200",
+  "legende": "Que signifie le code HTTP 200 ? Envoie ce quiz à quelqu'un de ta classe et comparez vos réponses. #BTSSIO #informatique #etudiantinformatique #web #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-241-http200.mp4"
+ },
+ {
+  "jour": 242,
+  "date_prevue": "2027-08-26",
+  "serie": "La commande du jour",
+  "titre": "Pourquoi ton conteneur s'arrête ?",
+  "legende": "Pourquoi ton conteneur s'arrête ? Enregistre la vidéo, tu en auras besoin en TP. #BTSSIO #informatique #etudiantinformatique #docker #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-242-pourquoi-ton-conteneur-s-arrete.mp4"
+ },
+ {
+  "jour": 243,
+  "date_prevue": "2027-08-27",
+  "serie": "Le duel",
+  "titre": "Complète ou Incrémentielle ?",
+  "legende": "Complète ou Incrémentielle ? Tu confondais les deux ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-243-complete-ou-incrementielle.mp4"
+ },
+ {
+  "jour": 244,
+  "date_prevue": "2027-08-28",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : modèle OSI, niveau 2",
+  "legende": "À quelle couche OSI travaille un switch classique ? Tu avais la bonne réponse avant la fin ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-244-modele-osi-niveau-2.mp4"
+ },
+ {
+  "jour": 245,
+  "date_prevue": "2027-08-29",
+  "serie": "Le piège",
+  "titre": "L'oral lu mot à mot",
+  "legende": "Tu lis tes diapos à l'oral ? Le jury aussi sait lire. Tu ajouterais quel conseil ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-245-l-oral-lu-mot-a-mot.mp4"
+ },
+ {
+  "jour": 246,
+  "date_prevue": "2027-08-30",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : code HTTP 302",
+  "legende": "Que signifie le code HTTP 302 ? Tu avais la bonne réponse avant la fin ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #web #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-246-http302.mp4"
+ },
+ {
+  "jour": 247,
+  "date_prevue": "2027-08-31",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : stratégie de groupe",
+  "legende": "Dans quel ordre s'appliquent les GPO ? Combien de secondes pour trouver ? Note ton temps en commentaire. #BTSSIO #informatique #etudiantinformatique #activedirectory #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-247-strategie-de-groupe.mp4"
+ },
+ {
+  "jour": 248,
+  "date_prevue": "2027-09-01",
+  "serie": "La commande du jour",
+  "titre": "Combien de mémoire reste-t-il ?",
+  "legende": "Combien de mémoire reste-t-il ? Enregistre la vidéo, tu en auras besoin en TP. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-248-combien-de-memoire-reste-t-il.mp4"
+ },
+ {
+  "jour": 249,
+  "date_prevue": "2027-09-02",
+  "serie": "Le duel",
+  "titre": "IPv4 ou IPv6 ?",
+  "legende": "IPv4 ou IPv6 ? Enregistre pour réviser avant l'oral. #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-249-ipv4-ou-ipv6.mp4"
+ },
+ {
+  "jour": 250,
+  "date_prevue": "2027-09-03",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : IPv6",
+  "legende": "Combien de bits compte une adresse IPv6 ? Écris ta réponse en commentaire avant de voir la solution. #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-250-ipv6.mp4"
+ },
+ {
+  "jour": 251,
+  "date_prevue": "2027-09-04",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : RTO",
+  "legende": "Que mesure le RTO ? Combien de secondes pour trouver ? Note ton temps en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-251-rto.mp4"
+ },
+ {
+  "jour": 252,
+  "date_prevue": "2027-09-05",
+  "serie": "Le piège",
+  "titre": "Le certificat expiré",
+  "legende": "Lundi matin, ton site fait peur à tout le monde. Tu ajouterais quel conseil ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-252-le-certificat-expire.mp4"
+ },
+ {
+  "jour": 253,
+  "date_prevue": "2027-09-06",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : port HTTPS",
+  "legende": "Quel port utilise HTTPS par défaut ? Facile ou difficile ? Donne une note sur 10 en commentaire. #BTSSIO #informatique #etudiantinformatique #reseau #web",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-253-porthttps.mp4"
+ },
+ {
+  "jour": 254,
+  "date_prevue": "2027-09-07",
+  "serie": "La commande du jour",
+  "titre": "Retrouve une vieille commande",
+  "legende": "Retrouve une vieille commande. Enregistre la vidéo, tu en auras besoin en TP. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-254-retrouve-une-vieille-commande.mp4"
+ },
+ {
+  "jour": 255,
+  "date_prevue": "2027-09-08",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : RPO",
+  "legende": "Que mesure le RPO ? Écris ta réponse en commentaire avant de voir la solution. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-255-rpo.mp4"
+ },
+ {
+  "jour": 256,
+  "date_prevue": "2027-09-09",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : code HTTP 301",
+  "legende": "Que signifie le code HTTP 301 ? Facile ou difficile ? Donne une note sur 10 en commentaire. #BTSSIO #informatique #etudiantinformatique #web #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-256-http301.mp4"
+ },
+ {
+  "jour": 257,
+  "date_prevue": "2027-09-10",
+  "serie": "Le duel",
+  "titre": "Classe ou Objet ?",
+  "legende": "Classe ou Objet ? Tu confondais les deux ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-257-classe-ou-objet.mp4"
+ },
+ {
+  "jour": 258,
+  "date_prevue": "2027-09-11",
+  "serie": "La commande du jour",
+  "titre": "Demande une nouvelle adresse",
+  "legende": "Demande une nouvelle adresse. Quelle commande veux-tu voir demain ? Demande en commentaire. #BTSSIO #informatique #etudiantinformatique #windows #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-258-demande-une-nouvelle-adresse.mp4"
+ },
+ {
+  "jour": 259,
+  "date_prevue": "2027-09-12",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : DNS",
+  "legende": "Quel enregistrement DNS associe un nom à une adresse IPv4 ? Tu avais la bonne réponse avant la fin ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-259-dns.mp4"
+ },
+ {
+  "jour": 260,
+  "date_prevue": "2027-09-13",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : sous-réseau",
+  "legende": "Combien d'hôtes utilisables dans un /24 ? Facile ou difficile ? Donne une note sur 10 en commentaire. #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-260-hotes24.mp4"
+ },
+ {
+  "jour": 261,
+  "date_prevue": "2027-09-14",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : adresse de diffusion",
+  "legende": "10.0.5.33/27 : quelle est l'adresse de diffusion ? Combien de secondes pour trouver ? Note ton temps en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-261-diff27117.mp4"
+ },
+ {
+  "jour": 262,
+  "date_prevue": "2027-09-15",
+  "serie": "Le piège",
+  "titre": "La session ouverte",
+  "legende": "Tu vas chercher un café, et ta session reste ouverte ? Ça t'est déjà arrivé ? Raconte en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-262-la-session-ouverte.mp4"
+ },
+ {
+  "jour": 263,
+  "date_prevue": "2027-09-16",
+  "serie": "La commande du jour",
+  "titre": "Récupère de la place sur Docker",
+  "legende": "Récupère de la place sur Docker. Quelle commande veux-tu voir demain ? Demande en commentaire. #BTSSIO #informatique #etudiantinformatique #docker #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-263-recupere-de-la-place-sur-docker.mp4"
+ },
+ {
+  "jour": 264,
+  "date_prevue": "2027-09-17",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : port Telnet",
+  "legende": "Quel port utilise Telnet par défaut ? Combien de secondes pour trouver ? Note ton temps en commentaire. #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-264-porttelnet.mp4"
+ },
+ {
+  "jour": 265,
+  "date_prevue": "2027-09-18",
+  "serie": "Le duel",
+  "titre": "FTP ou SFTP ?",
+  "legende": "FTP ou SFTP ? Tu confondais les deux ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #cybersecurite #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-265-ftp-ou-sftp.mp4"
+ },
+ {
+  "jour": 266,
+  "date_prevue": "2027-09-19",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : port SNMP",
+  "legende": "Quel port utilise SNMP par défaut ? Facile ou difficile ? Donne une note sur 10 en commentaire. #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-266-portsnmp.mp4"
+ },
+ {
+  "jour": 267,
+  "date_prevue": "2027-09-20",
+  "serie": "La commande du jour",
+  "titre": "Vois ce que tu vas commiter",
+  "legende": "Vois ce que tu vas commiter. Quelle commande veux-tu voir demain ? Demande en commentaire. #BTSSIO #informatique #etudiantinformatique #git #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-267-vois-ce-que-tu-vas-commiter.mp4"
+ },
+ {
+  "jour": 268,
+  "date_prevue": "2027-09-21",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : Docker",
+  "legende": "Où garder les données d'un conteneur Docker ? Tu avais la bonne réponse avant la fin ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #docker #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-268-docker.mp4"
+ },
+ {
+  "jour": 269,
+  "date_prevue": "2027-09-22",
+  "serie": "Le piège",
+  "titre": "Deux PC, une seule adresse",
+  "legende": "Le réseau marche une fois sur deux ? Cherche le conflit d'adresses. Ça t'est déjà arrivé ? Raconte en commentaire. #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-269-deux-pc-une-seule-adresse.mp4"
+ },
+ {
+  "jour": 270,
+  "date_prevue": "2027-09-23",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : Merise",
+  "legende": "Une relation 0,n et 0,n dans un MCD donne quoi dans le MLD ? Combien de secondes pour trouver ? Note ton temps en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-270-merise.mp4"
+ },
+ {
+  "jour": 271,
+  "date_prevue": "2027-09-24",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : Dockerfile",
+  "legende": "Quelle instruction Dockerfile choisit l'image de départ ? Écris ta réponse en commentaire avant de voir la solution. #BTSSIO #informatique #etudiantinformatique #docker #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-271-dockerfile.mp4"
+ },
+ {
+  "jour": 272,
+  "date_prevue": "2027-09-25",
+  "serie": "La commande du jour",
+  "titre": "Un serveur web en une commande",
+  "legende": "Un serveur web en une commande. Tu connaissais cette commande ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #docker #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-272-un-serveur-web-en-une-commande.mp4"
+ },
+ {
+  "jour": 273,
+  "date_prevue": "2027-09-26",
+  "serie": "Le duel",
+  "titre": "RAM ou SSD ?",
+  "legende": "RAM ou SSD ? Tu utilises lequel en ce moment ? Réponds en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-273-ram-ou-ssd.mp4"
+ },
+ {
+  "jour": 274,
+  "date_prevue": "2027-09-27",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : port RDP",
+  "legende": "Quel port utilise RDP par défaut ? Facile ou difficile ? Donne une note sur 10 en commentaire. #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-274-portrdp.mp4"
+ },
+ {
+  "jour": 275,
+  "date_prevue": "2027-09-28",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : hexadécimal",
+  "legende": "Comment s'écrit 63 en hexadécimal ? Facile ou difficile ? Donne une note sur 10 en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-275-hex63.mp4"
+ },
+ {
+  "jour": 276,
+  "date_prevue": "2027-09-29",
+  "serie": "La commande du jour",
+  "titre": "Compresse un dossier",
+  "legende": "Compresse un dossier. Enregistre la vidéo, tu en auras besoin en TP. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-276-compresse-un-dossier.mp4"
+ },
+ {
+  "jour": 277,
+  "date_prevue": "2027-09-30",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : masque réseau",
+  "legende": "Quel masque correspond à /22 ? Facile ou difficile ? Donne une note sur 10 en commentaire. #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-277-masque22.mp4"
+ },
+ {
+  "jour": 278,
+  "date_prevue": "2027-10-01",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : masque réseau",
+  "legende": "Quel masque correspond à /18 ? Tu avais la bonne réponse avant la fin ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-278-masque18.mp4"
+ },
+ {
+  "jour": 279,
+  "date_prevue": "2027-10-02",
+  "serie": "Le duel",
+  "titre": "IDS ou IPS ?",
+  "legende": "IDS ou IPS ? Tu utilises lequel en ce moment ? Réponds en commentaire. #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-279-ids-ou-ips.mp4"
+ },
+ {
+  "jour": 280,
+  "date_prevue": "2027-10-03",
+  "serie": "Le piège",
+  "titre": "Le câble, encore le câble",
+  "legende": "Deux heures de recherche, et c'était le câble. Ça t'est déjà arrivé ? Raconte en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-280-le-cable-encore-le-cable.mp4"
+ },
+ {
+  "jour": 281,
+  "date_prevue": "2027-10-04",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : hexadécimal",
+  "legende": "Comment s'écrit 202 en hexadécimal ? Facile ou difficile ? Donne une note sur 10 en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-281-hex202.mp4"
+ },
+ {
+  "jour": 282,
+  "date_prevue": "2027-10-05",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : ANSSI",
+  "legende": "Que fait l'ANSSI ? Écris ta réponse en commentaire avant de voir la solution. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-282-anssi.mp4"
+ },
+ {
+  "jour": 283,
+  "date_prevue": "2027-10-06",
+  "serie": "La commande du jour",
+  "titre": "Annule un commit déjà partagé",
+  "legende": "Annule un commit déjà partagé. Quelle option ajouterais-tu ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #git #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-283-annule-un-commit-deja-partage.mp4"
+ },
+ {
+  "jour": 284,
+  "date_prevue": "2027-10-07",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : complexité",
+  "legende": "Quelle recherche est la plus rapide dans une grande liste triée ? Facile ou difficile ? Donne une note sur 10 en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-284-complexite.mp4"
+ },
+ {
+  "jour": 285,
+  "date_prevue": "2027-10-08",
+  "serie": "La commande du jour",
+  "titre": "Trouve les comptes oubliés",
+  "legende": "Trouve les comptes oubliés. Quelle commande veux-tu voir demain ? Demande en commentaire. #BTSSIO #informatique #etudiantinformatique #windows #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-285-trouve-les-comptes-oublies.mp4"
+ },
+ {
+  "jour": 286,
+  "date_prevue": "2027-10-09",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : XSS",
+  "legende": "Où s'exécute le code d'une attaque XSS ? Facile ou difficile ? Donne une note sur 10 en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-286-xss.mp4"
+ },
+ {
+  "jour": 287,
+  "date_prevue": "2027-10-10",
+  "serie": "Le duel",
+  "titre": "INNER JOIN ou LEFT JOIN ?",
+  "legende": "INNER JOIN ou LEFT JOIN ? Tu utilises lequel en ce moment ? Réponds en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-287-inner-join-ou-left-join.mp4"
+ },
+ {
+  "jour": 288,
+  "date_prevue": "2027-10-11",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : binaire",
+  "legende": "Que vaut 01001011 en décimal ? Écris ta réponse en commentaire avant de voir la solution. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-288-bin75.mp4"
+ },
+ {
+  "jour": 289,
+  "date_prevue": "2027-10-12",
+  "serie": "Le piège",
+  "titre": "Ça marche sur ma machine",
+  "legende": "Ça marche sur ma machine. Oui, mais pas sur le serveur. Tu ajouterais quel conseil ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-289-ca-marche-sur-ma-machine.mp4"
+ },
+ {
+  "jour": 290,
+  "date_prevue": "2027-10-13",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : masque réseau",
+  "legende": "Quel masque correspond à /21 ? Envoie ce quiz à quelqu'un de ta classe et comparez vos réponses. #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-290-masque21.mp4"
+ },
+ {
+  "jour": 291,
+  "date_prevue": "2027-10-14",
+  "serie": "La commande du jour",
+  "titre": "Ouvre un port sur Debian",
+  "legende": "Ouvre un port sur Debian. Tu connaissais cette commande ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #linux #reseau",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-291-ouvre-un-port-sur-debian.mp4"
+ },
+ {
+  "jour": 292,
+  "date_prevue": "2027-10-15",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : moindre privilège",
+  "legende": "Que dit le principe de moindre privilège ? Combien de secondes pour trouver ? Note ton temps en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-292-moindre-privilege.mp4"
+ },
+ {
+  "jour": 293,
+  "date_prevue": "2027-10-16",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : droits Linux",
+  "legende": "Que donne chmod 600 ? Facile ou difficile ? Donne une note sur 10 en commentaire. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-293-chmod600.mp4"
+ },
+ {
+  "jour": 294,
+  "date_prevue": "2027-10-17",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : intelligence artificielle",
+  "legende": "Qu'est-ce qu'une hallucination d'IA ? Combien de secondes pour trouver ? Note ton temps en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-294-intelligence-artificielle.mp4"
+ },
+ {
+  "jour": 295,
+  "date_prevue": "2027-10-18",
+  "serie": "Le duel",
+  "titre": "Cookie ou Session ?",
+  "legende": "Cookie ou Session ? Tu confondais les deux ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-295-cookie-ou-session.mp4"
+ },
+ {
+  "jour": 296,
+  "date_prevue": "2027-10-19",
+  "serie": "La commande du jour",
+  "titre": "Quel programme utilise ce port ?",
+  "legende": "Quel programme utilise ce port ? Tu connaissais cette commande ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #windows #reseau",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-296-quel-programme-utilise-ce-port.mp4"
+ },
+ {
+  "jour": 297,
+  "date_prevue": "2027-10-20",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : binaire",
+  "legende": "Que vaut 00010101 en décimal ? Envoie ce quiz à quelqu'un de ta classe et comparez vos réponses. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-297-bin21.mp4"
+ },
+ {
+  "jour": 298,
+  "date_prevue": "2027-10-21",
+  "serie": "Le piège",
+  "titre": "SELECT  partout",
+  "legende": "Tu écris SELECT étoile partout ? Envoie la vidéo à quelqu'un qui en a besoin. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@feefe939afc56677d4367e09198524e23a9bbb64/jour-298-select-partout.mp4"
+ },
+ {
+  "jour": 299,
+  "date_prevue": "2027-10-22",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : droits Linux",
+  "legende": "Que donne chmod 444 ? Facile ou difficile ? Donne une note sur 10 en commentaire. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-299-chmod444.mp4"
+ },
+ {
+  "jour": 300,
+  "date_prevue": "2027-10-23",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : hexadécimal",
+  "legende": "Comment s'écrit 90 en hexadécimal ? Tu avais la bonne réponse avant la fin ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-300-hex90.mp4"
+ },
+ {
+  "jour": 301,
+  "date_prevue": "2027-10-24",
+  "serie": "La commande du jour",
+  "titre": "Bloque les robots sur SSH",
+  "legende": "Bloque les robots sur SSH. Enregistre la vidéo, tu en auras besoin en TP. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-301-bloque-les-robots-sur-ssh.mp4"
+ },
+ {
+  "jour": 302,
+  "date_prevue": "2027-10-25",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : SQL, doublons",
+  "legende": "Quel mot-clé SQL retire les doublons ? Combien de secondes pour trouver ? Note ton temps en commentaire. #BTSSIO #informatique #etudiantinformatique #SQL #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-302-sql-doublons.mp4"
+ },
+ {
+  "jour": 303,
+  "date_prevue": "2027-10-26",
+  "serie": "Le duel",
+  "titre": "Hub ou Switch ?",
+  "legende": "Hub ou Switch ? Quel duel veux-tu voir ensuite ? Propose-le en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-303-hub-ou-switch.mp4"
+ },
+ {
+  "jour": 304,
+  "date_prevue": "2027-10-27",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : partage Windows",
+  "legende": "Partage en lecture, NTFS en modification. Quel droit par le réseau ? Écris ta réponse en commentaire avant de voir la solution. #BTSSIO #informatique #etudiantinformatique #windows #reseau",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-304-partage-windows.mp4"
+ },
+ {
+  "jour": 305,
+  "date_prevue": "2027-10-28",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : binaire",
+  "legende": "Que vaut 10000001 en décimal ? Envoie ce quiz à quelqu'un de ta classe et comparez vos réponses. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-305-bin129.mp4"
+ },
+ {
+  "jour": 306,
+  "date_prevue": "2027-10-29",
+  "serie": "La commande du jour",
+  "titre": "Quels services ont planté ?",
+  "legende": "Quels services ont planté ? Quelle option ajouterais-tu ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-306-quels-services-ont-plante.mp4"
+ },
+ {
+  "jour": 307,
+  "date_prevue": "2027-10-30",
+  "serie": "Le piège",
+  "titre": "Deux serveurs DHCP",
+  "legende": "Une box ajoutée au bureau, et la moitié des postes perdent le réseau. Avoue en commentaire : tu l'as déjà fait ? #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-307-deux-serveurs-dhcp.mp4"
+ },
+ {
+  "jour": 308,
+  "date_prevue": "2027-10-31",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : Python, plage",
+  "legende": "Que contient list(range(3)) en Python ? Envoie ce quiz à quelqu'un de ta classe et comparez vos réponses. #BTSSIO #informatique #etudiantinformatique #Python #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-308-python-plage.mp4"
+ },
+ {
+  "jour": 309,
+  "date_prevue": "2027-11-01",
+  "serie": "La commande du jour",
+  "titre": "Regarde l'heure de ton serveur",
+  "legende": "Regarde l'heure de ton serveur. Tu connaissais cette commande ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-309-regarde-l-heure-de-ton-serveur.mp4"
+ },
+ {
+  "jour": 310,
+  "date_prevue": "2027-11-02",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : port IMAPS",
+  "legende": "Quel port utilise IMAPS par défaut ? Écris ta réponse en commentaire avant de voir la solution. #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-310-portimaps.mp4"
+ },
+ {
+  "jour": 311,
+  "date_prevue": "2027-11-03",
+  "serie": "Le duel",
+  "titre": "Switch ou Routeur ?",
+  "legende": "Switch ou Routeur ? Tu confondais les deux ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-311-switch-ou-routeur.mp4"
+ },
+ {
+  "jour": 312,
+  "date_prevue": "2027-11-04",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : ping",
+  "legende": "Quel protocole utilise la commande ping ? Envoie ce quiz à quelqu'un de ta classe et comparez vos réponses. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-312-ping.mp4"
+ },
+ {
+  "jour": 313,
+  "date_prevue": "2027-11-05",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : BGP",
+  "legende": "Quel protocole relie les opérateurs d'Internet entre eux ? Écris ta réponse en commentaire avant de voir la solution. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-313-bgp.mp4"
+ },
+ {
+  "jour": 314,
+  "date_prevue": "2027-11-06",
+  "serie": "Le piège",
+  "titre": "Le script sans commentaire",
+  "legende": "Ton script marche. Mais qui le comprendra dans six mois ? Ça t'est déjà arrivé ? Raconte en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-314-le-script-sans-commentaire.mp4"
+ },
+ {
+  "jour": 315,
+  "date_prevue": "2027-11-07",
+  "serie": "La commande du jour",
+  "titre": "Un historique Git lisible",
+  "legende": "Un historique Git lisible. Enregistre la vidéo, tu en auras besoin en TP. #BTSSIO #informatique #etudiantinformatique #git #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-315-un-historique-git-lisible.mp4"
+ },
+ {
+  "jour": 316,
+  "date_prevue": "2027-11-08",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : CSS",
+  "legende": "Quel sélecteur CSS est le plus prioritaire ? Tu avais la bonne réponse avant la fin ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #web #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-316-css.mp4"
+ },
+ {
+  "jour": 317,
+  "date_prevue": "2027-11-09",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : hachage",
+  "legende": "Lequel est une fonction de hachage ? Combien de secondes pour trouver ? Note ton temps en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-317-hachage.mp4"
+ },
+ {
+  "jour": 318,
+  "date_prevue": "2027-11-10",
+  "serie": "Le duel",
+  "titre": "Front-end ou Back-end ?",
+  "legende": "Front-end ou Back-end ? Tu utilises lequel en ce moment ? Réponds en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-318-front-end-ou-back-end.mp4"
+ },
+ {
+  "jour": 319,
+  "date_prevue": "2027-11-11",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : hexadécimal",
+  "legende": "Comment s'écrit 171 en hexadécimal ? Envoie ce quiz à quelqu'un de ta classe et comparez vos réponses. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-319-hex171.mp4"
+ },
+ {
+  "jour": 320,
+  "date_prevue": "2027-11-12",
+  "serie": "La commande du jour",
+  "titre": "Le fichier config que tout le monde oublie",
+  "legende": "Le fichier config que tout le monde oublie. Tu connaissais cette commande ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-320-le-fichier-config-que-tout-le-mond.mp4"
+ },
+ {
+  "jour": 321,
+  "date_prevue": "2027-11-13",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : masque réseau",
+  "legende": "Quel masque correspond à /23 ? Tu avais la bonne réponse avant la fin ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-321-masque23.mp4"
+ },
+ {
+  "jour": 322,
+  "date_prevue": "2027-11-14",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : port MySQL",
+  "legende": "Quel port utilise MySQL par défaut ? Combien de secondes pour trouver ? Note ton temps en commentaire. #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-322-portmysql.mp4"
+ },
+ {
+  "jour": 323,
+  "date_prevue": "2027-11-15",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : DNS inversé",
+  "legende": "Quel enregistrement donne un nom à partir d'une adresse IP ? Combien de secondes pour trouver ? Note ton temps en commentaire. #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-323-dns-inverse.mp4"
+ },
+ {
+  "jour": 324,
+  "date_prevue": "2027-11-16",
+  "serie": "Le piège",
+  "titre": "L'identifiant dans l'adresse",
+  "legende": "Change le numéro dans l'adresse, et tu vois la facture du voisin. Tu ajouterais quel conseil ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-324-l-identifiant-dans-l-adresse.mp4"
+ },
+ {
+  "jour": 325,
+  "date_prevue": "2027-11-17",
+  "serie": "Le duel",
+  "titre": "2,4 GHz ou 5 GHz ?",
+  "legende": "2,4 GHz ou 5 GHz ? Tu confondais les deux ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-325-2-4-ghz-ou-5-ghz.mp4"
+ },
+ {
+  "jour": 326,
+  "date_prevue": "2027-11-18",
+  "serie": "La commande du jour",
+  "titre": "Où est branché ce PC ?",
+  "legende": "Où est branché ce PC ? Enregistre la vidéo, tu en auras besoin en TP. #BTSSIO #informatique #etudiantinformatique #cisco #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-326-ou-est-branche-ce-pc.mp4"
+ },
+ {
+  "jour": 327,
+  "date_prevue": "2027-11-19",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : code HTTP 400",
+  "legende": "Que signifie le code HTTP 400 ? Écris ta réponse en commentaire avant de voir la solution. #BTSSIO #informatique #etudiantinformatique #web #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-327-http400.mp4"
+ },
+ {
+  "jour": 328,
+  "date_prevue": "2027-11-20",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : droits Linux",
+  "legende": "Que donne chmod 755 ? Combien de secondes pour trouver ? Note ton temps en commentaire. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-328-chmod755.mp4"
+ },
+ {
+  "jour": 329,
+  "date_prevue": "2027-11-21",
+  "serie": "La commande du jour",
+  "titre": "Quand expire ton certificat ?",
+  "legende": "Quand expire ton certificat ? Quelle commande veux-tu voir demain ? Demande en commentaire. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-329-quand-expire-ton-certificat.mp4"
+ },
+ {
+  "jour": 330,
+  "date_prevue": "2027-11-22",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : ITIL",
+  "legende": "Dans ITIL, qu'est-ce qu'un problème ? Combien de secondes pour trouver ? Note ton temps en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-330-itil.mp4"
+ },
+ {
+  "jour": 331,
+  "date_prevue": "2027-11-23",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : MVC",
+  "legende": "Dans MVC, qui affiche les données ? Facile ou difficile ? Donne une note sur 10 en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-331-mvc.mp4"
+ },
+ {
+  "jour": 332,
+  "date_prevue": "2027-11-24",
+  "serie": "Le duel",
+  "titre": "MCD ou MLD ?",
+  "legende": "MCD ou MLD ? Enregistre pour réviser avant l'oral. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-332-mcd-ou-mld.mp4"
+ },
+ {
+  "jour": 333,
+  "date_prevue": "2027-11-25",
+  "serie": "La commande du jour",
+  "titre": "Pourquoi ta requête est lente ?",
+  "legende": "Pourquoi ta requête est lente ? Enregistre la vidéo, tu en auras besoin en TP. #BTSSIO #informatique #etudiantinformatique #SQL #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-333-pourquoi-ta-requete-est-lente.mp4"
+ },
+ {
+  "jour": 334,
+  "date_prevue": "2027-11-26",
+  "serie": "Le piège",
+  "titre": "Des données perso dans une IA",
+  "legende": "Tu colles un fichier client dans une IA en ligne ? Avoue en commentaire : tu l'as déjà fait ? #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-334-des-donnees-perso-dans-une-ia.mp4"
+ },
+ {
+  "jour": 335,
+  "date_prevue": "2027-11-27",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : adresse de diffusion",
+  "legende": "192.168.50.99/26 : quelle est l'adresse de diffusion ? Écris ta réponse en commentaire avant de voir la solution. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-335-diff26121.mp4"
+ },
+ {
+  "jour": 336,
+  "date_prevue": "2027-11-28",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : capacité RAID 5",
+  "legende": "RAID 5 avec 3 disques de 4 To : quelle capacité utile ? Envoie ce quiz à quelqu'un de ta classe et comparez vos réponses. #BTSSIO #informatique #etudiantinformatique #stockage #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-336-raid5-3-4.mp4"
+ },
+ {
+  "jour": 337,
+  "date_prevue": "2027-11-29",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : relais DHCP",
+  "legende": "Un serveur DHCP est sur un autre réseau. Que faut-il ? Facile ou difficile ? Donne une note sur 10 en commentaire. #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-337-relais-dhcp.mp4"
+ },
+ {
+  "jour": 338,
+  "date_prevue": "2027-11-30",
+  "serie": "Le duel",
+  "titre": "Héritage ou Interface ?",
+  "legende": "Héritage ou Interface ? Quel duel veux-tu voir ensuite ? Propose-le en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-338-heritage-ou-interface.mp4"
+ },
+ {
+  "jour": 339,
+  "date_prevue": "2027-12-01",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : JavaScript, égalité",
+  "legende": "Quel opérateur compare la valeur et le type ? Écris ta réponse en commentaire avant de voir la solution. #BTSSIO #informatique #etudiantinformatique #javascript #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-339-javascript-egalite.mp4"
+ },
+ {
+  "jour": 340,
+  "date_prevue": "2027-12-02",
+  "serie": "La commande du jour",
+  "titre": "Lis les erreurs de Windows",
+  "legende": "Lis les erreurs de Windows. Enregistre la vidéo, tu en auras besoin en TP. #BTSSIO #informatique #etudiantinformatique #windows #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-340-lis-les-erreurs-de-windows.mp4"
+ },
+ {
+  "jour": 341,
+  "date_prevue": "2027-12-03",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : JavaScript",
+  "legende": "Que vaut \"5\" + 3 en JavaScript ? Tu avais la bonne réponse avant la fin ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #javascript #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-341-javascript.mp4"
+ },
+ {
+  "jour": 342,
+  "date_prevue": "2027-12-04",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : clé primaire",
+  "legende": "Que garantit une clé primaire ? Envoie ce quiz à quelqu'un de ta classe et comparez vos réponses. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-342-cle-primaire.mp4"
+ },
+ {
+  "jour": 343,
+  "date_prevue": "2027-12-05",
+  "serie": "Le piège",
+  "titre": "Le mot de passe par défaut",
+  "legende": "admin, admin. Tu l'as changé, au moins ? Ça t'est déjà arrivé ? Raconte en commentaire. #BTSSIO #informatique #etudiantinformatique #cybersecurite #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-343-le-mot-de-passe-par-defaut.mp4"
+ },
+ {
+  "jour": 344,
+  "date_prevue": "2027-12-06",
+  "serie": "La commande du jour",
+  "titre": "Quelle est ton adresse IP ?",
+  "legende": "Quelle est ton adresse IP ? Tu connaissais cette commande ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #linux #reseau",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-344-quelle-est-ton-adresse-ip.mp4"
+ },
+ {
+  "jour": 345,
+  "date_prevue": "2027-12-07",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : adresse de diffusion",
+  "legende": "172.16.4.20/23 : quelle est l'adresse de diffusion ? Envoie ce quiz à quelqu'un de ta classe et comparez vos réponses. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-345-diff23118.mp4"
+ },
+ {
+  "jour": 346,
+  "date_prevue": "2027-12-08",
+  "serie": "Le duel",
+  "titre": "HTTP ou HTTPS ?",
+  "legende": "HTTP ou HTTPS ? Quel duel veux-tu voir ensuite ? Propose-le en commentaire. #BTSSIO #informatique #etudiantinformatique #web #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-346-http-ou-https.mp4"
+ },
+ {
+  "jour": 347,
+  "date_prevue": "2027-12-09",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : port SMB",
+  "legende": "Quel port utilise SMB par défaut ? Écris ta réponse en commentaire avant de voir la solution. #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-347-portsmb.mp4"
+ },
+ {
+  "jour": 348,
+  "date_prevue": "2027-12-10",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : lien symbolique",
+  "legende": "Que devient un lien symbolique si on supprime sa cible ? Écris ta réponse en commentaire avant de voir la solution. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-348-lien-symbolique.mp4"
+ },
+ {
+  "jour": 349,
+  "date_prevue": "2027-12-11",
+  "serie": "La commande du jour",
+  "titre": "Vérifie un téléchargement",
+  "legende": "Vérifie un téléchargement. Quelle option ajouterais-tu ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-349-verifie-un-telechargement.mp4"
+ },
+ {
+  "jour": 350,
+  "date_prevue": "2027-12-12",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : Linux, configuration",
+  "legende": "Quel dossier contient la configuration du système Linux ? Écris ta réponse en commentaire avant de voir la solution. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-350-linux-configuration.mp4"
+ },
+ {
+  "jour": 351,
+  "date_prevue": "2027-12-13",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : sous-réseau",
+  "legende": "Combien d'hôtes utilisables dans un /25 ? Tu avais la bonne réponse avant la fin ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-351-hotes25.mp4"
+ },
+ {
+  "jour": 352,
+  "date_prevue": "2027-12-14",
+  "serie": "Le piège",
+  "titre": "Le lien presque officiel",
+  "legende": "Ce lien a l'air officiel. Regarde mieux. Tu ajouterais quel conseil ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-352-le-lien-presque-officiel.mp4"
+ },
+ {
+  "jour": 353,
+  "date_prevue": "2027-12-15",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : code HTTP 401",
+  "legende": "Que signifie le code HTTP 401 ? Combien de secondes pour trouver ? Note ton temps en commentaire. #BTSSIO #informatique #etudiantinformatique #web #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-353-http401.mp4"
+ },
+ {
+  "jour": 354,
+  "date_prevue": "2027-12-16",
+  "serie": "La commande du jour",
+  "titre": "Entre dans un conteneur",
+  "legende": "Entre dans un conteneur. Quelle option ajouterais-tu ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #docker #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-354-entre-dans-un-conteneur.mp4"
+ },
+ {
+  "jour": 355,
+  "date_prevue": "2027-12-17",
+  "serie": "Le duel",
+  "titre": "Pare-feu ou Antivirus ?",
+  "legende": "Pare-feu ou Antivirus ? Enregistre pour réviser avant l'oral. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-355-pare-feu-ou-antivirus.mp4"
+ },
+ {
+  "jour": 356,
+  "date_prevue": "2027-12-18",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : RAID 0",
+  "legende": "Quel RAID n'apporte aucune sécurité ? Facile ou difficile ? Donne une note sur 10 en commentaire. #BTSSIO #informatique #etudiantinformatique #cybersecurite #stockage",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-356-raid-0.mp4"
+ },
+ {
+  "jour": 357,
+  "date_prevue": "2027-12-19",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : adresse IPv6 locale",
+  "legende": "Par quoi commence une adresse IPv6 de lien local ? Combien de secondes pour trouver ? Note ton temps en commentaire. #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-357-adresse-ipv6-locale.mp4"
+ },
+ {
+  "jour": 358,
+  "date_prevue": "2027-12-20",
+  "serie": "La commande du jour",
+  "titre": "Répare les fichiers de Windows",
+  "legende": "Répare les fichiers de Windows. Quelle option ajouterais-tu ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #windows #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-358-repare-les-fichiers-de-windows.mp4"
+ },
+ {
+  "jour": 359,
+  "date_prevue": "2027-12-21",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : SSH",
+  "legende": "Quelle clé copies-tu sur le serveur pour SSH ? Envoie ce quiz à quelqu'un de ta classe et comparez vos réponses. #BTSSIO #informatique #etudiantinformatique #linux #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-359-ssh.mp4"
+ },
+ {
+  "jour": 360,
+  "date_prevue": "2027-12-22",
+  "serie": "Le piège",
+  "titre": "Tout dans le même VLAN",
+  "legende": "Serveurs, postes, imprimantes : tout dans le même réseau ? Avoue en commentaire : tu l'as déjà fait ? #BTSSIO #informatique #etudiantinformatique #cisco #reseau",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-360-tout-dans-le-meme-vlan.mp4"
+ },
+ {
+  "jour": 361,
+  "date_prevue": "2027-12-23",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : RAG",
+  "legende": "Que fait un système RAG ? Envoie ce quiz à quelqu'un de ta classe et comparez vos réponses. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-361-rag.mp4"
+ },
+ {
+  "jour": 362,
+  "date_prevue": "2027-12-24",
+  "serie": "Le duel",
+  "titre": "SaaS ou IaaS ?",
+  "legende": "SaaS ou IaaS ? Tu utilises lequel en ce moment ? Réponds en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-362-saas-ou-iaas.mp4"
+ },
+ {
+  "jour": 363,
+  "date_prevue": "2027-12-25",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : WSUS",
+  "legende": "À quoi sert WSUS ? Combien de secondes pour trouver ? Note ton temps en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-363-wsus.mp4"
+ },
+ {
+  "jour": 364,
+  "date_prevue": "2027-12-26",
+  "serie": "La commande du jour",
+  "titre": "Le processus qui mange tout",
+  "legende": "Le processus qui mange tout. Tu connaissais cette commande ? Dis-le en commentaire. #BTSSIO #informatique #etudiantinformatique #windows #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-364-le-processus-qui-mange-tout.mp4"
+ },
+ {
+  "jour": 365,
+  "date_prevue": "2027-12-27",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : route par défaut",
+  "legende": "Comment s'écrit la route par défaut en IPv4 ? Combien de secondes pour trouver ? Note ton temps en commentaire. #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7dc18af352edb1a88147d08546b029f7bd89f7f0/jour-365-route-par-defaut.mp4"
  }
 ]
