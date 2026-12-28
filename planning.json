@@ -1,0 +1,272 @@
+[
+ {
+  "jour": 1,
+  "fichier": "jour-01-presentation.mp4",
+  "serie": "INFRAMCIE",
+  "titre": "Tout ton BTS SIO au même endroit",
+  "legende": "Du BTS SIO au Master 2 : 19 espaces de cours, TP, devoirs et quiz sur une seule plateforme. Tu es en SISR ou en SLAM ? #BTSSIO #informatique #etudiantinformatique #SISR #SLAM",
+  "statut": "a_publier",
+  "date_publication": null
+ },
+ {
+  "jour": 2,
+  "fichier": "jour-02-apipa.mp4",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : l'adresse 169.254",
+  "legende": "169.254.x.x, tu l'as déjà vue ? Dis en commentaire si tu avais la bonne réponse avant la fin. #BTSSIO #informatique #etudiantinformatique #reseau #SISR",
+  "statut": "a_publier",
+  "date_publication": null
+ },
+ {
+  "jour": 3,
+  "fichier": "jour-03-ss.mp4",
+  "serie": "La commande du jour",
+  "titre": "Quels ports sont ouverts ?",
+  "legende": "Une commande à connaître avant toute épreuve pratique. Tu utilises encore netstat ? #BTSSIO #informatique #etudiantinformatique #linux #sysadmin",
+  "statut": "a_publier",
+  "date_publication": null
+ },
+ {
+  "jour": 4,
+  "fichier": "jour-04-dns-ad.mp4",
+  "serie": "Le piège",
+  "titre": "Le DNS qui casse Active Directory",
+  "legende": "L'erreur classique quand un poste refuse de joindre le domaine. Elle t'est déjà arrivée ? #BTSSIO #informatique #etudiantinformatique #activedirectory #windowsserver",
+  "statut": "a_publier",
+  "date_publication": null
+ },
+ {
+  "jour": 5,
+  "fichier": "jour-05-sisr-slam.mp4",
+  "serie": "Le duel",
+  "titre": "SISR ou SLAM ?",
+  "legende": "Team SISR ou team SLAM ? Réponds en un mot en commentaire. #BTSSIO #informatique #etudiantinformatique #SISR #SLAM #orientation",
+  "statut": "a_publier",
+  "date_publication": null
+ },
+ {
+  "jour": 6,
+  "fichier": "jour-06-sous-reseau.mp4",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : combien d'hôtes dans un /26 ?",
+  "legende": "Tu l'as fait de tête ? Écris ton temps en commentaire. #BTSSIO #informatique #etudiantinformatique #reseau #CCNA",
+  "statut": "a_publier",
+  "date_publication": null
+ },
+ {
+  "jour": 7,
+  "fichier": "jour-07-journalctl.mp4",
+  "serie": "La commande du jour",
+  "titre": "Lire les erreurs d'un service",
+  "legende": "Avant de redémarrer au hasard, on lit les journaux. Quel est ton premier réflexe quand un service plante ? #BTSSIO #informatique #etudiantinformatique #linux #debian #sysadmin",
+  "statut": "a_publier",
+  "date_publication": null
+ },
+ {
+  "jour": 8,
+  "fichier": "jour-08-projets.mp4",
+  "serie": "INFRAMCIE",
+  "titre": "95 projets pour t'entraîner",
+  "legende": "95 projets avec leur cahier des charges, comme en entreprise. Quel type de projet te manque pour ton portfolio ? #BTSSIO #informatique #etudiantinformatique #projetinformatique #portfolio",
+  "statut": "a_publier",
+  "date_publication": null
+ },
+ {
+  "jour": 9,
+  "fichier": "jour-09-snapshot.mp4",
+  "serie": "Le piège",
+  "titre": "Un snapshot n'est pas une sauvegarde",
+  "legende": "Snapshot avant une mise à jour : oui. Comme seule sauvegarde : non. Et toi, tu testes tes restaurations ? #BTSSIO #informatique #etudiantinformatique #proxmox #sauvegarde",
+  "statut": "a_publier",
+  "date_publication": null
+ },
+ {
+  "jour": 10,
+  "fichier": "jour-10-ldaps.mp4",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : le port de LDAPS",
+  "legende": "Combien de ports tu connais par cœur ? Lance un numéro en commentaire, les autres répondent. #BTSSIO #informatique #etudiantinformatique #reseau #ldap",
+  "statut": "a_publier",
+  "date_publication": null
+ },
+ {
+  "jour": 11,
+  "fichier": "jour-11-tcp-udp.mp4",
+  "serie": "Le duel",
+  "titre": "TCP ou UDP ?",
+  "legende": "Le DNS utilise surtout UDP, mais aussi TCP. Tu le savais ? #BTSSIO #informatique #etudiantinformatique #reseau #cours",
+  "statut": "a_publier",
+  "date_publication": null
+ },
+ {
+  "jour": 12,
+  "fichier": "jour-12-test-port.mp4",
+  "serie": "La commande du jour",
+  "titre": "Tester un port avec PowerShell",
+  "legende": "Un ping qui répond ne prouve pas que le service marche. Tu testes comment, toi ? #BTSSIO #informatique #etudiantinformatique #powershell #windows",
+  "statut": "a_publier",
+  "date_publication": null
+ },
+ {
+  "jour": 13,
+  "fichier": "jour-13-chmod777.mp4",
+  "serie": "Le piège",
+  "titre": "Arrête avec chmod 777",
+  "legende": "chmod 777, tout le monde peut écrire, même un attaquant. Avoue en commentaire si tu l'as déjà fait. #BTSSIO #informatique #etudiantinformatique #linux #cybersecurite",
+  "statut": "a_publier",
+  "date_publication": null
+ },
+ {
+  "jour": 14,
+  "fichier": "jour-14-gui-cli.mp4",
+  "serie": "INFRAMCIE",
+  "titre": "Souris ou terminal ?",
+  "legende": "Chaque sujet a deux guides PDF : interface graphique ou ligne de commande. Tu es plutôt souris ou terminal ? #BTSSIO #informatique #etudiantinformatique #sysadmin #tuto",
+  "statut": "a_publier",
+  "date_publication": null
+ },
+ {
+  "jour": 15,
+  "fichier": "jour-15-raid5.mp4",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : la capacité d'un RAID 5",
+  "legende": "RAID 5, RAID 6 ou RAID 10 chez toi ? Dis pourquoi en commentaire. #BTSSIO #informatique #etudiantinformatique #stockage #SISR",
+  "statut": "a_publier",
+  "date_publication": null
+ },
+ {
+  "jour": 16,
+  "fichier": "jour-16-git-restore.mp4",
+  "serie": "La commande du jour",
+  "titre": "Annuler un git add",
+  "legende": "Ça sauve des vies avant un commit. Quelle commande Git te fait encore peur ? #BTSSIO #informatique #etudiantinformatique #git #SLAM #developpeur",
+  "statut": "a_publier",
+  "date_publication": null
+ },
+ {
+  "jour": 17,
+  "fichier": "jour-17-injection-sql.mp4",
+  "serie": "Le piège",
+  "titre": "La faille qui vide ta base",
+  "legende": "Injection SQL : la base de l'épreuve de cybersécurité en SLAM. Tu prépares toujours tes requêtes ? #BTSSIO #informatique #etudiantinformatique #SLAM #cybersecurite #php",
+  "statut": "a_publier",
+  "date_publication": null
+ },
+ {
+  "jour": 18,
+  "fichier": "jour-18-auth.mp4",
+  "serie": "Le duel",
+  "titre": "Authentification ou autorisation ?",
+  "legende": "L'erreur de vocabulaire qui fait perdre des points à l'oral. Tu la faisais ? #BTSSIO #informatique #etudiantinformatique #cybersecurite #cours",
+  "statut": "a_publier",
+  "date_publication": null
+ },
+ {
+  "jour": 19,
+  "fichier": "jour-19-vlan.mp4",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : communiquer entre deux VLAN",
+  "legende": "Routeur ou switch de niveau 3 dans ton lab ? Raconte en commentaire. #BTSSIO #informatique #etudiantinformatique #cisco #reseau",
+  "statut": "a_publier",
+  "date_publication": null
+ },
+ {
+  "jour": 20,
+  "fichier": "jour-20-essai.mp4",
+  "serie": "INFRAMCIE",
+  "titre": "Comment marche l'essai gratuit",
+  "legende": "L'essai dure 15 jours, sans carte bancaire. Tu consultes tout le site ; les PDF se téléchargent une fois l'offre validée. #BTSSIO #informatique #etudiantinformatique #revision",
+  "statut": "a_publier",
+  "date_publication": null
+ },
+ {
+  "jour": 21,
+  "fichier": "jour-21-flushdns.mp4",
+  "serie": "La commande du jour",
+  "titre": "Vider le cache DNS",
+  "legende": "Le réflexe quand un nom pointe encore vers l'ancienne adresse. Tu connaissais ? #BTSSIO #informatique #etudiantinformatique #windows #dns",
+  "statut": "a_publier",
+  "date_publication": null
+ },
+ {
+  "jour": 22,
+  "fichier": "jour-22-mdp-git.mp4",
+  "serie": "Le piège",
+  "titre": "Ton mot de passe est sur GitHub",
+  "legende": "Un secret publié est un secret perdu : on le change d'abord. Ça t'est déjà arrivé ? #BTSSIO #informatique #etudiantinformatique #git #cybersecurite",
+  "statut": "a_publier",
+  "date_publication": null
+ },
+ {
+  "jour": 23,
+  "fichier": "jour-23-http403.mp4",
+  "serie": "Quiz éclair",
+  "titre": "Quiz : l'erreur 403",
+  "legende": "Quel code HTTP tu vois le plus souvent ? Le 500 compte double. #BTSSIO #informatique #etudiantinformatique #web #SLAM",
+  "statut": "a_publier",
+  "date_publication": null
+ },
+ {
+  "jour": 24,
+  "fichier": "jour-24-hyperviseur.mp4",
+  "serie": "Le duel",
+  "titre": "Hyperviseur de type 1 ou 2 ?",
+  "legende": "Ton lab tourne sur quoi : Proxmox, VirtualBox, VMware ou Hyper-V ? #BTSSIO #informatique #etudiantinformatique #proxmox #virtualisation",
+  "statut": "a_publier",
+  "date_publication": null
+ },
+ {
+  "jour": 25,
+  "fichier": "jour-25-chmod640.mp4",
+  "serie": "La commande du jour",
+  "titre": "Comprendre chmod 640",
+  "legende": "4 pour lire, 2 pour écrire, 1 pour exécuter. On additionne et c'est tout. Que veut dire 755 ? Réponds en commentaire. #BTSSIO #informatique #etudiantinformatique #linux #cours",
+  "statut": "a_publier",
+  "date_publication": null
+ },
+ {
+  "jour": 26,
+  "fichier": "jour-26-kanban.mp4",
+  "serie": "INFRAMCIE",
+  "titre": "Organise tes projets de BTS",
+  "legende": "À faire, en cours, terminé : la méthode Kanban intégrée à ton espace. Tu t'organises comment pour tes projets ? #BTSSIO #informatique #etudiantinformatique #kanban #organisation",
+  "statut": "a_publier",
+  "date_publication": null
+ },
+ {
+  "jour": 27,
+  "fichier": "jour-27-rdp.mp4",
+  "serie": "Le piège",
+  "titre": "Ne laisse pas RDP ouvert",
+  "legende": "Le bureau à distance, oui, mais jamais nu sur Internet. VPN ou passerelle chez toi ? #BTSSIO #informatique #etudiantinformatique #cybersecurite #windows",
+  "statut": "a_publier",
+  "date_publication": null
+ },
+ {
+  "jour": 28,
+  "fichier": "jour-28-having.mp4",
+  "serie": "Quiz éclair",
+  "titre": "Quiz SQL : WHERE ou HAVING ?",
+  "legende": "Tu avais trouvé ? Donne un exemple de HAVING en commentaire. #BTSSIO #informatique #etudiantinformatique #SQL #SLAM",
+  "statut": "a_publier",
+  "date_publication": null
+ },
+ {
+  "jour": 29,
+  "fichier": "jour-29-hachage.mp4",
+  "serie": "Le duel",
+  "titre": "Chiffrer ou hacher ?",
+  "legende": "MD5 pour des mots de passe aujourd'hui : non. Tu utilises quoi dans tes projets ? #BTSSIO #informatique #etudiantinformatique #cybersecurite #SLAM",
+  "statut": "a_publier",
+  "date_publication": null
+ },
+ {
+  "jour": 30,
+  "fichier": "jour-30-disque-plein.mp4",
+  "serie": "La commande du jour",
+  "titre": "Qui remplit ton disque ?",
+  "legende": "Deux commandes pour trouver ce qui remplit un serveur. Chez toi, c'était quoi la dernière fois ? #BTSSIO #informatique #etudiantinformatique #linux #sysadmin",
+  "statut": "a_publier",
+  "date_publication": null
+ }
+]
