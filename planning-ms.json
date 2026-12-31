@@ -1,0 +1,2922 @@
+[
+ {
+  "jour": 1,
+  "date_prevue": "2026-12-31",
+  "serie": "site",
+  "titre": "Une semaine de publications en deux minutes",
+  "legende": "Collez vos textes, choisissez l'heure : la semaine est prête. Vous publiez à quel rythme ? #reseauxsociaux #communitymanager #entrepreneur",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-001-semaine.mp4"
+ },
+ {
+  "jour": 2,
+  "date_prevue": "2027-01-01",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre animalerie",
+  "legende": "Trois idées de publications pour votre animalerie. Quel est votre métier ? Dites-le en commentaire. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-002-idees-votre-animalerie.mp4"
+ },
+ {
+  "jour": 3,
+  "date_prevue": "2027-01-02",
+  "serie": "conseil",
+  "titre": "Trois posts pour un nouveau produit",
+  "legende": "Trois posts pour un nouveau produit. À partager avec quelqu'un qui débute. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-003-trois-posts-pour-un-nouveau-produit.mp4"
+ },
+ {
+  "jour": 4,
+  "date_prevue": "2027-01-03",
+  "serie": "site",
+  "titre": "Un commerçant, deux boutiques",
+  "legende": "Un commerçant, deux boutiques. Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-004-un-commercant-deux-boutiques.mp4"
+ },
+ {
+  "jour": 5,
+  "date_prevue": "2027-01-04",
+  "serie": "quiz",
+  "titre": "Quiz : publications prévues",
+  "legende": "Que faut-il faire si une actualité grave arrive ? Vous aviez la bonne réponse avant la fin ? #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-005-quiz-publications-prevues.mp4"
+ },
+ {
+  "jour": 6,
+  "date_prevue": "2027-01-05",
+  "serie": "duel",
+  "titre": "Matin ou Soir ?",
+  "legende": "Matin ou Soir ? Les deux ont leur place. #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-006-matin-ou-soir.mp4"
+ },
+ {
+  "jour": 7,
+  "date_prevue": "2027-01-06",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre cabinet d'architecte",
+  "legende": "Trois idées de publications pour votre cabinet d'architecte. Laquelle essayez-vous en premier ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-007-idees-votre-cabinet-d-architecte.mp4"
+ },
+ {
+  "jour": 8,
+  "date_prevue": "2027-01-07",
+  "serie": "conseil",
+  "titre": "Ne publiez pas sous la colère",
+  "legende": "Ne publiez pas sous la colère. Gardez cette vidéo pour votre prochain post. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-008-ne-publiez-pas-sous-la-colere.mp4"
+ },
+ {
+  "jour": 9,
+  "date_prevue": "2027-01-08",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre centre de formation",
+  "legende": "Trois idées de publications pour votre centre de formation. Gardez cette liste pour lundi. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-009-idees-votre-centre-de-formation.mp4"
+ },
+ {
+  "jour": 10,
+  "date_prevue": "2027-01-09",
+  "serie": "site",
+  "titre": "L'IA a des limites",
+  "legende": "L'IA a des limites. Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-010-l-ia-a-des-limites.mp4"
+ },
+ {
+  "jour": 11,
+  "date_prevue": "2027-01-10",
+  "serie": "conseil",
+  "titre": "Deux langues ?",
+  "legende": "Deux langues ? Votre astuce à vous ? Dites-la en commentaire. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-011-deux-langues.mp4"
+ },
+ {
+  "jour": 12,
+  "date_prevue": "2027-01-11",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre magasin d'informatique",
+  "legende": "Trois idées de publications pour votre magasin d'informatique. Et vous, que montrez-vous de votre travail ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-012-idees-votre-magasin-d-informatique.mp4"
+ },
+ {
+  "jour": 13,
+  "date_prevue": "2027-01-12",
+  "serie": "quiz",
+  "titre": "Quiz : Threads",
+  "legende": "Combien de caractères au plus pour un post Threads ? Combien de secondes pour trouver ? #reseauxsociaux #marketingdigital #threads #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-013-quiz-threads.mp4"
+ },
+ {
+  "jour": 14,
+  "date_prevue": "2027-01-13",
+  "serie": "duel",
+  "titre": "Facebook ou LinkedIn ?",
+  "legende": "Facebook ou LinkedIn ? Vous êtes plutôt lequel ? #reseauxsociaux #marketingdigital #linkedin #facebook #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-014-facebook-ou-linkedin.mp4"
+ },
+ {
+  "jour": 15,
+  "date_prevue": "2027-01-14",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre entreprise de peinture",
+  "legende": "Trois idées de publications pour votre entreprise de peinture. Gardez cette liste pour lundi. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-015-idees-votre-entreprise-de-peinture.mp4"
+ },
+ {
+  "jour": 16,
+  "date_prevue": "2027-01-15",
+  "serie": "conseil",
+  "titre": "Parlez local",
+  "legende": "Parlez local. Gardez cette vidéo pour votre prochain post. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-016-parlez-local.mp4"
+ },
+ {
+  "jour": 17,
+  "date_prevue": "2027-01-16",
+  "serie": "site",
+  "titre": "Un mois vide devant vous ?",
+  "legende": "Un mois vide devant vous ? Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-017-un-mois-vide-devant-vous.mp4"
+ },
+ {
+  "jour": 18,
+  "date_prevue": "2027-01-17",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre espace de coworking",
+  "legende": "Trois idées de publications pour votre espace de coworking. Gardez cette liste pour lundi. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-018-idees-votre-espace-de-coworking.mp4"
+ },
+ {
+  "jour": 19,
+  "date_prevue": "2027-01-18",
+  "serie": "conseil",
+  "titre": "Le partenaire d'à côté",
+  "legende": "Le partenaire d'à côté. Vous le faites déjà ? #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-019-le-partenaire-d-a-cote.mp4"
+ },
+ {
+  "jour": 20,
+  "date_prevue": "2027-01-19",
+  "serie": "quiz",
+  "titre": "Quiz : sponsorisé",
+  "legende": "Un ami célèbre parle de votre produit contre un cadeau. Que faut-il ? Vous aviez la bonne réponse avant la fin ? #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-020-quiz-sponsorise.mp4"
+ },
+ {
+  "jour": 21,
+  "date_prevue": "2027-01-20",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre activité de traducteur",
+  "legende": "Trois idées de publications pour votre activité de traducteur. Gardez cette liste pour lundi. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-021-idees-votre-activite-de-traducteur.mp4"
+ },
+ {
+  "jour": 22,
+  "date_prevue": "2027-01-21",
+  "serie": "duel",
+  "titre": "Direct ou Montage ?",
+  "legende": "Direct ou Montage ? Les deux ont leur place. #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-022-direct-ou-montage.mp4"
+ },
+ {
+  "jour": 23,
+  "date_prevue": "2027-01-22",
+  "serie": "site",
+  "titre": "Le même message, dit autrement",
+  "legende": "Le même message, dit autrement. Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #linkedin #instagram #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-023-le-meme-message-dit-autrement.mp4"
+ },
+ {
+  "jour": 24,
+  "date_prevue": "2027-01-23",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre poissonnerie",
+  "legende": "Trois idées de publications pour votre poissonnerie. Gardez cette liste pour lundi. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-024-idees-votre-poissonnerie.mp4"
+ },
+ {
+  "jour": 25,
+  "date_prevue": "2027-01-24",
+  "serie": "conseil",
+  "titre": "Un sondage bien posé",
+  "legende": "Un sondage bien posé. À partager avec quelqu'un qui débute. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-025-un-sondage-bien-pose.mp4"
+ },
+ {
+  "jour": 26,
+  "date_prevue": "2027-01-25",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre entreprise de nettoyage",
+  "legende": "Trois idées de publications pour votre entreprise de nettoyage. Quel est votre métier ? Dites-le en commentaire. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-026-idees-votre-entreprise-de-nettoyage.mp4"
+ },
+ {
+  "jour": 27,
+  "date_prevue": "2027-01-26",
+  "serie": "site",
+  "titre": "Des portes ouvertes pleines",
+  "legende": "Des portes ouvertes pleines. Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-027-des-portes-ouvertes-pleines.mp4"
+ },
+ {
+  "jour": 28,
+  "date_prevue": "2027-01-27",
+  "serie": "quiz",
+  "titre": "Quiz : Bluesky",
+  "legende": "Combien de caractères au plus sur Bluesky ? Écrivez votre réponse avant de voir la solution. #reseauxsociaux #marketingdigital #bluesky #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-028-quiz-bluesky.mp4"
+ },
+ {
+  "jour": 29,
+  "date_prevue": "2027-01-28",
+  "serie": "conseil",
+  "titre": "Un emoji suffit",
+  "legende": "Un emoji suffit. Gardez cette vidéo pour votre prochain post. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-029-un-emoji-suffit.mp4"
+ },
+ {
+  "jour": 30,
+  "date_prevue": "2027-01-29",
+  "serie": "duel",
+  "titre": "Un réseau ou Dix réseaux ?",
+  "legende": "Un réseau ou Dix réseaux ? Votre choix en commentaire. #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-030-un-reseau-ou-dix-reseaux.mp4"
+ },
+ {
+  "jour": 31,
+  "date_prevue": "2027-01-30",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre chaîne de recettes",
+  "legende": "Trois idées de publications pour votre chaîne de recettes. Gardez cette liste pour lundi. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-031-idees-votre-chaine-de-recettes.mp4"
+ },
+ {
+  "jour": 32,
+  "date_prevue": "2027-01-31",
+  "serie": "conseil",
+  "titre": "Un bilan par mois",
+  "legende": "Un bilan par mois. Gardez cette vidéo pour votre prochain post. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-032-un-bilan-par-mois.mp4"
+ },
+ {
+  "jour": 33,
+  "date_prevue": "2027-02-01",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre cabinet de psychologue",
+  "legende": "Trois idées de publications pour votre cabinet de psychologue. Laquelle essayez-vous en premier ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-033-idees-votre-cabinet-de-psychologue.mp4"
+ },
+ {
+  "jour": 34,
+  "date_prevue": "2027-02-02",
+  "serie": "site",
+  "titre": "Un club et son week-end",
+  "legende": "Un club et son week-end. Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-034-un-club-et-son-week-end.mp4"
+ },
+ {
+  "jour": 35,
+  "date_prevue": "2027-02-03",
+  "serie": "quiz",
+  "titre": "Quiz : fuseau horaire",
+  "legende": "Il est 10 h à Paris. Quelle heure à Montréal ? Vous aviez la bonne réponse avant la fin ? #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-035-quiz-fuseau-horaire.mp4"
+ },
+ {
+  "jour": 36,
+  "date_prevue": "2027-02-04",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre entreprise de plomberie",
+  "legende": "Trois idées de publications pour votre entreprise de plomberie. Quel est votre métier ? Dites-le en commentaire. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-036-idees-votre-entreprise-de-plomberie.mp4"
+ },
+ {
+  "jour": 37,
+  "date_prevue": "2027-02-05",
+  "serie": "conseil",
+  "titre": "Racontez une histoire",
+  "legende": "Racontez une histoire. Vous le faites déjà ? #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-037-racontez-une-histoire.mp4"
+ },
+ {
+  "jour": 38,
+  "date_prevue": "2027-02-06",
+  "serie": "duel",
+  "titre": "Seul ou À deux ?",
+  "legende": "Seul ou À deux ? Les deux ont leur place. #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-038-seul-ou-a-deux.mp4"
+ },
+ {
+  "jour": 39,
+  "date_prevue": "2027-02-07",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre laboratoire photo",
+  "legende": "Trois idées de publications pour votre laboratoire photo. Laquelle essayez-vous en premier ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-039-idees-votre-laboratoire-photo.mp4"
+ },
+ {
+  "jour": 40,
+  "date_prevue": "2027-02-08",
+  "serie": "conseil",
+  "titre": "Le merci qui compte",
+  "legende": "Le merci qui compte. Vous le faites déjà ? #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-040-le-merci-qui-compte.mp4"
+ },
+ {
+  "jour": 41,
+  "date_prevue": "2027-02-09",
+  "serie": "site",
+  "titre": "Un réseau demande votre geste ?",
+  "legende": "Un réseau demande votre geste ? Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-041-un-reseau-demande-votre-geste.mp4"
+ },
+ {
+  "jour": 42,
+  "date_prevue": "2027-02-10",
+  "serie": "quiz",
+  "titre": "Quiz : contraste",
+  "legende": "Quel texte se lit le mieux ? Écrivez votre réponse avant de voir la solution. #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-042-quiz-contraste.mp4"
+ },
+ {
+  "jour": 43,
+  "date_prevue": "2027-02-11",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre piscine",
+  "legende": "Trois idées de publications pour votre piscine. Gardez cette liste pour lundi. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-043-idees-votre-piscine.mp4"
+ },
+ {
+  "jour": 44,
+  "date_prevue": "2027-02-12",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre galerie d'art",
+  "legende": "Trois idées de publications pour votre galerie d'art. Quel est votre métier ? Dites-le en commentaire. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-044-idees-votre-galerie-d-art.mp4"
+ },
+ {
+  "jour": 45,
+  "date_prevue": "2027-02-13",
+  "serie": "conseil",
+  "titre": "Votre vidéo est trop longue",
+  "legende": "Votre vidéo est trop longue. Gardez cette vidéo pour votre prochain post. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-045-votre-video-est-trop-longue.mp4"
+ },
+ {
+  "jour": 46,
+  "date_prevue": "2027-02-14",
+  "serie": "site",
+  "titre": "Un lancement sans stress",
+  "legende": "Un lancement sans stress. Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-046-un-lancement-sans-stress.mp4"
+ },
+ {
+  "jour": 47,
+  "date_prevue": "2027-02-15",
+  "serie": "duel",
+  "titre": "Hashtag ou Mot-clé ?",
+  "legende": "Hashtag ou Mot-clé ? Votre choix en commentaire. #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-047-hashtag-ou-mot-cle.mp4"
+ },
+ {
+  "jour": 48,
+  "date_prevue": "2027-02-16",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre restaurant",
+  "legende": "Trois idées de publications pour votre restaurant. Quel est votre métier ? Dites-le en commentaire. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-048-idees-votre-restaurant.mp4"
+ },
+ {
+  "jour": 49,
+  "date_prevue": "2027-02-17",
+  "serie": "conseil",
+  "titre": "Parlez de vos limites",
+  "legende": "Parlez de vos limites. Votre astuce à vous ? Dites-la en commentaire. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-049-parlez-de-vos-limites.mp4"
+ },
+ {
+  "jour": 50,
+  "date_prevue": "2027-02-18",
+  "serie": "quiz",
+  "titre": "Quiz : coût par clic",
+  "legende": "CPC : que paie-t-on ? Envoyez ce quiz à un collègue. #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-050-quiz-cout-par-clic.mp4"
+ },
+ {
+  "jour": 51,
+  "date_prevue": "2027-02-19",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre marque de bougies",
+  "legende": "Trois idées de publications pour votre marque de bougies. Gardez cette liste pour lundi. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-051-idees-votre-marque-de-bougies.mp4"
+ },
+ {
+  "jour": 52,
+  "date_prevue": "2027-02-20",
+  "serie": "site",
+  "titre": "Trois erreurs d'une première semaine",
+  "legende": "Trois erreurs d'une première semaine. Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-052-trois-erreurs-d-une-premiere-semaine.mp4"
+ },
+ {
+  "jour": 53,
+  "date_prevue": "2027-02-21",
+  "serie": "duel",
+  "titre": "TikTok ou YouTube ?",
+  "legende": "TikTok ou YouTube ? Votre choix en commentaire. #reseauxsociaux #marketingdigital #tiktok #youtube #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-053-tiktok-ou-youtube.mp4"
+ },
+ {
+  "jour": 54,
+  "date_prevue": "2027-02-22",
+  "serie": "conseil",
+  "titre": "Trop de hashtags tuent le hashtag",
+  "legende": "Trop de hashtags tuent le hashtag. Vous le faites déjà ? #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-054-trop-de-hashtags-tuent-le-hashtag.mp4"
+ },
+ {
+  "jour": 55,
+  "date_prevue": "2027-02-23",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre food-truck",
+  "legende": "Trois idées de publications pour votre food-truck. Quel est votre métier ? Dites-le en commentaire. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-055-idees-votre-food-truck.mp4"
+ },
+ {
+  "jour": 56,
+  "date_prevue": "2027-02-24",
+  "serie": "quiz",
+  "titre": "Quiz : CSV",
+  "legende": "Qu'est-ce qu'un fichier CSV ? Combien de secondes pour trouver ? #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-056-quiz-csv.mp4"
+ },
+ {
+  "jour": 57,
+  "date_prevue": "2027-02-25",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre taxi",
+  "legende": "Trois idées de publications pour votre taxi. Et vous, que montrez-vous de votre travail ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-057-idees-votre-taxi.mp4"
+ },
+ {
+  "jour": 58,
+  "date_prevue": "2027-02-26",
+  "serie": "site",
+  "titre": "Une agence en route ?",
+  "legende": "Une agence en route ? Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-058-une-agence-en-route.mp4"
+ },
+ {
+  "jour": 59,
+  "date_prevue": "2027-02-27",
+  "serie": "conseil",
+  "titre": "Vos stories disparaissent",
+  "legende": "Vos stories disparaissent. Gardez cette vidéo pour votre prochain post. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-059-vos-stories-disparaissent.mp4"
+ },
+ {
+  "jour": 60,
+  "date_prevue": "2027-02-28",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre maison d'édition",
+  "legende": "Trois idées de publications pour votre maison d'édition. Laquelle essayez-vous en premier ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-060-idees-votre-maison-d-edition.mp4"
+ },
+ {
+  "jour": 61,
+  "date_prevue": "2027-03-01",
+  "serie": "conseil",
+  "titre": "Vous êtes seul pour tout gérer ?",
+  "legende": "Vous êtes seul pour tout gérer ? À partager avec quelqu'un qui débute. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-061-vous-etes-seul-pour-tout-gerer.mp4"
+ },
+ {
+  "jour": 62,
+  "date_prevue": "2027-03-02",
+  "serie": "duel",
+  "titre": "Pinterest ou Instagram ?",
+  "legende": "Pinterest ou Instagram ? Votre choix en commentaire. #reseauxsociaux #marketingdigital #instagram #pinterest #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-062-pinterest-ou-instagram.mp4"
+ },
+ {
+  "jour": 63,
+  "date_prevue": "2027-03-03",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre menuiserie",
+  "legende": "Trois idées de publications pour votre menuiserie. Et vous, que montrez-vous de votre travail ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-063-idees-votre-menuiserie.mp4"
+ },
+ {
+  "jour": 64,
+  "date_prevue": "2027-03-04",
+  "serie": "quiz",
+  "titre": "Quiz : LinkedIn",
+  "legende": "Quelle longueur maximale pour un post LinkedIn ? Envoyez ce quiz à un collègue. #reseauxsociaux #marketingdigital #linkedin #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-064-quiz-linkedin.mp4"
+ },
+ {
+  "jour": 65,
+  "date_prevue": "2027-03-05",
+  "serie": "site",
+  "titre": "Un réseau refuse votre post ?",
+  "legende": "Un réseau refuse votre post ? Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-065-un-reseau-refuse-votre-post.mp4"
+ },
+ {
+  "jour": 66,
+  "date_prevue": "2027-03-06",
+  "serie": "conseil",
+  "titre": "Parlez de la saison",
+  "legende": "Parlez de la saison. À partager avec quelqu'un qui débute. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-066-parlez-de-la-saison.mp4"
+ },
+ {
+  "jour": 67,
+  "date_prevue": "2027-03-07",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre opticien",
+  "legende": "Trois idées de publications pour votre opticien. Gardez cette liste pour lundi. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-067-idees-votre-opticien.mp4"
+ },
+ {
+  "jour": 68,
+  "date_prevue": "2027-03-08",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre entreprise d'électricité",
+  "legende": "Trois idées de publications pour votre entreprise d'électricité. Gardez cette liste pour lundi. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-068-idees-votre-entreprise-d-electricite.mp4"
+ },
+ {
+  "jour": 69,
+  "date_prevue": "2027-03-09",
+  "serie": "conseil",
+  "titre": "Un planning pour deux",
+  "legende": "Un planning pour deux. Vous le faites déjà ? #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-069-un-planning-pour-deux.mp4"
+ },
+ {
+  "jour": 70,
+  "date_prevue": "2027-03-10",
+  "serie": "duel",
+  "titre": "Avant ou Après ?",
+  "legende": "Avant ou Après ? Les deux ont leur place. #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-070-avant-ou-apres.mp4"
+ },
+ {
+  "jour": 71,
+  "date_prevue": "2027-03-11",
+  "serie": "site",
+  "titre": "Créer un compte prend combien de temps ?",
+  "legende": "Créer un compte prend combien de temps ? Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-071-creer-un-compte-prend-combien-de-tem.mp4"
+ },
+ {
+  "jour": 72,
+  "date_prevue": "2027-03-12",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre entreprise de toiture",
+  "legende": "Trois idées de publications pour votre entreprise de toiture. Laquelle essayez-vous en premier ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-072-idees-votre-entreprise-de-toiture.mp4"
+ },
+ {
+  "jour": 73,
+  "date_prevue": "2027-03-13",
+  "serie": "quiz",
+  "titre": "Quiz : RGPD",
+  "legende": "Vous récoltez des e-mails pour une newsletter. Que faut-il ? Vous aviez la bonne réponse avant la fin ? #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@73fb53cd3a5264727613a95bdb9f782ad18fa3f4/ms-073-quiz-rgpd.mp4"
+ },
+ {
+  "jour": 74,
+  "date_prevue": "2027-03-14",
+  "serie": "conseil",
+  "titre": "Acheter des abonnés ? Non",
+  "legende": "Acheter des abonnés ? Non. Vous le faites déjà ? #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-074-acheter-des-abonnes-non.mp4"
+ },
+ {
+  "jour": 75,
+  "date_prevue": "2027-03-15",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre pâtisserie",
+  "legende": "Trois idées de publications pour votre pâtisserie. Et vous, que montrez-vous de votre travail ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-075-idees-votre-patisserie.mp4"
+ },
+ {
+  "jour": 76,
+  "date_prevue": "2027-03-16",
+  "serie": "site",
+  "titre": "Une idée à onze heures du soir ?",
+  "legende": "Une idée à onze heures du soir ? Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-076-une-idee-a-onze-heures-du-soir.mp4"
+ },
+ {
+  "jour": 77,
+  "date_prevue": "2027-03-17",
+  "serie": "conseil",
+  "titre": "Ce post a bien marché ?",
+  "legende": "Ce post a bien marché ? Vous le faites déjà ? #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-077-ce-post-a-bien-marche.mp4"
+ },
+ {
+  "jour": 78,
+  "date_prevue": "2027-03-18",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre cabinet de recrutement",
+  "legende": "Trois idées de publications pour votre cabinet de recrutement. Laquelle essayez-vous en premier ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-078-idees-votre-cabinet-de-recrutement.mp4"
+ },
+ {
+  "jour": 79,
+  "date_prevue": "2027-03-19",
+  "serie": "duel",
+  "titre": "Local ou National ?",
+  "legende": "Local ou National ? Vous êtes plutôt lequel ? #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-079-local-ou-national.mp4"
+ },
+ {
+  "jour": 80,
+  "date_prevue": "2027-03-20",
+  "serie": "quiz",
+  "titre": "Quiz : Instagram",
+  "legende": "Quelle longueur maximale pour une légende Instagram ? Vous aviez la bonne réponse avant la fin ? #reseauxsociaux #marketingdigital #instagram #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-080-quiz-instagram.mp4"
+ },
+ {
+  "jour": 81,
+  "date_prevue": "2027-03-21",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre imprimerie",
+  "legende": "Trois idées de publications pour votre imprimerie. Quel est votre métier ? Dites-le en commentaire. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-081-idees-votre-imprimerie.mp4"
+ },
+ {
+  "jour": 82,
+  "date_prevue": "2027-03-22",
+  "serie": "site",
+  "titre": "Un post sur trois réseaux compte pour un",
+  "legende": "Un post sur trois réseaux compte pour un. Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-082-un-post-sur-trois-reseaux-compte-pou.mp4"
+ },
+ {
+  "jour": 83,
+  "date_prevue": "2027-03-23",
+  "serie": "conseil",
+  "titre": "Protégez votre compte",
+  "legende": "Protégez votre compte. Gardez cette vidéo pour votre prochain post. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-083-protegez-votre-compte.mp4"
+ },
+ {
+  "jour": 84,
+  "date_prevue": "2027-03-24",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre boutique de fleurs",
+  "legende": "Trois idées de publications pour votre boutique de fleurs. Quel est votre métier ? Dites-le en commentaire. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-084-idees-votre-boutique-de-fleurs.mp4"
+ },
+ {
+  "jour": 85,
+  "date_prevue": "2027-03-25",
+  "serie": "conseil",
+  "titre": "Un événement à annoncer ?",
+  "legende": "Un événement à annoncer ? À partager avec quelqu'un qui débute. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-085-un-evenement-a-annoncer.mp4"
+ },
+ {
+  "jour": 86,
+  "date_prevue": "2027-03-26",
+  "serie": "quiz",
+  "titre": "Quiz : CM",
+  "legende": "Que veut dire community manager ? Vous aviez la bonne réponse avant la fin ? #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-086-quiz-cm.mp4"
+ },
+ {
+  "jour": 87,
+  "date_prevue": "2027-03-27",
+  "serie": "duel",
+  "titre": "Écrire ou Programmer ?",
+  "legende": "Écrire ou Programmer ? Les deux ont leur place. #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-087-ecrire-ou-programmer.mp4"
+ },
+ {
+  "jour": 88,
+  "date_prevue": "2027-03-28",
+  "serie": "site",
+  "titre": "Une année de posts, un seul sujet",
+  "legende": "Une année de posts, un seul sujet. Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-088-une-annee-de-posts-un-seul-sujet.mp4"
+ },
+ {
+  "jour": 89,
+  "date_prevue": "2027-03-29",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre école de musique",
+  "legende": "Trois idées de publications pour votre école de musique. Gardez cette liste pour lundi. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-089-idees-votre-ecole-de-musique.mp4"
+ },
+ {
+  "jour": 90,
+  "date_prevue": "2027-03-30",
+  "serie": "conseil",
+  "titre": "Vous avez peur de la caméra ?",
+  "legende": "Vous avez peur de la caméra ? Votre astuce à vous ? Dites-la en commentaire. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-090-vous-avez-peur-de-la-camera.mp4"
+ },
+ {
+  "jour": 91,
+  "date_prevue": "2027-03-31",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre auto-école",
+  "legende": "Trois idées de publications pour votre auto-école. Et vous, que montrez-vous de votre travail ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-091-idees-votre-auto-ecole.mp4"
+ },
+ {
+  "jour": 92,
+  "date_prevue": "2027-04-01",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre boucherie",
+  "legende": "Trois idées de publications pour votre boucherie. Quel est votre métier ? Dites-le en commentaire. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-092-idees-votre-boucherie.mp4"
+ },
+ {
+  "jour": 93,
+  "date_prevue": "2027-04-02",
+  "serie": "site",
+  "titre": "Un recrutement bien annoncé",
+  "legende": "Un recrutement bien annoncé. Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-093-un-recrutement-bien-annonce.mp4"
+ },
+ {
+  "jour": 94,
+  "date_prevue": "2027-04-03",
+  "serie": "conseil",
+  "titre": "Arrêtez de vendre à chaque post",
+  "legende": "Arrêtez de vendre à chaque post. À partager avec quelqu'un qui débute. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-094-arretez-de-vendre-a-chaque-post.mp4"
+ },
+ {
+  "jour": 95,
+  "date_prevue": "2027-04-04",
+  "serie": "duel",
+  "titre": "Avis ou Témoignage ?",
+  "legende": "Avis ou Témoignage ? Les deux ont leur place. #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-095-avis-ou-temoignage.mp4"
+ },
+ {
+  "jour": 96,
+  "date_prevue": "2027-04-05",
+  "serie": "quiz",
+  "titre": "Quiz : texte alternatif",
+  "legende": "À quoi sert le texte alternatif d'une image ? Vous aviez la bonne réponse avant la fin ? #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-096-quiz-texte-alternatif.mp4"
+ },
+ {
+  "jour": 97,
+  "date_prevue": "2027-04-06",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre mairie",
+  "legende": "Trois idées de publications pour votre mairie. Quel est votre métier ? Dites-le en commentaire. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-097-idees-votre-mairie.mp4"
+ },
+ {
+  "jour": 98,
+  "date_prevue": "2027-04-07",
+  "serie": "conseil",
+  "titre": "Répondez aux commentaires",
+  "legende": "Répondez aux commentaires. Gardez cette vidéo pour votre prochain post. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-098-repondez-aux-commentaires.mp4"
+ },
+ {
+  "jour": 99,
+  "date_prevue": "2027-04-08",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre blanchisserie",
+  "legende": "Trois idées de publications pour votre blanchisserie. Et vous, que montrez-vous de votre travail ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-099-idees-votre-blanchisserie.mp4"
+ },
+ {
+  "jour": 100,
+  "date_prevue": "2027-04-09",
+  "serie": "site",
+  "titre": "Un texte, onze réseaux",
+  "legende": "Un texte, onze réseaux. Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-100-un-texte-onze-reseaux.mp4"
+ },
+ {
+  "jour": 101,
+  "date_prevue": "2027-04-10",
+  "serie": "quiz",
+  "titre": "Quiz : engagement",
+  "legende": "Qu'est-ce qui compte comme un engagement ? Envoyez ce quiz à un collègue. #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-101-quiz-engagement.mp4"
+ },
+ {
+  "jour": 102,
+  "date_prevue": "2027-04-11",
+  "serie": "duel",
+  "titre": "Newsletter ou Réseau social ?",
+  "legende": "Newsletter ou Réseau social ? Vous êtes plutôt lequel ? #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-102-newsletter-ou-reseau-social.mp4"
+ },
+ {
+  "jour": 103,
+  "date_prevue": "2027-04-12",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre centre équestre",
+  "legende": "Trois idées de publications pour votre centre équestre. Quel est votre métier ? Dites-le en commentaire. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-103-idees-votre-centre-equestre.mp4"
+ },
+ {
+  "jour": 104,
+  "date_prevue": "2027-04-13",
+  "serie": "conseil",
+  "titre": "Que faire d'un vieux compte ?",
+  "legende": "Que faire d'un vieux compte ? Votre astuce à vous ? Dites-la en commentaire. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-104-que-faire-d-un-vieux-compte.mp4"
+ },
+ {
+  "jour": 105,
+  "date_prevue": "2027-04-14",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre brasserie",
+  "legende": "Trois idées de publications pour votre brasserie. Gardez cette liste pour lundi. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-105-idees-votre-brasserie.mp4"
+ },
+ {
+  "jour": 106,
+  "date_prevue": "2027-04-15",
+  "serie": "site",
+  "titre": "Vous avez déjà une liste de posts ?",
+  "legende": "Vous avez déjà une liste de posts ? Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-106-vous-avez-deja-une-liste-de-posts.mp4"
+ },
+ {
+  "jour": 107,
+  "date_prevue": "2027-04-16",
+  "serie": "conseil",
+  "titre": "Vous parlez trop de vous",
+  "legende": "Vous parlez trop de vous. À partager avec quelqu'un qui débute. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-107-vous-parlez-trop-de-vous.mp4"
+ },
+ {
+  "jour": 108,
+  "date_prevue": "2027-04-17",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre podcast",
+  "legende": "Trois idées de publications pour votre podcast. Quel est votre métier ? Dites-le en commentaire. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-108-idees-votre-podcast.mp4"
+ },
+ {
+  "jour": 109,
+  "date_prevue": "2027-04-18",
+  "serie": "quiz",
+  "titre": "Quiz : format vertical",
+  "legende": "Quel format pour une vidéo courte sur téléphone ? Écrivez votre réponse avant de voir la solution. #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-109-quiz-format-vertical.mp4"
+ },
+ {
+  "jour": 110,
+  "date_prevue": "2027-04-19",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre savonnerie",
+  "legende": "Trois idées de publications pour votre savonnerie. Et vous, que montrez-vous de votre travail ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-110-idees-votre-savonnerie.mp4"
+ },
+ {
+  "jour": 111,
+  "date_prevue": "2027-04-20",
+  "serie": "duel",
+  "titre": "Bluesky ou Mastodon ?",
+  "legende": "Bluesky ou Mastodon ? Vous êtes plutôt lequel ? #reseauxsociaux #marketingdigital #bluesky #mastodon #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-111-bluesky-ou-mastodon.mp4"
+ },
+ {
+  "jour": 112,
+  "date_prevue": "2027-04-21",
+  "serie": "conseil",
+  "titre": "Vos couleurs changent chaque jour ?",
+  "legende": "Vos couleurs changent chaque jour ? Votre astuce à vous ? Dites-la en commentaire. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-112-vos-couleurs-changent-chaque-jour.mp4"
+ },
+ {
+  "jour": 113,
+  "date_prevue": "2027-04-22",
+  "serie": "site",
+  "titre": "Combien coûte 50 posts par mois ?",
+  "legende": "Combien coûte 50 posts par mois ? Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-113-combien-coute-50-posts-par-mois.mp4"
+ },
+ {
+  "jour": 114,
+  "date_prevue": "2027-04-23",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre garage",
+  "legende": "Trois idées de publications pour votre garage. Laquelle essayez-vous en premier ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-114-idees-votre-garage.mp4"
+ },
+ {
+  "jour": 115,
+  "date_prevue": "2027-04-24",
+  "serie": "conseil",
+  "titre": "Le carrousel bien fait",
+  "legende": "Le carrousel bien fait. Vous le faites déjà ? #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-115-le-carrousel-bien-fait.mp4"
+ },
+ {
+  "jour": 116,
+  "date_prevue": "2027-04-25",
+  "serie": "quiz",
+  "titre": "Quiz : KPI",
+  "legende": "Que veut dire KPI ? Combien de secondes pour trouver ? #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-116-quiz-kpi.mp4"
+ },
+ {
+  "jour": 117,
+  "date_prevue": "2027-04-26",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre station de ski",
+  "legende": "Trois idées de publications pour votre station de ski. Laquelle essayez-vous en premier ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-117-idees-votre-station-de-ski.mp4"
+ },
+ {
+  "jour": 118,
+  "date_prevue": "2027-04-27",
+  "serie": "site",
+  "titre": "Pas de photo ? Une image",
+  "legende": "Pas de photo ? Une image. Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-118-pas-de-photo-une-image.mp4"
+ },
+ {
+  "jour": 119,
+  "date_prevue": "2027-04-28",
+  "serie": "duel",
+  "titre": "Annoncer ou Raconter ?",
+  "legende": "Annoncer ou Raconter ? Vous êtes plutôt lequel ? #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-119-annoncer-ou-raconter.mp4"
+ },
+ {
+  "jour": 120,
+  "date_prevue": "2027-04-29",
+  "serie": "conseil",
+  "titre": "Ne regardez pas que les likes",
+  "legende": "Ne regardez pas que les likes. À partager avec quelqu'un qui débute. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-120-ne-regardez-pas-que-les-likes.mp4"
+ },
+ {
+  "jour": 121,
+  "date_prevue": "2027-04-30",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre boutique en ligne",
+  "legende": "Trois idées de publications pour votre boutique en ligne. Laquelle essayez-vous en premier ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-121-idees-votre-boutique-en-ligne.mp4"
+ },
+ {
+  "jour": 122,
+  "date_prevue": "2027-05-01",
+  "serie": "site",
+  "titre": "Un post, une image, dix secondes",
+  "legende": "Un post, une image, dix secondes. Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-122-un-post-une-image-dix-secondes.mp4"
+ },
+ {
+  "jour": 123,
+  "date_prevue": "2027-05-02",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre entreprise de déménagement",
+  "legende": "Trois idées de publications pour votre entreprise de déménagement. Laquelle essayez-vous en premier ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-123-idees-votre-entreprise-de-demenageme.mp4"
+ },
+ {
+  "jour": 124,
+  "date_prevue": "2027-05-03",
+  "serie": "quiz",
+  "titre": "Quiz : double authentification",
+  "legende": "Que faut-il activer en premier sur un compte ? Vous aviez la bonne réponse avant la fin ? #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-124-quiz-double-authentification.mp4"
+ },
+ {
+  "jour": 125,
+  "date_prevue": "2027-05-04",
+  "serie": "conseil",
+  "titre": "Annoncez vos prix",
+  "legende": "Annoncez vos prix. À partager avec quelqu'un qui débute. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-125-annoncez-vos-prix.mp4"
+ },
+ {
+  "jour": 126,
+  "date_prevue": "2027-05-05",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre marché de créateurs",
+  "legende": "Trois idées de publications pour votre marché de créateurs. Quel est votre métier ? Dites-le en commentaire. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-126-idees-votre-marche-de-createurs.mp4"
+ },
+ {
+  "jour": 127,
+  "date_prevue": "2027-05-06",
+  "serie": "duel",
+  "titre": "Humour ou Sérieux ?",
+  "legende": "Humour ou Sérieux ? Votre choix en commentaire. #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-127-humour-ou-serieux.mp4"
+ },
+ {
+  "jour": 128,
+  "date_prevue": "2027-05-07",
+  "serie": "conseil",
+  "titre": "Ne vous comparez pas",
+  "legende": "Ne vous comparez pas. À partager avec quelqu'un qui débute. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-128-ne-vous-comparez-pas.mp4"
+ },
+ {
+  "jour": 129,
+  "date_prevue": "2027-05-08",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre association",
+  "legende": "Trois idées de publications pour votre association. Et vous, que montrez-vous de votre travail ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-129-idees-votre-association.mp4"
+ },
+ {
+  "jour": 130,
+  "date_prevue": "2027-05-09",
+  "serie": "site",
+  "titre": "Où sont vos clients ?",
+  "legende": "Où sont vos clients ? Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #linkedin #instagram #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-130-ou-sont-vos-clients.mp4"
+ },
+ {
+  "jour": 131,
+  "date_prevue": "2027-05-10",
+  "serie": "conseil",
+  "titre": "Montrez les coulisses",
+  "legende": "Montrez les coulisses. À partager avec quelqu'un qui débute. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-131-montrez-les-coulisses.mp4"
+ },
+ {
+  "jour": 132,
+  "date_prevue": "2027-05-11",
+  "serie": "quiz",
+  "titre": "Quiz : fréquence",
+  "legende": "Trois posts par semaine, cela fait combien par an ? Envoyez ce quiz à un collègue. #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-132-quiz-frequence.mp4"
+ },
+ {
+  "jour": 133,
+  "date_prevue": "2027-05-12",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre activité de céramiste",
+  "legende": "Trois idées de publications pour votre activité de céramiste. Et vous, que montrez-vous de votre travail ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-133-idees-votre-activite-de-ceramiste.mp4"
+ },
+ {
+  "jour": 134,
+  "date_prevue": "2027-05-13",
+  "serie": "duel",
+  "titre": "Threads ou X ?",
+  "legende": "Threads ou X ? Les deux ont leur place. #reseauxsociaux #marketingdigital #threads #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-134-threads-ou-x.mp4"
+ },
+ {
+  "jour": 135,
+  "date_prevue": "2027-05-14",
+  "serie": "site",
+  "titre": "Collez cinq textes d'un coup",
+  "legende": "Collez cinq textes d'un coup. Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-135-collez-cinq-textes-d-un-coup.mp4"
+ },
+ {
+  "jour": 136,
+  "date_prevue": "2027-05-15",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre hôtel",
+  "legende": "Trois idées de publications pour votre hôtel. Laquelle essayez-vous en premier ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-136-idees-votre-hotel.mp4"
+ },
+ {
+  "jour": 137,
+  "date_prevue": "2027-05-16",
+  "serie": "conseil",
+  "titre": "LinkedIn n'est pas un CV",
+  "legende": "LinkedIn n'est pas un CV. Vous le faites déjà ? #reseauxsociaux #communitymanager #linkedin #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-137-linkedin-n-est-pas-un-cv.mp4"
+ },
+ {
+  "jour": 138,
+  "date_prevue": "2027-05-17",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre cabinet d'avocat",
+  "legende": "Trois idées de publications pour votre cabinet d'avocat. Gardez cette liste pour lundi. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-138-idees-votre-cabinet-d-avocat.mp4"
+ },
+ {
+  "jour": 139,
+  "date_prevue": "2027-05-18",
+  "serie": "quiz",
+  "titre": "Quiz : audience",
+  "legende": "Mille abonnés lointains, ou cent voisins. Que choisir pour un café ? Combien de secondes pour trouver ? #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-139-quiz-audience.mp4"
+ },
+ {
+  "jour": 140,
+  "date_prevue": "2027-05-19",
+  "serie": "conseil",
+  "titre": "« Lien en bio » ne suffit pas",
+  "legende": "« Lien en bio » ne suffit pas. Vous le faites déjà ? #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-140-lien-en-bio-ne-suffit-pas.mp4"
+ },
+ {
+  "jour": 141,
+  "date_prevue": "2027-05-20",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre magasin de vélos",
+  "legende": "Trois idées de publications pour votre magasin de vélos. Et vous, que montrez-vous de votre travail ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-141-idees-votre-magasin-de-velos.mp4"
+ },
+ {
+  "jour": 142,
+  "date_prevue": "2027-05-21",
+  "serie": "site",
+  "titre": "Répéter, ce n'est pas tricher",
+  "legende": "Répéter, ce n'est pas tricher. Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-142-repeter-ce-n-est-pas-tricher.mp4"
+ },
+ {
+  "jour": 143,
+  "date_prevue": "2027-05-22",
+  "serie": "duel",
+  "titre": "Photo ou Illustration ?",
+  "legende": "Photo ou Illustration ? Les deux ont leur place. #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-143-photo-ou-illustration.mp4"
+ },
+ {
+  "jour": 144,
+  "date_prevue": "2027-05-23",
+  "serie": "conseil",
+  "titre": "Reliez vos réseaux sans danger",
+  "legende": "Reliez vos réseaux sans danger. À partager avec quelqu'un qui débute. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-144-reliez-vos-reseaux-sans-danger.mp4"
+ },
+ {
+  "jour": 145,
+  "date_prevue": "2027-05-24",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre atelier de réparation",
+  "legende": "Trois idées de publications pour votre atelier de réparation. Gardez cette liste pour lundi. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-145-idees-votre-atelier-de-reparation.mp4"
+ },
+ {
+  "jour": 146,
+  "date_prevue": "2027-05-25",
+  "serie": "quiz",
+  "titre": "Quiz : UGC",
+  "legende": "Que veut dire UGC ? Écrivez votre réponse avant de voir la solution. #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@464cb384d120e8eb11103673ea1dd37a308771a0/ms-146-quiz-ugc.mp4"
+ },
+ {
+  "jour": 147,
+  "date_prevue": "2027-05-26",
+  "serie": "site",
+  "titre": "Dix publications gratuites par mois",
+  "legende": "Dix publications gratuites par mois. Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-147-dix-publications-gratuites-par-mois.mp4"
+ },
+ {
+  "jour": 148,
+  "date_prevue": "2027-05-27",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre traiteur",
+  "legende": "Trois idées de publications pour votre traiteur. Quel est votre métier ? Dites-le en commentaire. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-148-idees-votre-traiteur.mp4"
+ },
+ {
+  "jour": 149,
+  "date_prevue": "2027-05-28",
+  "serie": "conseil",
+  "titre": "Le son de votre vidéo",
+  "legende": "Le son de votre vidéo. À partager avec quelqu'un qui débute. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-149-le-son-de-votre-video.mp4"
+ },
+ {
+  "jour": 150,
+  "date_prevue": "2027-05-29",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre atelier de poterie",
+  "legende": "Trois idées de publications pour votre atelier de poterie. Et vous, que montrez-vous de votre travail ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-150-idees-votre-atelier-de-poterie.mp4"
+ },
+ {
+  "jour": 151,
+  "date_prevue": "2027-05-30",
+  "serie": "duel",
+  "titre": "LinkedIn ou Instagram ?",
+  "legende": "LinkedIn ou Instagram ? Vous êtes plutôt lequel ? #reseauxsociaux #marketingdigital #linkedin #instagram #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-151-linkedin-ou-instagram.mp4"
+ },
+ {
+  "jour": 152,
+  "date_prevue": "2027-05-31",
+  "serie": "conseil",
+  "titre": "Le mardi conseil, le vendredi photo",
+  "legende": "Le mardi conseil, le vendredi photo. Vous le faites déjà ? #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-152-le-mardi-conseil-le-vendredi-photo.mp4"
+ },
+ {
+  "jour": 153,
+  "date_prevue": "2027-06-01",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre agence immobilière",
+  "legende": "Trois idées de publications pour votre agence immobilière. Laquelle essayez-vous en premier ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-153-idees-votre-agence-immobiliere.mp4"
+ },
+ {
+  "jour": 154,
+  "date_prevue": "2027-06-02",
+  "serie": "site",
+  "titre": "Votre semaine en trois mots",
+  "legende": "Votre semaine en trois mots. Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-154-votre-semaine-en-trois-mots.mp4"
+ },
+ {
+  "jour": 155,
+  "date_prevue": "2027-06-03",
+  "serie": "quiz",
+  "titre": "Quiz : budget",
+  "legende": "5 euros par jour de publicité pendant 30 jours. Combien ? Écrivez votre réponse avant de voir la solution. #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-155-quiz-budget.mp4"
+ },
+ {
+  "jour": 156,
+  "date_prevue": "2027-06-04",
+  "serie": "conseil",
+  "titre": "Posez de meilleures questions",
+  "legende": "Posez de meilleures questions. Votre astuce à vous ? Dites-la en commentaire. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-156-posez-de-meilleures-questions.mp4"
+ },
+ {
+  "jour": 157,
+  "date_prevue": "2027-06-05",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre activité de photographe",
+  "legende": "Trois idées de publications pour votre activité de photographe. Gardez cette liste pour lundi. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-157-idees-votre-activite-de-photographe.mp4"
+ },
+ {
+  "jour": 158,
+  "date_prevue": "2027-06-06",
+  "serie": "duel",
+  "titre": "Conseil ou Promotion ?",
+  "legende": "Conseil ou Promotion ? Les deux ont leur place. #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-158-conseil-ou-promotion.mp4"
+ },
+ {
+  "jour": 159,
+  "date_prevue": "2027-06-07",
+  "serie": "site",
+  "titre": "Votre guide est prêt",
+  "legende": "Votre guide est prêt. Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-159-votre-guide-est-pret.mp4"
+ },
+ {
+  "jour": 160,
+  "date_prevue": "2027-06-08",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre boutique de vêtements",
+  "legende": "Trois idées de publications pour votre boutique de vêtements. Quel est votre métier ? Dites-le en commentaire. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-160-idees-votre-boutique-de-vetements.mp4"
+ },
+ {
+  "jour": 161,
+  "date_prevue": "2027-06-09",
+  "serie": "conseil",
+  "titre": "Votre photo de profil compte",
+  "legende": "Votre photo de profil compte. Gardez cette vidéo pour votre prochain post. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-161-votre-photo-de-profil-compte.mp4"
+ },
+ {
+  "jour": 162,
+  "date_prevue": "2027-06-10",
+  "serie": "quiz",
+  "titre": "Quiz : emoji",
+  "legende": "Où placer un emoji pour ne pas gêner la lecture ? Combien de secondes pour trouver ? #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-162-quiz-emoji.mp4"
+ },
+ {
+  "jour": 163,
+  "date_prevue": "2027-06-11",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre friperie",
+  "legende": "Trois idées de publications pour votre friperie. Gardez cette liste pour lundi. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-163-idees-votre-friperie.mp4"
+ },
+ {
+  "jour": 164,
+  "date_prevue": "2027-06-12",
+  "serie": "conseil",
+  "titre": "Un post, une seule idée",
+  "legende": "Un post, une seule idée. Gardez cette vidéo pour votre prochain post. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-164-un-post-une-seule-idee.mp4"
+ },
+ {
+  "jour": 165,
+  "date_prevue": "2027-06-13",
+  "serie": "site",
+  "titre": "Vous êtes sur Bluesky ?",
+  "legende": "Vous êtes sur Bluesky ? Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #bluesky #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-165-vous-etes-sur-bluesky.mp4"
+ },
+ {
+  "jour": 166,
+  "date_prevue": "2027-06-14",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre refuge animalier",
+  "legende": "Trois idées de publications pour votre refuge animalier. Quel est votre métier ? Dites-le en commentaire. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-166-idees-votre-refuge-animalier.mp4"
+ },
+ {
+  "jour": 167,
+  "date_prevue": "2027-06-15",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre serrurerie",
+  "legende": "Trois idées de publications pour votre serrurerie. Quel est votre métier ? Dites-le en commentaire. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-167-idees-votre-serrurerie.mp4"
+ },
+ {
+  "jour": 168,
+  "date_prevue": "2027-06-16",
+  "serie": "duel",
+  "titre": "Lien ou Image ?",
+  "legende": "Lien ou Image ? Les deux ont leur place. #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-168-lien-ou-image.mp4"
+ },
+ {
+  "jour": 169,
+  "date_prevue": "2027-06-17",
+  "serie": "quiz",
+  "titre": "Quiz : couleurs de marque",
+  "legende": "Combien de couleurs principales pour une petite marque ? Écrivez votre réponse avant de voir la solution. #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-169-quiz-couleurs-de-marque.mp4"
+ },
+ {
+  "jour": 170,
+  "date_prevue": "2027-06-18",
+  "serie": "conseil",
+  "titre": "Votre texte est un mur",
+  "legende": "Votre texte est un mur. Vous le faites déjà ? #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-170-votre-texte-est-un-mur.mp4"
+ },
+ {
+  "jour": 171,
+  "date_prevue": "2027-06-19",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre cours de yoga",
+  "legende": "Trois idées de publications pour votre cours de yoga. Quel est votre métier ? Dites-le en commentaire. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-171-idees-votre-cours-de-yoga.mp4"
+ },
+ {
+  "jour": 172,
+  "date_prevue": "2027-06-20",
+  "serie": "site",
+  "titre": "Le texte sous la vidéo",
+  "legende": "Le texte sous la vidéo. Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-172-le-texte-sous-la-video.mp4"
+ },
+ {
+  "jour": 173,
+  "date_prevue": "2027-06-21",
+  "serie": "conseil",
+  "titre": "Une image générée par IA ?",
+  "legende": "Une image générée par IA ? Votre astuce à vous ? Dites-la en commentaire. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-173-une-image-generee-par-ia.mp4"
+ },
+ {
+  "jour": 174,
+  "date_prevue": "2027-06-22",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre cabinet dentaire",
+  "legende": "Trois idées de publications pour votre cabinet dentaire. Et vous, que montrez-vous de votre travail ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-174-idees-votre-cabinet-dentaire.mp4"
+ },
+ {
+  "jour": 175,
+  "date_prevue": "2027-06-23",
+  "serie": "duel",
+  "titre": "Prévoir ou Improviser ?",
+  "legende": "Prévoir ou Improviser ? Votre choix en commentaire. #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-175-prevoir-ou-improviser.mp4"
+ },
+ {
+  "jour": 176,
+  "date_prevue": "2027-06-24",
+  "serie": "quiz",
+  "titre": "Quiz : story",
+  "legende": "Combien de temps une story reste-t-elle en ligne ? Combien de secondes pour trouver ? #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-176-quiz-story.mp4"
+ },
+ {
+  "jour": 177,
+  "date_prevue": "2027-06-25",
+  "serie": "conseil",
+  "titre": "Faites parler vos clients",
+  "legende": "Faites parler vos clients. Votre astuce à vous ? Dites-la en commentaire. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-177-faites-parler-vos-clients.mp4"
+ },
+ {
+  "jour": 178,
+  "date_prevue": "2027-06-26",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre atelier de couture",
+  "legende": "Trois idées de publications pour votre atelier de couture. Laquelle essayez-vous en premier ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-178-idees-votre-atelier-de-couture.mp4"
+ },
+ {
+  "jour": 179,
+  "date_prevue": "2027-06-27",
+  "serie": "site",
+  "titre": "Commencez aujourd'hui",
+  "legende": "Commencez aujourd'hui. Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-179-commencez-aujourd-hui.mp4"
+ },
+ {
+  "jour": 180,
+  "date_prevue": "2027-06-28",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre cave à vins",
+  "legende": "Trois idées de publications pour votre cave à vins. Et vous, que montrez-vous de votre travail ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-180-idees-votre-cave-a-vins.mp4"
+ },
+ {
+  "jour": 181,
+  "date_prevue": "2027-06-29",
+  "serie": "conseil",
+  "titre": "Un lien qui donne envie",
+  "legende": "Un lien qui donne envie. Gardez cette vidéo pour votre prochain post. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-181-un-lien-qui-donne-envie.mp4"
+ },
+ {
+  "jour": 182,
+  "date_prevue": "2027-06-30",
+  "serie": "duel",
+  "titre": "Merci ou Excusez-nous ?",
+  "legende": "Merci ou Excusez-nous ? Les deux ont leur place. #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-182-merci-ou-excusez-nous.mp4"
+ },
+ {
+  "jour": 183,
+  "date_prevue": "2027-07-01",
+  "serie": "quiz",
+  "titre": "Quiz : hashtag",
+  "legende": "Sur quel réseau le hashtag est-il devenu célèbre ? Envoyez ce quiz à un collègue. #reseauxsociaux #marketingdigital #linkedin #facebook #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-183-quiz-hashtag.mp4"
+ },
+ {
+  "jour": 184,
+  "date_prevue": "2027-07-02",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre bijouterie",
+  "legende": "Trois idées de publications pour votre bijouterie. Laquelle essayez-vous en premier ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-184-idees-votre-bijouterie.mp4"
+ },
+ {
+  "jour": 185,
+  "date_prevue": "2027-07-03",
+  "serie": "site",
+  "titre": "Publier sans y passer la soirée",
+  "legende": "Publier sans y passer la soirée. Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-185-publier-sans-y-passer-la-soiree.mp4"
+ },
+ {
+  "jour": 186,
+  "date_prevue": "2027-07-04",
+  "serie": "conseil",
+  "titre": "Un calendrier change tout",
+  "legende": "Un calendrier change tout. Votre astuce à vous ? Dites-la en commentaire. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-186-un-calendrier-change-tout.mp4"
+ },
+ {
+  "jour": 187,
+  "date_prevue": "2027-07-05",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre toilettage",
+  "legende": "Trois idées de publications pour votre toilettage. Et vous, que montrez-vous de votre travail ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-187-idees-votre-toilettage.mp4"
+ },
+ {
+  "jour": 188,
+  "date_prevue": "2027-07-06",
+  "serie": "site",
+  "titre": "Votre mot de passe reste chez vous",
+  "legende": "Votre mot de passe reste chez vous. Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-188-votre-mot-de-passe-reste-chez-vous.mp4"
+ },
+ {
+  "jour": 189,
+  "date_prevue": "2027-07-07",
+  "serie": "conseil",
+  "titre": "Un avis négatif ? Respirez",
+  "legende": "Un avis négatif ? Respirez. Votre astuce à vous ? Dites-la en commentaire. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-189-un-avis-negatif-respirez.mp4"
+ },
+ {
+  "jour": 190,
+  "date_prevue": "2027-07-08",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre pharmacie",
+  "legende": "Trois idées de publications pour votre pharmacie. Et vous, que montrez-vous de votre travail ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-190-idees-votre-pharmacie.mp4"
+ },
+ {
+  "jour": 191,
+  "date_prevue": "2027-07-09",
+  "serie": "quiz",
+  "titre": "Quiz : organique",
+  "legende": "Une portée « organique », c'est une portée… Envoyez ce quiz à un collègue. #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-191-quiz-organique.mp4"
+ },
+ {
+  "jour": 192,
+  "date_prevue": "2027-07-10",
+  "serie": "duel",
+  "titre": "Objectif ou Envie ?",
+  "legende": "Objectif ou Envie ? Vous êtes plutôt lequel ? #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-192-objectif-ou-envie.mp4"
+ },
+ {
+  "jour": 193,
+  "date_prevue": "2027-07-11",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre start-up",
+  "legende": "Trois idées de publications pour votre start-up. Et vous, que montrez-vous de votre travail ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-193-idees-votre-start-up.mp4"
+ },
+ {
+  "jour": 194,
+  "date_prevue": "2027-07-12",
+  "serie": "conseil",
+  "titre": "La musique n'est pas toujours libre",
+  "legende": "La musique n'est pas toujours libre. Gardez cette vidéo pour votre prochain post. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-194-la-musique-n-est-pas-toujours-libre.mp4"
+ },
+ {
+  "jour": 195,
+  "date_prevue": "2027-07-13",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre cabinet vétérinaire",
+  "legende": "Trois idées de publications pour votre cabinet vétérinaire. Gardez cette liste pour lundi. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-195-idees-votre-cabinet-veterinaire.mp4"
+ },
+ {
+  "jour": 196,
+  "date_prevue": "2027-07-14",
+  "serie": "site",
+  "titre": "Un compte de plus, sans perdre le fil",
+  "legende": "Un compte de plus, sans perdre le fil. Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-196-un-compte-de-plus-sans-perdre-le-fil.mp4"
+ },
+ {
+  "jour": 197,
+  "date_prevue": "2027-07-15",
+  "serie": "conseil",
+  "titre": "Un concours ? Attention",
+  "legende": "Un concours ? Attention. Votre astuce à vous ? Dites-la en commentaire. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-197-un-concours-attention.mp4"
+ },
+ {
+  "jour": 198,
+  "date_prevue": "2027-07-16",
+  "serie": "quiz",
+  "titre": "Quiz : sous-titres",
+  "legende": "Pourquoi sous-titrer une vidéo ? Écrivez votre réponse avant de voir la solution. #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-198-quiz-sous-titres.mp4"
+ },
+ {
+  "jour": 199,
+  "date_prevue": "2027-07-17",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre magasin de bricolage",
+  "legende": "Trois idées de publications pour votre magasin de bricolage. Laquelle essayez-vous en premier ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-199-idees-votre-magasin-de-bricolage.mp4"
+ },
+ {
+  "jour": 200,
+  "date_prevue": "2027-07-18",
+  "serie": "duel",
+  "titre": "Stock ou Neuf ?",
+  "legende": "Stock ou Neuf ? Votre choix en commentaire. #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-200-stock-ou-neuf.mp4"
+ },
+ {
+  "jour": 201,
+  "date_prevue": "2027-07-19",
+  "serie": "site",
+  "titre": "Une offre change ?",
+  "legende": "Une offre change ? Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-201-une-offre-change.mp4"
+ },
+ {
+  "jour": 202,
+  "date_prevue": "2027-07-20",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre magasin de musique",
+  "legende": "Trois idées de publications pour votre magasin de musique. Et vous, que montrez-vous de votre travail ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-202-idees-votre-magasin-de-musique.mp4"
+ },
+ {
+  "jour": 203,
+  "date_prevue": "2027-07-21",
+  "serie": "conseil",
+  "titre": "Votre post parle à tout le monde ?",
+  "legende": "Votre post parle à tout le monde ? Votre astuce à vous ? Dites-la en commentaire. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-203-votre-post-parle-a-tout-le-monde.mp4"
+ },
+ {
+  "jour": 204,
+  "date_prevue": "2027-07-22",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre café",
+  "legende": "Trois idées de publications pour votre café. Laquelle essayez-vous en premier ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-204-idees-votre-cafe.mp4"
+ },
+ {
+  "jour": 205,
+  "date_prevue": "2027-07-23",
+  "serie": "conseil",
+  "titre": "Partagez les autres",
+  "legende": "Partagez les autres. Vous le faites déjà ? #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-205-partagez-les-autres.mp4"
+ },
+ {
+  "jour": 206,
+  "date_prevue": "2027-07-24",
+  "serie": "quiz",
+  "titre": "Quiz : taux d'engagement",
+  "legende": "500 personnes, 25 réactions. Quel taux d'engagement ? Combien de secondes pour trouver ? #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-206-quiz-taux-d-engagement.mp4"
+ },
+ {
+  "jour": 207,
+  "date_prevue": "2027-07-25",
+  "serie": "site",
+  "titre": "Vous publiez tous les jours ?",
+  "legende": "Vous publiez tous les jours ? Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-207-vous-publiez-tous-les-jours.mp4"
+ },
+ {
+  "jour": 208,
+  "date_prevue": "2027-07-26",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre magasin de jouets",
+  "legende": "Trois idées de publications pour votre magasin de jouets. Laquelle essayez-vous en premier ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-208-idees-votre-magasin-de-jouets.mp4"
+ },
+ {
+  "jour": 209,
+  "date_prevue": "2027-07-27",
+  "serie": "duel",
+  "titre": "Portée ou Engagement ?",
+  "legende": "Portée ou Engagement ? Vous êtes plutôt lequel ? #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-209-portee-ou-engagement.mp4"
+ },
+ {
+  "jour": 210,
+  "date_prevue": "2027-07-28",
+  "serie": "conseil",
+  "titre": "Votre première phrase décide de tout",
+  "legende": "Votre première phrase décide de tout. Vous le faites déjà ? #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-210-votre-premiere-phrase-decide-de-tout.mp4"
+ },
+ {
+  "jour": 211,
+  "date_prevue": "2027-07-29",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre crèche",
+  "legende": "Trois idées de publications pour votre crèche. Laquelle essayez-vous en premier ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-211-idees-votre-creche.mp4"
+ },
+ {
+  "jour": 212,
+  "date_prevue": "2027-07-30",
+  "serie": "site",
+  "titre": "Sans engagement, vraiment",
+  "legende": "Sans engagement, vraiment. Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-212-sans-engagement-vraiment.mp4"
+ },
+ {
+  "jour": 213,
+  "date_prevue": "2027-07-31",
+  "serie": "quiz",
+  "titre": "Quiz : CTA",
+  "legende": "Que veut dire CTA ? Vous aviez la bonne réponse avant la fin ? #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-213-quiz-cta.mp4"
+ },
+ {
+  "jour": 214,
+  "date_prevue": "2027-08-01",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre service d'aide à domicile",
+  "legende": "Trois idées de publications pour votre service d'aide à domicile. Gardez cette liste pour lundi. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-214-idees-votre-service-d-aide-a-domicil.mp4"
+ },
+ {
+  "jour": 215,
+  "date_prevue": "2027-08-02",
+  "serie": "conseil",
+  "titre": "Une offre d'emploi qui marche",
+  "legende": "Une offre d'emploi qui marche. Vous le faites déjà ? #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-215-une-offre-d-emploi-qui-marche.mp4"
+ },
+ {
+  "jour": 216,
+  "date_prevue": "2027-08-03",
+  "serie": "duel",
+  "titre": "Quotidien ou Hebdomadaire ?",
+  "legende": "Quotidien ou Hebdomadaire ? Votre choix en commentaire. #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-216-quotidien-ou-hebdomadaire.mp4"
+ },
+ {
+  "jour": 217,
+  "date_prevue": "2027-08-04",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre camping",
+  "legende": "Trois idées de publications pour votre camping. Gardez cette liste pour lundi. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-217-idees-votre-camping.mp4"
+ },
+ {
+  "jour": 218,
+  "date_prevue": "2027-08-05",
+  "serie": "site",
+  "titre": "Votre marché du samedi",
+  "legende": "Votre marché du samedi. Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-218-votre-marche-du-samedi.mp4"
+ },
+ {
+  "jour": 219,
+  "date_prevue": "2027-08-06",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre école de danse",
+  "legende": "Trois idées de publications pour votre école de danse. Et vous, que montrez-vous de votre travail ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@02fb4c09e2da02c1a8a5f044368d30418183b323/ms-219-idees-votre-ecole-de-danse.mp4"
+ },
+ {
+  "jour": 220,
+  "date_prevue": "2027-08-07",
+  "serie": "conseil",
+  "titre": "Arrêtez de poster n'importe quand",
+  "legende": "Arrêtez de poster n'importe quand. À partager avec quelqu'un qui débute. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-220-arretez-de-poster-n-importe-quand.mp4"
+ },
+ {
+  "jour": 221,
+  "date_prevue": "2027-08-08",
+  "serie": "quiz",
+  "titre": "Quiz : délai de réponse",
+  "legende": "Un client écrit un message. Quel est le meilleur délai ? Envoyez ce quiz à un collègue. #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-221-quiz-delai-de-reponse.mp4"
+ },
+ {
+  "jour": 222,
+  "date_prevue": "2027-08-09",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre activité d'illustrateur",
+  "legende": "Trois idées de publications pour votre activité d'illustrateur. Laquelle essayez-vous en premier ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-222-idees-votre-activite-d-illustrateur.mp4"
+ },
+ {
+  "jour": 223,
+  "date_prevue": "2027-08-10",
+  "serie": "conseil",
+  "titre": "« Votre page va être supprimée »",
+  "legende": "« Votre page va être supprimée ». Votre astuce à vous ? Dites-la en commentaire. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-223-votre-page-va-etre-supprimee.mp4"
+ },
+ {
+  "jour": 224,
+  "date_prevue": "2027-08-11",
+  "serie": "duel",
+  "titre": "Profil ou Page ?",
+  "legende": "Profil ou Page ? Les deux ont leur place. #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-224-profil-ou-page.mp4"
+ },
+ {
+  "jour": 225,
+  "date_prevue": "2027-08-12",
+  "serie": "site",
+  "titre": "Une boutique avant les fêtes",
+  "legende": "Une boutique avant les fêtes. Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-225-une-boutique-avant-les-fetes.mp4"
+ },
+ {
+  "jour": 226,
+  "date_prevue": "2027-08-13",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre épicerie",
+  "legende": "Trois idées de publications pour votre épicerie. Quel est votre métier ? Dites-le en commentaire. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-226-idees-votre-epicerie.mp4"
+ },
+ {
+  "jour": 227,
+  "date_prevue": "2027-08-14",
+  "serie": "conseil",
+  "titre": "Écrivez comme vous parlez",
+  "legende": "Écrivez comme vous parlez. Gardez cette vidéo pour votre prochain post. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-227-ecrivez-comme-vous-parlez.mp4"
+ },
+ {
+  "jour": 228,
+  "date_prevue": "2027-08-15",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre assurance",
+  "legende": "Trois idées de publications pour votre assurance. Quel est votre métier ? Dites-le en commentaire. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-228-idees-votre-assurance.mp4"
+ },
+ {
+  "jour": 229,
+  "date_prevue": "2027-08-16",
+  "serie": "quiz",
+  "titre": "Quiz : carrousel",
+  "legende": "Que met-on sur la première image d'un carrousel ? Écrivez votre réponse avant de voir la solution. #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-229-quiz-carrousel.mp4"
+ },
+ {
+  "jour": 230,
+  "date_prevue": "2027-08-17",
+  "serie": "conseil",
+  "titre": "Un post a fait un flop",
+  "legende": "Un post a fait un flop. Gardez cette vidéo pour votre prochain post. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-230-un-post-a-fait-un-flop.mp4"
+ },
+ {
+  "jour": 231,
+  "date_prevue": "2027-08-18",
+  "serie": "site",
+  "titre": "LinkedIn sans y penser",
+  "legende": "LinkedIn sans y penser. Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #linkedin #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-231-linkedin-sans-y-penser.mp4"
+ },
+ {
+  "jour": 232,
+  "date_prevue": "2027-08-19",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre fromagerie",
+  "legende": "Trois idées de publications pour votre fromagerie. Laquelle essayez-vous en premier ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-232-idees-votre-fromagerie.mp4"
+ },
+ {
+  "jour": 233,
+  "date_prevue": "2027-08-20",
+  "serie": "duel",
+  "titre": "Carré ou Vertical ?",
+  "legende": "Carré ou Vertical ? Vous êtes plutôt lequel ? #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-233-carre-ou-vertical.mp4"
+ },
+ {
+  "jour": 234,
+  "date_prevue": "2027-08-21",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre cabinet de kiné",
+  "legende": "Trois idées de publications pour votre cabinet de kiné. Et vous, que montrez-vous de votre travail ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-234-idees-votre-cabinet-de-kine.mp4"
+ },
+ {
+  "jour": 235,
+  "date_prevue": "2027-08-22",
+  "serie": "conseil",
+  "titre": "Gardez vos originaux",
+  "legende": "Gardez vos originaux. Votre astuce à vous ? Dites-la en commentaire. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-235-gardez-vos-originaux.mp4"
+ },
+ {
+  "jour": 236,
+  "date_prevue": "2027-08-23",
+  "serie": "quiz",
+  "titre": "Quiz : post utile",
+  "legende": "Quel signe montre le mieux qu'un post est utile ? Écrivez votre réponse avant de voir la solution. #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-236-quiz-post-utile.mp4"
+ },
+ {
+  "jour": 237,
+  "date_prevue": "2027-08-24",
+  "serie": "site",
+  "titre": "Votre heure n'est pas la leur",
+  "legende": "Votre heure n'est pas la leur. Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-237-votre-heure-n-est-pas-la-leur.mp4"
+ },
+ {
+  "jour": 238,
+  "date_prevue": "2027-08-25",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre cinéma",
+  "legende": "Trois idées de publications pour votre cinéma. Et vous, que montrez-vous de votre travail ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-238-idees-votre-cinema.mp4"
+ },
+ {
+  "jour": 239,
+  "date_prevue": "2027-08-26",
+  "serie": "conseil",
+  "titre": "Une crise en ligne ?",
+  "legende": "Une crise en ligne ? À partager avec quelqu'un qui débute. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-239-une-crise-en-ligne.mp4"
+ },
+ {
+  "jour": 240,
+  "date_prevue": "2027-08-27",
+  "serie": "duel",
+  "titre": "Logo ou Visage ?",
+  "legende": "Logo ou Visage ? Vous êtes plutôt lequel ? #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-240-logo-ou-visage.mp4"
+ },
+ {
+  "jour": 241,
+  "date_prevue": "2027-08-28",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre agence de voyages",
+  "legende": "Trois idées de publications pour votre agence de voyages. Quel est votre métier ? Dites-le en commentaire. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-241-idees-votre-agence-de-voyages.mp4"
+ },
+ {
+  "jour": 242,
+  "date_prevue": "2027-08-29",
+  "serie": "site",
+  "titre": "Vous partez en vacances ?",
+  "legende": "Vous partez en vacances ? Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #linkedin #bluesky #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-242-vous-partez-en-vacances.mp4"
+ },
+ {
+  "jour": 243,
+  "date_prevue": "2027-08-30",
+  "serie": "quiz",
+  "titre": "Quiz : evergreen",
+  "legende": "Un contenu « evergreen », c'est quoi ? Envoyez ce quiz à un collègue. #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-243-quiz-evergreen.mp4"
+ },
+ {
+  "jour": 244,
+  "date_prevue": "2027-08-31",
+  "serie": "conseil",
+  "titre": "Un post avant et après",
+  "legende": "Un post avant et après. Vous le faites déjà ? #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-244-un-post-avant-et-apres.mp4"
+ },
+ {
+  "jour": 245,
+  "date_prevue": "2027-09-01",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre studio de jeux vidéo",
+  "legende": "Trois idées de publications pour votre studio de jeux vidéo. Laquelle essayez-vous en premier ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-245-idees-votre-studio-de-jeux-video.mp4"
+ },
+ {
+  "jour": 246,
+  "date_prevue": "2027-09-02",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre musée",
+  "legende": "Trois idées de publications pour votre musée. Gardez cette liste pour lundi. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-246-idees-votre-musee.mp4"
+ },
+ {
+  "jour": 247,
+  "date_prevue": "2027-09-03",
+  "serie": "duel",
+  "titre": "Abonnés ou Clients ?",
+  "legende": "Abonnés ou Clients ? Vous êtes plutôt lequel ? #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-247-abonnes-ou-clients.mp4"
+ },
+ {
+  "jour": 248,
+  "date_prevue": "2027-09-04",
+  "serie": "conseil",
+  "titre": "Demandez l'autorisation",
+  "legende": "Demandez l'autorisation. Vous le faites déjà ? #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-248-demandez-l-autorisation.mp4"
+ },
+ {
+  "jour": 249,
+  "date_prevue": "2027-09-05",
+  "serie": "site",
+  "titre": "Un restaurant toute la semaine",
+  "legende": "Un restaurant toute la semaine. Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-249-un-restaurant-toute-la-semaine.mp4"
+ },
+ {
+  "jour": 250,
+  "date_prevue": "2027-09-06",
+  "serie": "quiz",
+  "titre": "Quiz : droit à l'image",
+  "legende": "Un client est reconnaissable sur votre photo. Que faire ? Combien de secondes pour trouver ? #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-250-quiz-droit-a-l-image.mp4"
+ },
+ {
+  "jour": 251,
+  "date_prevue": "2027-09-07",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre groupe de théâtre",
+  "legende": "Trois idées de publications pour votre groupe de théâtre. Laquelle essayez-vous en premier ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-251-idees-votre-groupe-de-theatre.mp4"
+ },
+ {
+  "jour": 252,
+  "date_prevue": "2027-09-08",
+  "serie": "conseil",
+  "titre": "Le meilleur post du dimanche",
+  "legende": "Le meilleur post du dimanche. Votre astuce à vous ? Dites-la en commentaire. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-252-le-meilleur-post-du-dimanche.mp4"
+ },
+ {
+  "jour": 253,
+  "date_prevue": "2027-09-09",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre salon de tatouage",
+  "legende": "Trois idées de publications pour votre salon de tatouage. Laquelle essayez-vous en premier ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-253-idees-votre-salon-de-tatouage.mp4"
+ },
+ {
+  "jour": 254,
+  "date_prevue": "2027-09-10",
+  "serie": "site",
+  "titre": "Vous avez un code promo ?",
+  "legende": "Vous avez un code promo ? Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-254-vous-avez-un-code-promo.mp4"
+ },
+ {
+  "jour": 255,
+  "date_prevue": "2027-09-11",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre entreprise de maçonnerie",
+  "legende": "Trois idées de publications pour votre entreprise de maçonnerie. Et vous, que montrez-vous de votre travail ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-255-idees-votre-entreprise-de-maconnerie.mp4"
+ },
+ {
+  "jour": 256,
+  "date_prevue": "2027-09-12",
+  "serie": "duel",
+  "titre": "Texte ou Vidéo ?",
+  "legende": "Texte ou Vidéo ? Vous êtes plutôt lequel ? #reseauxsociaux #marketingdigital #linkedin #tiktok #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-256-texte-ou-video.mp4"
+ },
+ {
+  "jour": 257,
+  "date_prevue": "2027-09-13",
+  "serie": "conseil",
+  "titre": "Ne supprimez pas la critique",
+  "legende": "Ne supprimez pas la critique. À partager avec quelqu'un qui débute. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-257-ne-supprimez-pas-la-critique.mp4"
+ },
+ {
+  "jour": 258,
+  "date_prevue": "2027-09-14",
+  "serie": "quiz",
+  "titre": "Quiz : Shorts",
+  "legende": "Quelle durée maximale pour un YouTube Short ? Vous aviez la bonne réponse avant la fin ? #reseauxsociaux #marketingdigital #youtube #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-258-quiz-shorts.mp4"
+ },
+ {
+  "jour": 259,
+  "date_prevue": "2027-09-15",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre librairie",
+  "legende": "Trois idées de publications pour votre librairie. Gardez cette liste pour lundi. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-259-idees-votre-librairie.mp4"
+ },
+ {
+  "jour": 260,
+  "date_prevue": "2027-09-16",
+  "serie": "conseil",
+  "titre": "Un post trop technique ?",
+  "legende": "Un post trop technique ? À partager avec quelqu'un qui débute. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-260-un-post-trop-technique.mp4"
+ },
+ {
+  "jour": 261,
+  "date_prevue": "2027-09-17",
+  "serie": "site",
+  "titre": "Votre bilan de l'année",
+  "legende": "Votre bilan de l'année. Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-261-votre-bilan-de-l-annee.mp4"
+ },
+ {
+  "jour": 262,
+  "date_prevue": "2027-09-18",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre chambre d'hôtes",
+  "legende": "Trois idées de publications pour votre chambre d'hôtes. Et vous, que montrez-vous de votre travail ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-262-idees-votre-chambre-d-hotes.mp4"
+ },
+ {
+  "jour": 263,
+  "date_prevue": "2027-09-19",
+  "serie": "duel",
+  "titre": "Idée ou Planning ?",
+  "legende": "Idée ou Planning ? Votre choix en commentaire. #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-263-idee-ou-planning.mp4"
+ },
+ {
+  "jour": 264,
+  "date_prevue": "2027-09-20",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre institut de beauté",
+  "legende": "Trois idées de publications pour votre institut de beauté. Et vous, que montrez-vous de votre travail ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-264-idees-votre-institut-de-beaute.mp4"
+ },
+ {
+  "jour": 265,
+  "date_prevue": "2027-09-21",
+  "serie": "conseil",
+  "titre": "Un bon titre de vidéo",
+  "legende": "Un bon titre de vidéo. Gardez cette vidéo pour votre prochain post. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-265-un-bon-titre-de-video.mp4"
+ },
+ {
+  "jour": 266,
+  "date_prevue": "2027-09-22",
+  "serie": "quiz",
+  "titre": "Quiz : X",
+  "legende": "Combien de caractères au plus pour un post gratuit sur X ? Vous aviez la bonne réponse avant la fin ? #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-266-quiz-x.mp4"
+ },
+ {
+  "jour": 267,
+  "date_prevue": "2027-09-23",
+  "serie": "site",
+  "titre": "Votre texte est trop long pour X ?",
+  "legende": "Votre texte est trop long pour X ? Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-267-votre-texte-est-trop-long-pour-x.mp4"
+ },
+ {
+  "jour": 268,
+  "date_prevue": "2027-09-24",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre barbier",
+  "legende": "Trois idées de publications pour votre barbier. Quel est votre métier ? Dites-le en commentaire. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-268-idees-votre-barbier.mp4"
+ },
+ {
+  "jour": 269,
+  "date_prevue": "2027-09-25",
+  "serie": "conseil",
+  "titre": "Trop de texte sur l'image",
+  "legende": "Trop de texte sur l'image. Gardez cette vidéo pour votre prochain post. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-269-trop-de-texte-sur-l-image.mp4"
+ },
+ {
+  "jour": 270,
+  "date_prevue": "2027-09-26",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre activité de graphiste",
+  "legende": "Trois idées de publications pour votre activité de graphiste. Et vous, que montrez-vous de votre travail ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-270-idees-votre-activite-de-graphiste.mp4"
+ },
+ {
+  "jour": 271,
+  "date_prevue": "2027-09-27",
+  "serie": "conseil",
+  "titre": "N'attendez pas le post parfait",
+  "legende": "N'attendez pas le post parfait. Vous le faites déjà ? #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-271-n-attendez-pas-le-post-parfait.mp4"
+ },
+ {
+  "jour": 272,
+  "date_prevue": "2027-09-28",
+  "serie": "duel",
+  "titre": "IA ou Humain ?",
+  "legende": "IA ou Humain ? Votre choix en commentaire. #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-272-ia-ou-humain.mp4"
+ },
+ {
+  "jour": 273,
+  "date_prevue": "2027-09-29",
+  "serie": "site",
+  "titre": "Une association sans budget",
+  "legende": "Une association sans budget. Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-273-une-association-sans-budget.mp4"
+ },
+ {
+  "jour": 274,
+  "date_prevue": "2027-09-30",
+  "serie": "quiz",
+  "titre": "Quiz : Pinterest",
+  "legende": "Quel format fonctionne bien sur Pinterest ? Combien de secondes pour trouver ? #reseauxsociaux #marketingdigital #pinterest #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-274-quiz-pinterest.mp4"
+ },
+ {
+  "jour": 275,
+  "date_prevue": "2027-10-01",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre salon de thé",
+  "legende": "Trois idées de publications pour votre salon de thé. Laquelle essayez-vous en premier ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-275-idees-votre-salon-de-the.mp4"
+ },
+ {
+  "jour": 276,
+  "date_prevue": "2027-10-02",
+  "serie": "conseil",
+  "titre": "Préparez vos posts le lundi",
+  "legende": "Préparez vos posts le lundi. Gardez cette vidéo pour votre prochain post. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-276-preparez-vos-posts-le-lundi.mp4"
+ },
+ {
+  "jour": 277,
+  "date_prevue": "2027-10-03",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre pépinière",
+  "legende": "Trois idées de publications pour votre pépinière. Gardez cette liste pour lundi. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-277-idees-votre-pepiniere.mp4"
+ },
+ {
+  "jour": 278,
+  "date_prevue": "2027-10-04",
+  "serie": "site",
+  "titre": "Un calendrier pour tout voir",
+  "legende": "Un calendrier pour tout voir. Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-278-un-calendrier-pour-tout-voir.mp4"
+ },
+ {
+  "jour": 279,
+  "date_prevue": "2027-10-05",
+  "serie": "quiz",
+  "titre": "Quiz : impressions",
+  "legende": "Une personne voit votre post trois fois. Combien d'impressions ? Combien de secondes pour trouver ? #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-279-quiz-impressions.mp4"
+ },
+ {
+  "jour": 280,
+  "date_prevue": "2027-10-06",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre ferme pédagogique",
+  "legende": "Trois idées de publications pour votre ferme pédagogique. Gardez cette liste pour lundi. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-280-idees-votre-ferme-pedagogique.mp4"
+ },
+ {
+  "jour": 281,
+  "date_prevue": "2027-10-07",
+  "serie": "conseil",
+  "titre": "L'IA écrit, vous signez",
+  "legende": "L'IA écrit, vous signez. Votre astuce à vous ? Dites-la en commentaire. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-281-l-ia-ecrit-vous-signez.mp4"
+ },
+ {
+  "jour": 282,
+  "date_prevue": "2027-10-08",
+  "serie": "duel",
+  "titre": "Modèle ou Création ?",
+  "legende": "Modèle ou Création ? Votre choix en commentaire. #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-282-modele-ou-creation.mp4"
+ },
+ {
+  "jour": 283,
+  "date_prevue": "2027-10-09",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre base nautique",
+  "legende": "Trois idées de publications pour votre base nautique. Et vous, que montrez-vous de votre travail ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-283-idees-votre-base-nautique.mp4"
+ },
+ {
+  "jour": 284,
+  "date_prevue": "2027-10-10",
+  "serie": "conseil",
+  "titre": "Vos vidéos sont muettes pour beaucoup",
+  "legende": "Vos vidéos sont muettes pour beaucoup. Gardez cette vidéo pour votre prochain post. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-284-vos-videos-sont-muettes-pour-beaucou.mp4"
+ },
+ {
+  "jour": 285,
+  "date_prevue": "2027-10-11",
+  "serie": "site",
+  "titre": "Le premier post fait peur ?",
+  "legende": "Le premier post fait peur ? Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-285-le-premier-post-fait-peur.mp4"
+ },
+ {
+  "jour": 286,
+  "date_prevue": "2027-10-12",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre activité de DJ",
+  "legende": "Trois idées de publications pour votre activité de DJ. Et vous, que montrez-vous de votre travail ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-286-idees-votre-activite-de-dj.mp4"
+ },
+ {
+  "jour": 287,
+  "date_prevue": "2027-10-13",
+  "serie": "quiz",
+  "titre": "Quiz : phrase lisible",
+  "legende": "Combien de mots dans une phrase facile à lire ? Combien de secondes pour trouver ? #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-287-quiz-phrase-lisible.mp4"
+ },
+ {
+  "jour": 288,
+  "date_prevue": "2027-10-14",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre club de randonnée",
+  "legende": "Trois idées de publications pour votre club de randonnée. Laquelle essayez-vous en premier ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-288-idees-votre-club-de-randonnee.mp4"
+ },
+ {
+  "jour": 289,
+  "date_prevue": "2027-10-15",
+  "serie": "duel",
+  "titre": "Clair ou Sombre ?",
+  "legende": "Clair ou Sombre ? Les deux ont leur place. #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-289-clair-ou-sombre.mp4"
+ },
+ {
+  "jour": 290,
+  "date_prevue": "2027-10-16",
+  "serie": "conseil",
+  "titre": "Dites quand c'est une publicité",
+  "legende": "Dites quand c'est une publicité. À partager avec quelqu'un qui débute. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-290-dites-quand-c-est-une-publicite.mp4"
+ },
+ {
+  "jour": 291,
+  "date_prevue": "2027-10-17",
+  "serie": "site",
+  "titre": "Un artisan le dimanche soir",
+  "legende": "Un artisan le dimanche soir. Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-291-un-artisan-le-dimanche-soir.mp4"
+ },
+ {
+  "jour": 292,
+  "date_prevue": "2027-10-18",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre école",
+  "legende": "Trois idées de publications pour votre école. Quel est votre métier ? Dites-le en commentaire. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@4c19d3133ceb3df96d852d9413e5fd769178149b/ms-292-idees-votre-ecole.mp4"
+ },
+ {
+  "jour": 293,
+  "date_prevue": "2027-10-19",
+  "serie": "conseil",
+  "titre": "Postez moins, mais mieux",
+  "legende": "Postez moins, mais mieux. Votre astuce à vous ? Dites-la en commentaire. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-293-postez-moins-mais-mieux.mp4"
+ },
+ {
+  "jour": 294,
+  "date_prevue": "2027-10-20",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre activité de guide",
+  "legende": "Trois idées de publications pour votre activité de guide. Gardez cette liste pour lundi. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-294-idees-votre-activite-de-guide.mp4"
+ },
+ {
+  "jour": 295,
+  "date_prevue": "2027-10-21",
+  "serie": "quiz",
+  "titre": "Quiz : taux de clic",
+  "legende": "1000 affichages, 20 clics. Quel est le taux de clic ? Écrivez votre réponse avant de voir la solution. #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-295-quiz-taux-de-clic.mp4"
+ },
+ {
+  "jour": 296,
+  "date_prevue": "2027-10-22",
+  "serie": "duel",
+  "titre": "Like ou Commentaire ?",
+  "legende": "Like ou Commentaire ? Vous êtes plutôt lequel ? #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-296-like-ou-commentaire.mp4"
+ },
+ {
+  "jour": 297,
+  "date_prevue": "2027-10-23",
+  "serie": "site",
+  "titre": "Les questions de la semaine",
+  "legende": "Les questions de la semaine. Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-297-les-questions-de-la-semaine.mp4"
+ },
+ {
+  "jour": 298,
+  "date_prevue": "2027-10-24",
+  "serie": "conseil",
+  "titre": "Une bonne demande à l'IA",
+  "legende": "Une bonne demande à l'IA. À partager avec quelqu'un qui débute. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-298-une-bonne-demande-a-l-ia.mp4"
+ },
+ {
+  "jour": 299,
+  "date_prevue": "2027-10-25",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre activité de développeur",
+  "legende": "Trois idées de publications pour votre activité de développeur. Quel est votre métier ? Dites-le en commentaire. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-299-idees-votre-activite-de-developpeur.mp4"
+ },
+ {
+  "jour": 300,
+  "date_prevue": "2027-10-26",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre organisation de mariages",
+  "legende": "Trois idées de publications pour votre organisation de mariages. Gardez cette liste pour lundi. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-300-idees-votre-organisation-de-mariages.mp4"
+ },
+ {
+  "jour": 301,
+  "date_prevue": "2027-10-27",
+  "serie": "conseil",
+  "titre": "Les chiffres parlent",
+  "legende": "Les chiffres parlent. Gardez cette vidéo pour votre prochain post. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-301-les-chiffres-parlent.mp4"
+ },
+ {
+  "jour": 302,
+  "date_prevue": "2027-10-28",
+  "serie": "site",
+  "titre": "Un seul tableau de bord pour l'équipe",
+  "legende": "Un seul tableau de bord pour l'équipe. Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-302-un-seul-tableau-de-bord-pour-l-equip.mp4"
+ },
+ {
+  "jour": 303,
+  "date_prevue": "2027-10-29",
+  "serie": "quiz",
+  "titre": "Quiz : portée",
+  "legende": "Que mesure la portée d'un post ? Écrivez votre réponse avant de voir la solution. #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-303-quiz-portee.mp4"
+ },
+ {
+  "jour": 304,
+  "date_prevue": "2027-10-30",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre marque de cosmétiques",
+  "legende": "Trois idées de publications pour votre marque de cosmétiques. Quel est votre métier ? Dites-le en commentaire. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-304-idees-votre-marque-de-cosmetiques.mp4"
+ },
+ {
+  "jour": 305,
+  "date_prevue": "2027-10-31",
+  "serie": "conseil",
+  "titre": "Vos clients vous cherchent",
+  "legende": "Vos clients vous cherchent. Votre astuce à vous ? Dites-la en commentaire. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-305-vos-clients-vous-cherchent.mp4"
+ },
+ {
+  "jour": 306,
+  "date_prevue": "2027-11-01",
+  "serie": "duel",
+  "titre": "Tendance ou Fond ?",
+  "legende": "Tendance ou Fond ? Les deux ont leur place. #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-306-tendance-ou-fond.mp4"
+ },
+ {
+  "jour": 307,
+  "date_prevue": "2027-11-02",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre exploitation agricole",
+  "legende": "Trois idées de publications pour votre exploitation agricole. Gardez cette liste pour lundi. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-307-idees-votre-exploitation-agricole.mp4"
+ },
+ {
+  "jour": 308,
+  "date_prevue": "2027-11-03",
+  "serie": "site",
+  "titre": "Un changement d'horaires",
+  "legende": "Un changement d'horaires. Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-308-un-changement-d-horaires.mp4"
+ },
+ {
+  "jour": 309,
+  "date_prevue": "2027-11-04",
+  "serie": "quiz",
+  "titre": "Quiz : photo trouvée",
+  "legende": "Une photo trouvée sur Internet est-elle libre ? Envoyez ce quiz à un collègue. #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-309-quiz-photo-trouvee.mp4"
+ },
+ {
+  "jour": 310,
+  "date_prevue": "2027-11-05",
+  "serie": "conseil",
+  "titre": "Le bon usage des majuscules",
+  "legende": "Le bon usage des majuscules. Votre astuce à vous ? Dites-la en commentaire. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-310-le-bon-usage-des-majuscules.mp4"
+ },
+ {
+  "jour": 311,
+  "date_prevue": "2027-11-06",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre salon de coiffure",
+  "legende": "Trois idées de publications pour votre salon de coiffure. Gardez cette liste pour lundi. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-311-idees-votre-salon-de-coiffure.mp4"
+ },
+ {
+  "jour": 312,
+  "date_prevue": "2027-11-07",
+  "serie": "duel",
+  "titre": "Story ou Post ?",
+  "legende": "Story ou Post ? Votre choix en commentaire. #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-312-story-ou-post.mp4"
+ },
+ {
+  "jour": 313,
+  "date_prevue": "2027-11-08",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre apiculture",
+  "legende": "Trois idées de publications pour votre apiculture. Et vous, que montrez-vous de votre travail ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-313-idees-votre-apiculture.mp4"
+ },
+ {
+  "jour": 314,
+  "date_prevue": "2027-11-09",
+  "serie": "conseil",
+  "titre": "Que poster pendant vos vacances ?",
+  "legende": "Que poster pendant vos vacances ? À partager avec quelqu'un qui débute. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-314-que-poster-pendant-vos-vacances.mp4"
+ },
+ {
+  "jour": 315,
+  "date_prevue": "2027-11-10",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre boutique de décoration",
+  "legende": "Trois idées de publications pour votre boutique de décoration. Gardez cette liste pour lundi. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-315-idees-votre-boutique-de-decoration.mp4"
+ },
+ {
+  "jour": 316,
+  "date_prevue": "2027-11-11",
+  "serie": "site",
+  "titre": "Un indépendant débordé",
+  "legende": "Un indépendant débordé. Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-316-un-independant-deborde.mp4"
+ },
+ {
+  "jour": 317,
+  "date_prevue": "2027-11-12",
+  "serie": "quiz",
+  "titre": "Quiz : CPM",
+  "legende": "CPM : le prix pour combien d'affichages ? Vous aviez la bonne réponse avant la fin ? #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-317-quiz-cpm.mp4"
+ },
+ {
+  "jour": 318,
+  "date_prevue": "2027-11-13",
+  "serie": "conseil",
+  "titre": "La question que personne n'ose poser",
+  "legende": "La question que personne n'ose poser. À partager avec quelqu'un qui débute. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-318-la-question-que-personne-n-ose-poser.mp4"
+ },
+ {
+  "jour": 319,
+  "date_prevue": "2027-11-14",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre cabinet comptable",
+  "legende": "Trois idées de publications pour votre cabinet comptable. Quel est votre métier ? Dites-le en commentaire. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-319-idees-votre-cabinet-comptable.mp4"
+ },
+ {
+  "jour": 320,
+  "date_prevue": "2027-11-15",
+  "serie": "site",
+  "titre": "Vous gérez plusieurs clients ?",
+  "legende": "Vous gérez plusieurs clients ? Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-320-vous-gerez-plusieurs-clients.mp4"
+ },
+ {
+  "jour": 321,
+  "date_prevue": "2027-11-16",
+  "serie": "duel",
+  "titre": "Vous ou Tu ?",
+  "legende": "Vous ou Tu ? Votre choix en commentaire. #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-321-vous-ou-tu.mp4"
+ },
+ {
+  "jour": 322,
+  "date_prevue": "2027-11-17",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre domaine viticole",
+  "legende": "Trois idées de publications pour votre domaine viticole. Et vous, que montrez-vous de votre travail ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-322-idees-votre-domaine-viticole.mp4"
+ },
+ {
+  "jour": 323,
+  "date_prevue": "2027-11-18",
+  "serie": "conseil",
+  "titre": "Votre bio est vide ?",
+  "legende": "Votre bio est vide ? Vous le faites déjà ? #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-323-votre-bio-est-vide.mp4"
+ },
+ {
+  "jour": 324,
+  "date_prevue": "2027-11-19",
+  "serie": "quiz",
+  "titre": "Quiz : YouTube",
+  "legende": "Combien de caractères au plus dans un titre YouTube ? Envoyez ce quiz à un collègue. #reseauxsociaux #marketingdigital #youtube #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-324-quiz-youtube.mp4"
+ },
+ {
+  "jour": 325,
+  "date_prevue": "2027-11-20",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre activité de paysagiste",
+  "legende": "Trois idées de publications pour votre activité de paysagiste. Quel est votre métier ? Dites-le en commentaire. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-325-idees-votre-activite-de-paysagiste.mp4"
+ },
+ {
+  "jour": 326,
+  "date_prevue": "2027-11-21",
+  "serie": "conseil",
+  "titre": "Votre post du lundi matin",
+  "legende": "Votre post du lundi matin. Gardez cette vidéo pour votre prochain post. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-326-votre-post-du-lundi-matin.mp4"
+ },
+ {
+  "jour": 327,
+  "date_prevue": "2027-11-22",
+  "serie": "site",
+  "titre": "Votre serveur Mastodon",
+  "legende": "Votre serveur Mastodon. Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #mastodon #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-327-votre-serveur-mastodon.mp4"
+ },
+ {
+  "jour": 328,
+  "date_prevue": "2027-11-23",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre spectacle de magie",
+  "legende": "Trois idées de publications pour votre spectacle de magie. Laquelle essayez-vous en premier ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-328-idees-votre-spectacle-de-magie.mp4"
+ },
+ {
+  "jour": 329,
+  "date_prevue": "2027-11-24",
+  "serie": "duel",
+  "titre": "Question ou Affirmation ?",
+  "legende": "Question ou Affirmation ? Vous êtes plutôt lequel ? #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-329-question-ou-affirmation.mp4"
+ },
+ {
+  "jour": 330,
+  "date_prevue": "2027-11-25",
+  "serie": "conseil",
+  "titre": "Vous n'avez plus d'idées ?",
+  "legende": "Vous n'avez plus d'idées ? Votre astuce à vous ? Dites-la en commentaire. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-330-vous-n-avez-plus-d-idees.mp4"
+ },
+ {
+  "jour": 331,
+  "date_prevue": "2027-11-26",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre activité de rédacteur",
+  "legende": "Trois idées de publications pour votre activité de rédacteur. Quel est votre métier ? Dites-le en commentaire. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-331-idees-votre-activite-de-redacteur.mp4"
+ },
+ {
+  "jour": 332,
+  "date_prevue": "2027-11-27",
+  "serie": "quiz",
+  "titre": "Quiz : bio",
+  "legende": "Combien de caractères au plus dans une bio Instagram ? Écrivez votre réponse avant de voir la solution. #reseauxsociaux #marketingdigital #instagram #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-332-quiz-bio.mp4"
+ },
+ {
+  "jour": 333,
+  "date_prevue": "2027-11-28",
+  "serie": "site",
+  "titre": "Relire avant d'envoyer",
+  "legende": "Relire avant d'envoyer. Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-333-relire-avant-d-envoyer.mp4"
+ },
+ {
+  "jour": 334,
+  "date_prevue": "2027-11-29",
+  "serie": "conseil",
+  "titre": "La preuve avant la promesse",
+  "legende": "La preuve avant la promesse. Vous le faites déjà ? #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-334-la-preuve-avant-la-promesse.mp4"
+ },
+ {
+  "jour": 335,
+  "date_prevue": "2027-11-30",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre club de foot",
+  "legende": "Trois idées de publications pour votre club de foot. Laquelle essayez-vous en premier ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-335-idees-votre-club-de-foot.mp4"
+ },
+ {
+  "jour": 336,
+  "date_prevue": "2027-12-01",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre activité de musicien",
+  "legende": "Trois idées de publications pour votre activité de musicien. Et vous, que montrez-vous de votre travail ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-336-idees-votre-activite-de-musicien.mp4"
+ },
+ {
+  "jour": 337,
+  "date_prevue": "2027-12-02",
+  "serie": "duel",
+  "titre": "Carrousel ou Vidéo ?",
+  "legende": "Carrousel ou Vidéo ? Votre choix en commentaire. #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-337-carrousel-ou-video.mp4"
+ },
+ {
+  "jour": 338,
+  "date_prevue": "2027-12-03",
+  "serie": "site",
+  "titre": "Un post pour remercier",
+  "legende": "Un post pour remercier. Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-338-un-post-pour-remercier.mp4"
+ },
+ {
+  "jour": 339,
+  "date_prevue": "2027-12-04",
+  "serie": "conseil",
+  "titre": "Votre photo est trop sombre",
+  "legende": "Votre photo est trop sombre. Vous le faites déjà ? #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-339-votre-photo-est-trop-sombre.mp4"
+ },
+ {
+  "jour": 340,
+  "date_prevue": "2027-12-05",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre club de lecture",
+  "legende": "Trois idées de publications pour votre club de lecture. Et vous, que montrez-vous de votre travail ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-340-idees-votre-club-de-lecture.mp4"
+ },
+ {
+  "jour": 341,
+  "date_prevue": "2027-12-06",
+  "serie": "quiz",
+  "titre": "Quiz : test A/B",
+  "legende": "Que fait-on dans un test A/B ? Vous aviez la bonne réponse avant la fin ? #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-341-quiz-test-a-b.mp4"
+ },
+ {
+  "jour": 342,
+  "date_prevue": "2027-12-07",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre salle de sport",
+  "legende": "Trois idées de publications pour votre salle de sport. Laquelle essayez-vous en premier ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-342-idees-votre-salle-de-sport.mp4"
+ },
+ {
+  "jour": 343,
+  "date_prevue": "2027-12-08",
+  "serie": "conseil",
+  "titre": "La première semaine d'un compte",
+  "legende": "La première semaine d'un compte. À partager avec quelqu'un qui débute. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-343-la-premiere-semaine-d-un-compte.mp4"
+ },
+ {
+  "jour": 344,
+  "date_prevue": "2027-12-09",
+  "serie": "site",
+  "titre": "Un tableur devient un planning",
+  "legende": "Un tableur devient un planning. Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-344-un-tableur-devient-un-planning.mp4"
+ },
+ {
+  "jour": 345,
+  "date_prevue": "2027-12-10",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre activité de coach",
+  "legende": "Trois idées de publications pour votre activité de coach. Quel est votre métier ? Dites-le en commentaire. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-345-idees-votre-activite-de-coach.mp4"
+ },
+ {
+  "jour": 346,
+  "date_prevue": "2027-12-11",
+  "serie": "duel",
+  "titre": "Gratuit ou Publicité ?",
+  "legende": "Gratuit ou Publicité ? Votre choix en commentaire. #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-346-gratuit-ou-publicite.mp4"
+ },
+ {
+  "jour": 347,
+  "date_prevue": "2027-12-12",
+  "serie": "quiz",
+  "titre": "Quiz : écrire en série",
+  "legende": "Quel est l'intérêt d'écrire plusieurs posts d'un coup ? Envoyez ce quiz à un collègue. #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-347-quiz-ecrire-en-serie.mp4"
+ },
+ {
+  "jour": 348,
+  "date_prevue": "2027-12-13",
+  "serie": "conseil",
+  "titre": "Une faute dans votre post ?",
+  "legende": "Une faute dans votre post ? Gardez cette vidéo pour votre prochain post. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-348-une-faute-dans-votre-post.mp4"
+ },
+ {
+  "jour": 349,
+  "date_prevue": "2027-12-14",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre magasin de meubles",
+  "legende": "Trois idées de publications pour votre magasin de meubles. Gardez cette liste pour lundi. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-349-idees-votre-magasin-de-meubles.mp4"
+ },
+ {
+  "jour": 350,
+  "date_prevue": "2027-12-15",
+  "serie": "site",
+  "titre": "Un post en retard ?",
+  "legende": "Un post en retard ? Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-350-un-post-en-retard.mp4"
+ },
+ {
+  "jour": 351,
+  "date_prevue": "2027-12-16",
+  "serie": "conseil",
+  "titre": "Vous publiez, puis vous partez ?",
+  "legende": "Vous publiez, puis vous partez ? Gardez cette vidéo pour votre prochain post. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-351-vous-publiez-puis-vous-partez.mp4"
+ },
+ {
+  "jour": 352,
+  "date_prevue": "2027-12-17",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre magasin bio",
+  "legende": "Trois idées de publications pour votre magasin bio. Laquelle essayez-vous en premier ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-352-idees-votre-magasin-bio.mp4"
+ },
+ {
+  "jour": 353,
+  "date_prevue": "2027-12-18",
+  "serie": "duel",
+  "titre": "Titre ou Description ?",
+  "legende": "Titre ou Description ? Les deux ont leur place. #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-353-titre-ou-description.mp4"
+ },
+ {
+  "jour": 354,
+  "date_prevue": "2027-12-19",
+  "serie": "quiz",
+  "titre": "Quiz : SEO",
+  "legende": "Que veut dire SEO ? Combien de secondes pour trouver ? #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-354-quiz-seo.mp4"
+ },
+ {
+  "jour": 355,
+  "date_prevue": "2027-12-20",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre copropriété",
+  "legende": "Trois idées de publications pour votre copropriété. Gardez cette liste pour lundi. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-355-idees-votre-copropriete.mp4"
+ },
+ {
+  "jour": 356,
+  "date_prevue": "2027-12-21",
+  "serie": "conseil",
+  "titre": "Le même post partout ?",
+  "legende": "Le même post partout ? Votre astuce à vous ? Dites-la en commentaire. #reseauxsociaux #communitymanager #linkedin #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-356-le-meme-post-partout.mp4"
+ },
+ {
+  "jour": 357,
+  "date_prevue": "2027-12-22",
+  "serie": "site",
+  "titre": "L'IA écrit un premier jet",
+  "legende": "L'IA écrit un premier jet. Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-357-l-ia-ecrit-un-premier-jet.mp4"
+ },
+ {
+  "jour": 358,
+  "date_prevue": "2027-12-23",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre agence web",
+  "legende": "Trois idées de publications pour votre agence web. Laquelle essayez-vous en premier ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-358-idees-votre-agence-web.mp4"
+ },
+ {
+  "jour": 359,
+  "date_prevue": "2027-12-24",
+  "serie": "conseil",
+  "titre": "Filmez à la verticale",
+  "legende": "Filmez à la verticale. Votre astuce à vous ? Dites-la en commentaire. #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-359-filmez-a-la-verticale.mp4"
+ },
+ {
+  "jour": 360,
+  "date_prevue": "2027-12-25",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre boulangerie",
+  "legende": "Trois idées de publications pour votre boulangerie. Laquelle essayez-vous en premier ? #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-360-idees-votre-boulangerie.mp4"
+ },
+ {
+  "jour": 361,
+  "date_prevue": "2027-12-26",
+  "serie": "duel",
+  "titre": "Court ou Long ?",
+  "legende": "Court ou Long ? Vous êtes plutôt lequel ? #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-361-court-ou-long.mp4"
+ },
+ {
+  "jour": 362,
+  "date_prevue": "2027-12-27",
+  "serie": "quiz",
+  "titre": "Quiz : crédit photo",
+  "legende": "Vous reprenez une photo avec l'accord de l'auteur. Que faire ? Envoyez ce quiz à un collègue. #reseauxsociaux #marketingdigital #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-362-quiz-credit-photo.mp4"
+ },
+ {
+  "jour": 363,
+  "date_prevue": "2027-12-28",
+  "serie": "site",
+  "titre": "Une vidéo sans logiciel",
+  "legende": "Une vidéo sans logiciel. Publication automatique sur LinkedIn, Bluesky et Mastodon ; rappel guidé pour les autres réseaux. #reseauxsociaux #entrepreneur #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-363-une-video-sans-logiciel.mp4"
+ },
+ {
+  "jour": 364,
+  "date_prevue": "2027-12-29",
+  "serie": "conseil",
+  "titre": "Décrivez vos images",
+  "legende": "Décrivez vos images. Vous le faites déjà ? #reseauxsociaux #communitymanager #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-364-decrivez-vos-images.mp4"
+ },
+ {
+  "jour": 365,
+  "date_prevue": "2027-12-30",
+  "serie": "metier",
+  "titre": "3 idées de publications pour votre pressing",
+  "legende": "Trois idées de publications pour votre pressing. Quel est votre métier ? Dites-le en commentaire. #reseauxsociaux #petiteentreprise #MCIESocial",
+  "video_url": "https://cdn.jsdelivr.net/gh/mcie-project/app-wordpress@7b75c49a4eef4cb2077c8a7f727a1af0a083cd06/ms-365-idees-votre-pressing.mp4"
+ }
+]
