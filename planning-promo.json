@@ -1,0 +1,302 @@
+[
+ {
+  "jour": 2,
+  "date": "2027-01-02",
+  "titre": "Bonne année 2027 ! −15 % sur toute la boutique de guides",
+  "fichier": "promo-02-code.mp4",
+  "legende": "15 % de remise sur les guides, packs et fichiers de la boutique. Tu veux progresser sur quoi en 2027 ?\n\nCode BONNEANNEE2027 : −15 % jusqu’au 31 janvier 2027, sur inframcie.fr/boutique",
+  "mots": "#informatique #BTSSIO #formation #bonneannee",
+  "page": "https://inframcie.fr/boutique/",
+  "guide_serveur": false
+ },
+ {
+  "jour": 3,
+  "date": "2027-01-03",
+  "titre": "Ton serveur SSH est sur Internet ? Des robots l’essaient déjà.",
+  "fichier": "promo-03-fail2ban.mp4",
+  "legende": "Fail2ban bloque les adresses qui insistent. Tu l’as déjà installé quelque part ?\n\nCode BONNEANNEE2027 : −15 % jusqu’au 31 janvier 2027, sur inframcie.fr/boutique",
+  "mots": "#linux #cybersecurite #sysadmin #BTSSIO",
+  "page": "https://inframcie.fr/boutique/",
+  "guide_serveur": false
+ },
+ {
+  "jour": 4,
+  "date": "2027-01-04",
+  "titre": "« final_v3_ok_bon » Il y a mieux pour ton code.",
+  "fichier": "promo-04-git-flux.mp4",
+  "legende": "Branches, pull requests et travail d’équipe. Merge ou rebase, tu es dans quel camp ?\n\nCode BONNEANNEE2027 : −15 % jusqu’au 31 janvier 2027, sur inframcie.fr/boutique",
+  "mots": "#git #developpeur #SLAM #BTSSIO",
+  "page": "https://inframcie.fr/boutique/",
+  "guide_serveur": false
+ },
+ {
+  "jour": 5,
+  "date": "2027-01-05",
+  "titre": "3 copies 2 supports 1 hors site",
+  "fichier": "promo-05-sauvegarde-321.mp4",
+  "legende": "Une sauvegarde jamais testée n’est qu’un espoir. Ta dernière restauration date de quand ?\n\nCode BONNEANNEE2027 : −15 % jusqu’au 31 janvier 2027, sur inframcie.fr/boutique",
+  "mots": "#sauvegarde #sysadmin #SISR #BTSSIO",
+  "page": "https://inframcie.fr/boutique/",
+  "guide_serveur": false
+ },
+ {
+  "jour": 6,
+  "date": "2027-01-06",
+  "titre": "Un projet, cinq services, une seule commande.",
+  "fichier": "promo-06-compose.mp4",
+  "legende": "Docker Compose pour lancer tout ton environnement de développement. Tu l’utilises en cours ?\n\nCode BONNEANNEE2027 : −15 % jusqu’au 31 janvier 2027, sur inframcie.fr/boutique",
+  "mots": "#docker #devops #developpeur #BTSSIO",
+  "page": "https://inframcie.fr/boutique/",
+  "guide_serveur": false
+ },
+ {
+  "jour": 7,
+  "date": "2027-01-07",
+  "titre": "Un compte supprimé dans Active Directory. Et maintenant ?",
+  "fichier": "promo-07-ad-sauvegarde.mp4",
+  "legende": "La corbeille AD doit être activée avant l’accident. Elle l’est chez toi ?\n\nCode BONNEANNEE2027 : −15 % jusqu’au 31 janvier 2027, sur inframcie.fr/boutique",
+  "mots": "#activedirectory #windowsserver #SISR #BTSSIO",
+  "page": "https://inframcie.fr/boutique/",
+  "guide_serveur": false
+ },
+ {
+  "jour": 8,
+  "date": "2027-01-08",
+  "titre": "Mot de passe volé. Compte protégé quand même ?",
+  "fichier": "promo-08-mfa.mp4",
+  "legende": "La double authentification, expliquée puis mise en place. Tu utilises une appli ou une clé ?\n\nCode BONNEANNEE2027 : −15 % jusqu’au 31 janvier 2027, sur inframcie.fr/boutique",
+  "mots": "#cybersecurite #MFA #informatique #BTSSIO",
+  "page": "https://inframcie.fr/boutique/",
+  "guide_serveur": false
+ },
+ {
+  "jour": 9,
+  "date": "2027-01-09",
+  "titre": "Les invités sur le même réseau que la comptabilité ?",
+  "fichier": "promo-09-pfsense-vlan-opnsense.mp4",
+  "legende": "pfSense et OPNsense dans un seul guide. Tu préfères lequel ?\n\nCode BONNEANNEE2027 : −15 % jusqu’au 31 janvier 2027, sur inframcie.fr/boutique",
+  "mots": "#reseau #pfsense #SISR #BTSSIO",
+  "page": "https://inframcie.fr/boutique/",
+  "guide_serveur": false
+ },
+ {
+  "jour": 10,
+  "date": "2027-01-10",
+  "titre": "Ta requête met 8 secondes ? Regarde l’index.",
+  "fichier": "promo-10-sql-index.mp4",
+  "legende": "Comprendre les index avant d’acheter un plus gros serveur. Tu lis les EXPLAIN ?\n\nCode BONNEANNEE2027 : −15 % jusqu’au 31 janvier 2027, sur inframcie.fr/boutique",
+  "mots": "#SQL #basededonnees #SLAM #BTSSIO",
+  "page": "https://inframcie.fr/boutique/",
+  "guide_serveur": false
+ },
+ {
+  "jour": 11,
+  "date": "2027-01-11",
+  "titre": "Le pack des 200 guides",
+  "fichier": "promo-11-pack.mp4",
+  "legende": "Le pack des 200 guides passe de 249,99 € à 212,49 € avec le code. Par lequel tu commencerais ?\n\nCode BONNEANNEE2027 : −15 % jusqu’au 31 janvier 2027, sur inframcie.fr/boutique",
+  "mots": "#informatique #formation #BTSSIO #autodidacte",
+  "page": "https://inframcie.fr/boutique/",
+  "guide_serveur": false
+ },
+ {
+  "jour": 12,
+  "date": "2027-01-12",
+  "titre": "10 serveurs à configurer. Un seul fichier.",
+  "fichier": "promo-12-ansible.mp4",
+  "legende": "Ansible, sans rien installer sur les serveurs visés. Tu automatises quoi en premier ?\n\nCode BONNEANNEE2027 : −15 % jusqu’au 31 janvier 2027, sur inframcie.fr/boutique",
+  "mots": "#ansible #devops #linux #BTSSIO",
+  "page": "https://inframcie.fr/boutique/",
+  "guide_serveur": false
+ },
+ {
+  "jour": 13,
+  "date": "2027-01-13",
+  "titre": "IPv6 te fait peur ? 16 pages pour t’y mettre.",
+  "fichier": "promo-13-ipv6.mp4",
+  "legende": "IPv6 en entreprise, du plan d’adressage à la sécurité. Tu l’as activé chez toi ?\n\nCode BONNEANNEE2027 : −15 % jusqu’au 31 janvier 2027, sur inframcie.fr/boutique",
+  "mots": "#reseau #ipv6 #SISR #BTSSIO",
+  "page": "https://inframcie.fr/boutique/",
+  "guide_serveur": false
+ },
+ {
+  "jour": 14,
+  "date": "2027-01-14",
+  "titre": "Télétravail : comment relier un PC au réseau du bureau ?",
+  "fichier": "promo-14-vpn-wireguard.mp4",
+  "legende": "WireGuard, un VPN dont la configuration tient sur un écran. Tu l’as testé ?\n\nCode BONNEANNEE2027 : −15 % jusqu’au 31 janvier 2027, sur inframcie.fr/boutique",
+  "mots": "#VPN #wireguard #reseau #BTSSIO",
+  "page": "https://inframcie.fr/boutique/",
+  "guide_serveur": false
+ },
+ {
+  "jour": 15,
+  "date": "2027-01-15",
+  "titre": "Ton composant se redessine sans fin ? On t’explique.",
+  "fichier": "promo-15-react.mp4",
+  "legende": "React expliqué pas à pas, avec 13 exercices corrigés. useEffect, ami ou ennemi ?\n\nCode BONNEANNEE2027 : −15 % jusqu’au 31 janvier 2027, sur inframcie.fr/boutique",
+  "mots": "#react #javascript #SLAM #BTSSIO",
+  "page": "https://inframcie.fr/boutique/",
+  "guide_serveur": false
+ },
+ {
+  "jour": 16,
+  "date": "2027-01-16",
+  "titre": "Serveur dédié ARK",
+  "fichier": "promo-16-serveur-ark.mp4",
+  "legende": "ARK: Survival Evolved sur un vieux PC ou un mini PC sous Debian 13. Tu joues sur quelle carte ?\n\nCode BONNEANNEE2027 : −15 % jusqu’au 31 janvier 2027, sur inframcie.fr/boutique",
+  "mots": "#ARK #serveurdedie #linux #gaming",
+  "page": "https://inframcie.fr/boutique/guide-serveur-ark/",
+  "guide_serveur": true
+ },
+ {
+  "jour": 17,
+  "date": "2027-01-17",
+  "titre": "Serveur dédié 7 Days to Die",
+  "fichier": "promo-17-serveur-7-days-to-die.mp4",
+  "legende": "7 Days to Die sur ton propre serveur Debian 13. Vous survivez à combien ?\n\nCode BONNEANNEE2027 : −15 % jusqu’au 31 janvier 2027, sur inframcie.fr/boutique",
+  "mots": "#7daystodie #serveurdedie #linux #gaming",
+  "page": "https://inframcie.fr/boutique/guide-serveur-7-days-to-die/",
+  "guide_serveur": true
+ },
+ {
+  "jour": 18,
+  "date": "2027-01-18",
+  "titre": "Serveur GTA RP",
+  "fichier": "promo-18-serveur-gta-rp.mp4",
+  "legende": "Monter un serveur GTA RP avec FiveM sous Debian 13. Plutôt ESX ou QBCore ?\n\nCode BONNEANNEE2027 : −15 % jusqu’au 31 janvier 2027, sur inframcie.fr/boutique",
+  "mots": "#GTARP #FiveM #serveurdedie #linux",
+  "page": "https://inframcie.fr/boutique/guide-serveur-gta-rp/",
+  "guide_serveur": true
+ },
+ {
+  "jour": 19,
+  "date": "2027-01-19",
+  "titre": "Un seul PC, tout un labo de serveurs.",
+  "fichier": "promo-19-proxmox-ha.mp4",
+  "legende": "Proxmox VE, libre et prêt pour ton labo. Tu fais tourner quoi dessus ?\n\nCode BONNEANNEE2027 : −15 % jusqu’au 31 janvier 2027, sur inframcie.fr/boutique",
+  "mots": "#proxmox #virtualisation #homelab #BTSSIO",
+  "page": "https://inframcie.fr/boutique/",
+  "guide_serveur": false
+ },
+ {
+  "jour": 20,
+  "date": "2027-01-20",
+  "titre": "Tes e-mails finissent en spam ? Trois réglages.",
+  "fichier": "promo-20-spf-dkim-dmarc-exchange-.mp4",
+  "legende": "SPF, DKIM et DMARC dans un guide de 38 pages. Ton domaine a les trois ?\n\nCode BONNEANNEE2027 : −15 % jusqu’au 31 janvier 2027, sur inframcie.fr/boutique",
+  "mots": "#messagerie #DNS #cybersecurite #BTSSIO",
+  "page": "https://inframcie.fr/boutique/",
+  "guide_serveur": false
+ },
+ {
+  "jour": 21,
+  "date": "2027-01-21",
+  "titre": "Ton site est-il ouvert à tous sans le savoir ?",
+  "fichier": "promo-21-owasp-cyber-owasp-top10.mp4",
+  "legende": "L’OWASP Top 10 : comprendre l’attaque pour coder la protection. Tu connais le numéro 1 ?\n\nCode BONNEANNEE2027 : −15 % jusqu’au 31 janvier 2027, sur inframcie.fr/boutique",
+  "mots": "#OWASP #cybersecurite #SLAM #BTSSIO",
+  "page": "https://inframcie.fr/boutique/",
+  "guide_serveur": false
+ },
+ {
+  "jour": 22,
+  "date": "2027-01-22",
+  "titre": "500 alertes par jour. Combien de vraies pannes ?",
+  "fichier": "promo-22-zabbix-seuils.mp4",
+  "legende": "Régler Zabbix pour ne recevoir que les alertes utiles. Tu supervises avec quoi ?\n\nCode BONNEANNEE2027 : −15 % jusqu’au 31 janvier 2027, sur inframcie.fr/boutique",
+  "mots": "#zabbix #supervision #SISR #BTSSIO",
+  "page": "https://inframcie.fr/boutique/",
+  "guide_serveur": false
+ },
+ {
+  "jour": 23,
+  "date": "2027-01-23",
+  "titre": "Kubernetes sur une petite machine ? Oui.",
+  "fichier": "promo-23-kubernetes.mp4",
+  "legende": "Kubernetes léger avec k3s, pour comprendre sans cluster géant. Déjà essayé ?\n\nCode BONNEANNEE2027 : −15 % jusqu’au 31 janvier 2027, sur inframcie.fr/boutique",
+  "mots": "#kubernetes #k3s #devops #BTSSIO",
+  "page": "https://inframcie.fr/boutique/",
+  "guide_serveur": false
+ },
+ {
+  "jour": 24,
+  "date": "2027-01-24",
+  "titre": "« Ça marche plus. » Et si on ouvrait un vrai ticket ?",
+  "fichier": "promo-24-glpi-tickets.mp4",
+  "legende": "GLPI pour gérer les tickets et le parc avec méthode. Le pire ticket que tu as reçu ?\n\nCode BONNEANNEE2027 : −15 % jusqu’au 31 janvier 2027, sur inframcie.fr/boutique",
+  "mots": "#GLPI #support #technicien #BTSSIO",
+  "page": "https://inframcie.fr/boutique/",
+  "guide_serveur": false
+ },
+ {
+  "jour": 25,
+  "date": "2027-01-25",
+  "titre": "undefined is not a function. Plus jamais ?",
+  "fichier": "promo-25-typescript.mp4",
+  "legende": "TypeScript attrape une partie des erreurs avant l’exécution. Tu es passé au mode strict ?\n\nCode BONNEANNEE2027 : −15 % jusqu’au 31 janvier 2027, sur inframcie.fr/boutique",
+  "mots": "#typescript #javascript #SLAM #BTSSIO",
+  "page": "https://inframcie.fr/boutique/",
+  "guide_serveur": false
+ },
+ {
+  "jour": 26,
+  "date": "2027-01-26",
+  "titre": "Le pack d’exercices corrigés",
+  "fichier": "promo-26-pack.mp4",
+  "legende": "Le pack complet des 200 cahiers d’exercices passe de 149,99 € à 127,49 € avec le code. Tu révises quoi en ce moment ?\n\nCode BONNEANNEE2027 : −15 % jusqu’au 31 janvier 2027, sur inframcie.fr/boutique",
+  "mots": "#revisions #BTSSIO #informatique #examen",
+  "page": "https://inframcie.fr/boutique/",
+  "guide_serveur": false
+ },
+ {
+  "jour": 27,
+  "date": "2027-01-27",
+  "titre": "Ton cloud privé est-il vraiment privé ?",
+  "fichier": "promo-27-nextcloud-durcissement.mp4",
+  "legende": "Nextcloud, bien protégé et bien sauvegardé. Tu héberges tes fichiers où ?\n\nCode BONNEANNEE2027 : −15 % jusqu’au 31 janvier 2027, sur inframcie.fr/boutique",
+  "mots": "#nextcloud #selfhosted #linux #BTSSIO",
+  "page": "https://inframcie.fr/boutique/",
+  "guide_serveur": false
+ },
+ {
+  "jour": 28,
+  "date": "2027-01-28",
+  "titre": "L’IA arrive au bureau. Qui voit quoi ?",
+  "fichier": "promo-28-ia-copilotes-entreprise.mp4",
+  "legende": "Déployer un copilote en entreprise sans exposer les mauvais fichiers. Ta boîte en a un ?\n\nCode BONNEANNEE2027 : −15 % jusqu’au 31 janvier 2027, sur inframcie.fr/boutique",
+  "mots": "#IA #entreprise #informatique #BTSSIO",
+  "page": "https://inframcie.fr/boutique/",
+  "guide_serveur": false
+ },
+ {
+  "jour": 29,
+  "date": "2027-01-29",
+  "titre": "Plus que 3 jours pour profiter des −15 %.",
+  "fichier": "promo-29-code.mp4",
+  "legende": "Le code se termine dimanche soir. Quel guide tu prends ?\n\nCode BONNEANNEE2027 : −15 % jusqu’au 31 janvier 2027, sur inframcie.fr/boutique",
+  "mots": "#informatique #BTSSIO #formation #promo",
+  "page": "https://inframcie.fr/boutique/",
+  "guide_serveur": false
+ },
+ {
+  "jour": 30,
+  "date": "2027-01-30",
+  "titre": "Demain, c’est le dernier jour des −15 %.",
+  "fichier": "promo-30-code.mp4",
+  "legende": "Demain soir, le code ne marchera plus. Il te manque un guide ?\n\nCode BONNEANNEE2027 : −15 % jusqu’au 31 janvier 2027, sur inframcie.fr/boutique",
+  "mots": "#informatique #BTSSIO #formation #promo",
+  "page": "https://inframcie.fr/boutique/",
+  "guide_serveur": false
+ },
+ {
+  "jour": 31,
+  "date": "2027-01-31",
+  "titre": "Dernier jour. −15 % jusqu’à ce soir.",
+  "fichier": "promo-31-code.mp4",
+  "legende": "C’est le dernier jour du code. Merci à tous ceux qui nous suivent, et bonne année encore !\n\nCode BONNEANNEE2027 : −15 % jusqu’au 31 janvier 2027, sur inframcie.fr/boutique",
+  "mots": "#informatique #BTSSIO #formation #promo",
+  "page": "https://inframcie.fr/boutique/",
+  "guide_serveur": false
+ }
+]
